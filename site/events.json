@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-11-27T20:01:20.676113+00:00",
+  "updated_at": "2026-11-28T18:59:07.747056+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "CRIS-JHI Developmental Editing and Your Scholarly Book - Nov. 27, 2026",
-      "date": "November 27, 2026",
-      "url": "https://cris.utoronto.ca/event/cris-jhi-developmental-editing-and-your-scholarly-book-nov-27-2026/",
+      "title": "MathEd Forum: November 2026",
+      "date": "November 28, 2026",
+      "url": "http://www.fields.utoronto.ca/activities/26-27/meforum-Nov",
       "departments": [
-        "Centre for Research & Innovation Support"
+        "Fields Institute"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Dead Book Clubs",
-      "date": "November 27, 2026",
-      "url": "https://www.humanities.utoronto.ca/events/dead-book-clubs",
+      "title": "Graduate Open House",
+      "date": "November 28, 2026",
+      "url": "https://www.daniels.utoronto.ca/events/1795881600/graduate-open-house",
       "departments": [
-        "Jackman Humanities Institute"
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Directors' Showcase 2026",
-      "date": "November 27 to November 29, 2026",
-      "url": "https://www.cdtps.utoronto.ca/events/2026DirectorsShowcase",
+      "title": "2026 OISE Education Innovation Symposium",
+      "date": "November 28, 2026",
+      "url": "https://www.oise.utoronto.ca/about/events/11-28-26-2026-oise-education-innovation-symposium",
       "departments": [
-        "Centre for Drama, Theatre and Performance Studies"
+        "Ontario Institute for Studies in Education"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Global Philosophy Research Group (Monica Z. X. Ding, U of T)",
-      "date": "November 27, 2026",
-      "url": "https://philosophy.utoronto.ca/event/global-philosophy-research-group-monica-z-x-ding-u-of-t/",
+      "title": "Margaret MacMillan Trinity One Program: Virtual Information Session for Prospective Students (opens in new tab)",
+      "date": "November 28, 2026",
+      "url": "https://forms.gle/B4KDtHtWx9xDtuTp8",
       "departments": [
-        "Department of Philosophy"
+        "Trinity College"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Early Modern Philosophy Research Interest Group (Raphaelle Dupont, U of T)",
-      "date": "November 27, 2026",
-      "url": "https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-raphaelle-dupont-u-of-t/",
+      "title": "Varsity Arena’s 100th Anniversary Celebration",
+      "date": "November 28, 2026",
+      "url": "https://alumni.utoronto.ca/events/varsity-arenas-100th-anniversary-celebration",
       "departments": [
-        "Department of Philosophy"
+        "U of T"
       ],
       "sources": [
         "U of T"
@@ -173,6 +173,17 @@
       "title": "BMO Lab Open Studios",
       "date": "September 25 to December 4, 2026",
       "url": "https://www.cdtps.utoronto.ca/events/bmo-lab-open-studios",
+      "departments": [
+        "Centre for Drama, Theatre and Performance Studies"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Directors' Showcase 2026",
+      "date": "November 27 to November 29, 2026",
+      "url": "https://www.cdtps.utoronto.ca/events/2026DirectorsShowcase",
       "departments": [
         "Centre for Drama, Theatre and Performance Studies"
       ],
@@ -335,6 +346,28 @@
       ]
     },
     {
+      "title": "Aesthetics Reading Group (Alexandra King, Simon Fraser University)",
+      "date": "December 10, 2026",
+      "url": "https://philosophy.utoronto.ca/event/aesthetics-reading-group-alexandra-king-simon-fraser-university/",
+      "departments": [
+        "Department of Philosophy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Early Modern Philosophy Research Interest Group (Andreea Mihali, Wilfrid Laurier)",
+      "date": "December 11, 2026",
+      "url": "https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier/",
+      "departments": [
+        "Department of Philosophy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "The Trauma-Pain Connection: Exploring Chronic Pain Through a Trauma-Informed Lens",
       "date": "November 30, 2026",
       "url": "https://socialwork.utoronto.ca/event/the-trauma-pain-connection-exploring-chronic-pain-through-a-trauma-informed-lens/",
@@ -424,8 +457,19 @@
     },
     {
       "title": "2026 Directors' Showcase",
-      "date": "November 27, 2026",
+      "date": "November 28, 2026",
       "url": "https://www.artsci.utoronto.ca/events/2026-directors-showcase",
+      "departments": [
+        "Faculty of Arts & Science"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "New Grounds - Research Week | Human Biology Lab Posters",
+      "date": "December 1, 2026",
+      "url": "https://www.artsci.utoronto.ca/events/new-grounds-research-week-human-biology-lab-posters",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -445,33 +489,11 @@
       ]
     },
     {
-      "title": "Computer Science Project Showcase",
-      "date": "December 9, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase",
+      "title": "New Grounds - Research Week | Knowledge Fair",
+      "date": "December 3, 2026",
+      "url": "https://www.artsci.utoronto.ca/events/new-grounds-research-week-knowledge-fair",
       "departments": [
         "Faculty of Arts & Science"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "How to Use Networking to Learn About Careers in Kinesiology",
-      "date": "November 27, 2026",
-      "url": "https://kpe.utoronto.ca/fri-11272026-1300/how-use-networking-learn-about-careers-kinesiology",
-      "departments": [
-        "Faculty of Kinesiology & Physical Education"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Experiential Learning Info Session",
-      "date": "November 27, 2026",
-      "url": "https://kpe.utoronto.ca/fri-11272026-1100/experiential-learning-info-session",
-      "departments": [
-        "Faculty of Kinesiology & Physical Education"
       ],
       "sources": [
         "U of T"
@@ -489,42 +511,20 @@
       ]
     },
     {
-      "title": "LIEDERABEND, curated by Russell Braun and Carolyn Maule",
-      "date": "November 27, 2026",
-      "url": "https://music.utoronto.ca/event/261127-liederabend",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Masterclass: Jim Thompson, trumpet",
-      "date": "November 27, 2026",
-      "url": "https://music.utoronto.ca/event/261127-masterclass-jim-thompson",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Lobby Concert : Euphonium and Tuba Studio",
-      "date": "November 27, 2026",
-      "url": "https://music.utoronto.ca/event/261127-lobby-concert-euphonium-tuba",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Wind Ensemble: Old Wine in New Bottles",
       "date": "November 28, 2026",
       "url": "https://music.utoronto.ca/event/261128-wind-ensemble",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Zining Wu, Composition",
+      "date": "November 29, 2026",
+      "url": "https://music.utoronto.ca/event/zining-wu-composition",
       "departments": [
         "Faculty of Music"
       ],
@@ -544,11 +544,22 @@
       ]
     },
     {
-      "title": "MathEd Forum: November 2026",
-      "date": "November 28, 2026",
-      "url": "http://www.fields.utoronto.ca/activities/26-27/meforum-Nov",
+      "title": "Eric (Shaw) Nicholson, Trumpet",
+      "date": "November 30, 2026",
+      "url": "https://music.utoronto.ca/event/eric-shaw-nicholson-trumpet",
       "departments": [
-        "Fields Institute"
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Lobby Concert: Japanese Taiko Drumming Ensemble",
+      "date": "November 30, 2026",
+      "url": "https://music.utoronto.ca/event/261130-taiko",
+      "departments": [
+        "Faculty of Music"
       ],
       "sources": [
         "U of T"
@@ -600,41 +611,30 @@
     },
     {
       "title": "Clue",
-      "date": "November 27, 2026",
-      "url": "https://harthouse.ca/theatre/show/clue/2026/11/27/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Lifelong Learners",
-      "date": "November 27, 2026",
-      "url": "https://harthouse.ca/events/lifelong-learners/2026/11/27/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Camera Club Open Studio",
-      "date": "November 27, 2026",
-      "url": "https://harthouse.ca/events/camera-club-open-studio/2026/11/27/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Clue",
       "date": "November 28, 2026",
       "url": "https://harthouse.ca/theatre/show/clue/2026/11/28/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Camera Club Photo Walks",
+      "date": "November 29, 2026",
+      "url": "https://harthouse.ca/events/camera-club-photo-walks/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Hart House Chorus Concerts",
+      "date": "November 29, 2026",
+      "url": "https://harthouse.ca/events/chorus-concerts/2026/11/29/",
       "departments": [
         "Hart House"
       ],
@@ -654,22 +654,22 @@
       ]
     },
     {
-      "title": "Over and Over Again: JHI 2026-27 Art Exhibition",
-      "date": "June 17, 2027",
-      "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
+      "title": "Mahjong Mondays",
+      "date": "November 30, 2026",
+      "url": "https://harthouse.ca/events/mahjong-mondays/2026/11/30/",
       "departments": [
-        "Jackman Humanities Institute"
+        "Hart House"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Graduate Open House",
-      "date": "November 28, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1795881600/graduate-open-house",
+      "title": "Over and Over Again: JHI 2026-27 Art Exhibition",
+      "date": "June 17, 2027",
+      "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
       "departments": [
-        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+        "Jackman Humanities Institute"
       ],
       "sources": [
         "U of T"
@@ -731,28 +731,6 @@
       ]
     },
     {
-      "title": "Symposium 2027: Call for Papers & Presentations",
-      "date": "November 27, 2026",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdKW471QEBahNS5nu5EHPQvdtUzNgbQD6wZ-eYrr5F5d942BA/viewform",
-      "departments": [
-        "Ontario Institute for Studies in Education"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "2026 OISE Education Innovation Symposium",
-      "date": "November 28, 2026",
-      "url": "https://www.oise.utoronto.ca/about/events/11-28-26-2026-oise-education-innovation-symposium",
-      "departments": [
-        "Ontario Institute for Studies in Education"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Mindfulness Community of Practice for Educators",
       "date": "November 30, 2026",
       "url": "https://www.oise.utoronto.ca/wellness/events/10-06-25-mindfulness-community-practice",
@@ -778,6 +756,17 @@
       "title": "Mindfulness Community of Practice for Educators",
       "date": "December 14, 2026",
       "url": "https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA",
+      "departments": [
+        "Ontario Institute for Studies in Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "An Introduction to Climate Justice Education for Gr. 5-12 Educators: Cultivating Hope, Reciprocity & Action",
+      "date": "January 13, 2027",
+      "url": "https://www.oise.utoronto.ca/scan/events/01-13-27-introduction-climate-justice-education-gr-5-12-educators-cultivating-hope",
       "departments": [
         "Ontario Institute for Studies in Education"
       ],
@@ -830,9 +819,9 @@
       ]
     },
     {
-      "title": "Jeffrey Cole on the Disrupters Reshaping Business and Society",
-      "date": "January 28, 2027",
-      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2027/january-2027/january-28jeffrey-cole/",
+      "title": "Commercial Real Estate 2027: The Changing Nature of Work and the New Geography of Demand",
+      "date": "January 25, 2027",
+      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2027/january-2027/jan-25-commercial-real-estate-2027/",
       "departments": [
         "Rotman School of Management"
       ],
@@ -852,9 +841,9 @@
       ]
     },
     {
-      "title": "SMC Christmas Market",
+      "title": "Collegium Meeting",
       "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
+      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
       "departments": [
         "St. Michael’s College"
       ],
@@ -863,9 +852,9 @@
       ]
     },
     {
-      "title": "Collegium Meeting",
+      "title": "SMC Christmas Market",
       "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
+      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
       "departments": [
         "St. Michael’s College"
       ],
@@ -962,17 +951,6 @@
       ]
     },
     {
-      "title": "The Art of Intercultural Education",
-      "date": "November 10 to December 14, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-0",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "The Art of Intercultural Education - Dr. Cindy",
       "date": "November 10 to December 14, 2026",
       "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair",
@@ -984,9 +962,9 @@
       ]
     },
     {
-      "title": "Operationalizing AI Governance in Ontario Hospitals: Presentation & Panel (Nov.",
-      "date": "November 27, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/operationalizing-ai-governance-ontario-hospitals-presentation-panel-nov-27",
+      "title": "The Art of Intercultural Education",
+      "date": "November 10 to December 14, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-0",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -995,9 +973,9 @@
       ]
     },
     {
-      "title": "2027 Summer Research Program: Online Info",
-      "date": "November 27, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/2027-summer-research-program-online-info-session",
+      "title": "Food as Medicine 2026 Update - 10 Years of Food as Medicine: Turning Knowledge into",
+      "date": "November 30, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/food-medicine-2026-update-10-years-food-medicine-turning-knowledge-practice",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -1017,11 +995,11 @@
       ]
     },
     {
-      "title": "Margaret MacMillan Trinity One Program: Virtual Information Session for Prospective Students (opens in new tab)",
-      "date": "November 28, 2026",
-      "url": "https://forms.gle/B4KDtHtWx9xDtuTp8",
+      "title": "Free Webinar: Unlocking the Power of Coaching in",
+      "date": "December 1, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health",
       "departments": [
-        "Trinity College"
+        "Temerty Faculty of Medicine"
       ],
       "sources": [
         "U of T"
@@ -1050,9 +1028,9 @@
       ]
     },
     {
-      "title": "Sacred Music in a Sacred Space: December",
+      "title": "Faculty of Divinity: Kierkegaard Circle | Lecture: World-Pictures and Imaginative Empathy (opens in new tab)",
       "date": "December 4, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
+      "url": "https://sites.utoronto.ca/kierkegaard/upcoming.htm",
       "departments": [
         "Trinity College"
       ],
@@ -1061,9 +1039,9 @@
       ]
     },
     {
-      "title": "Faculty of Divinity: Kierkegaard Circle | Lecture: World-Pictures and Imaginative Empathy (opens in new tab)",
+      "title": "Sacred Music in a Sacred Space: December",
       "date": "December 4, 2026",
-      "url": "https://sites.utoronto.ca/kierkegaard/upcoming.htm",
+      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
       "departments": [
         "Trinity College"
       ],
@@ -1083,31 +1061,20 @@
       ]
     },
     {
-      "title": "LIMITLESS AI: A Hands-On AI Working Session for Business Leaders",
-      "date": "November 27, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/limitless-ai-a-hands-on-ai-working-session-for-business-leaders/",
-      "departments": [
-        "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Ecosystem Connects: AI and Beyond - Kick-off to the TPL AI Summit",
-      "date": "November 27, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/ecosystem-connects-ai-and-beyond-kick-off-to-the-tpl-ai-summit/",
-      "departments": [
-        "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "The Defence Economy: How to Break In and Capture your Share",
       "date": "December 1, 2026",
       "url": "https://entrepreneurs.utoronto.ca/event/the-defence-economy-how-to-break-in-and-capture-your-share/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "U of T Startup Holiday Market 2026",
+      "date": "December 2, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/uoft-startup-holiday-market-2026/",
       "departments": [
         "U of T Entrepreneurship"
       ],
@@ -1127,9 +1094,20 @@
       ]
     },
     {
-      "title": "U of T Startup Holiday Market 2026",
-      "date": "December 2, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/uoft-startup-holiday-market-2026/",
+      "title": "Vennway UNION64: Winter 2026",
+      "date": "December 3, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/vennway-union64-winter-2026/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Beyond Excellence: The Courage to Evolve",
+      "date": "December 3, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/beyond-excellence-the-courage-to-evolve/",
       "departments": [
         "U of T Entrepreneurship"
       ],
