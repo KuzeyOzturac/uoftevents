@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-11-28T18:59:07.747056+00:00",
+  "updated_at": "2026-11-29T19:23:44.640897+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "MathEd Forum: November 2026",
-      "date": "November 28, 2026",
-      "url": "http://www.fields.utoronto.ca/activities/26-27/meforum-Nov",
+      "title": "2026 Directors' Showcase",
+      "date": "November 29, 2026",
+      "url": "https://www.artsci.utoronto.ca/events/2026-directors-showcase",
       "departments": [
-        "Fields Institute"
+        "Faculty of Arts & Science"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Graduate Open House",
-      "date": "November 28, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1795881600/graduate-open-house",
+      "title": "Zining Wu, Composition",
+      "date": "November 29, 2026",
+      "url": "https://music.utoronto.ca/event/zining-wu-composition",
       "departments": [
-        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+        "Faculty of Music"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "2026 OISE Education Innovation Symposium",
-      "date": "November 28, 2026",
-      "url": "https://www.oise.utoronto.ca/about/events/11-28-26-2026-oise-education-innovation-symposium",
+      "title": "Choral Studies Concert",
+      "date": "November 29, 2026",
+      "url": "https://music.utoronto.ca/event/261129-choral-studies",
       "departments": [
-        "Ontario Institute for Studies in Education"
+        "Faculty of Music"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Margaret MacMillan Trinity One Program: Virtual Information Session for Prospective Students (opens in new tab)",
-      "date": "November 28, 2026",
-      "url": "https://forms.gle/B4KDtHtWx9xDtuTp8",
+      "title": "Hart House Chorus Concerts",
+      "date": "November 29, 2026",
+      "url": "https://harthouse.ca/events/chorus-concerts/2026/11/29/",
       "departments": [
-        "Trinity College"
+        "Hart House"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Varsity Arena’s 100th Anniversary Celebration",
-      "date": "November 28, 2026",
-      "url": "https://alumni.utoronto.ca/events/varsity-arenas-100th-anniversary-celebration",
+      "title": "Camera Club Photo Walks",
+      "date": "November 29, 2026",
+      "url": "https://harthouse.ca/events/camera-club-photo-walks/",
       "departments": [
-        "U of T"
+        "Hart House"
       ],
       "sources": [
         "U of T"
@@ -456,17 +456,6 @@
       ]
     },
     {
-      "title": "2026 Directors' Showcase",
-      "date": "November 28, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/2026-directors-showcase",
-      "departments": [
-        "Faculty of Arts & Science"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "New Grounds - Research Week | Human Biology Lab Posters",
       "date": "December 1, 2026",
       "url": "https://www.artsci.utoronto.ca/events/new-grounds-research-week-human-biology-lab-posters",
@@ -500,6 +489,17 @@
       ]
     },
     {
+      "title": "Computer Science Project Showcase",
+      "date": "December 9, 2026",
+      "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase",
+      "departments": [
+        "Faculty of Arts & Science"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Betting Their Futures: Gambling Harm and the Integrity of Canadian University Sport",
       "date": "December 8, 2026",
       "url": "https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport",
@@ -511,31 +511,9 @@
       ]
     },
     {
-      "title": "Wind Ensemble: Old Wine in New Bottles",
-      "date": "November 28, 2026",
-      "url": "https://music.utoronto.ca/event/261128-wind-ensemble",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Zining Wu, Composition",
-      "date": "November 29, 2026",
-      "url": "https://music.utoronto.ca/event/zining-wu-composition",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Choral Studies Concert",
-      "date": "November 29, 2026",
-      "url": "https://music.utoronto.ca/event/261129-choral-studies",
+      "title": "Lobby Concert: Japanese Taiko Drumming Ensemble",
+      "date": "November 30, 2026",
+      "url": "https://music.utoronto.ca/event/261130-taiko",
       "departments": [
         "Faculty of Music"
       ],
@@ -555,9 +533,9 @@
       ]
     },
     {
-      "title": "Lobby Concert: Japanese Taiko Drumming Ensemble",
-      "date": "November 30, 2026",
-      "url": "https://music.utoronto.ca/event/261130-taiko",
+      "title": "Contemporary Music Ensemble: Re:SPECTR(ral) V: REMIX",
+      "date": "December 1, 2026",
+      "url": "https://music.utoronto.ca/event/261201-cme",
       "departments": [
         "Faculty of Music"
       ],
@@ -610,33 +588,11 @@
       ]
     },
     {
-      "title": "Clue",
-      "date": "November 28, 2026",
-      "url": "https://harthouse.ca/theatre/show/clue/2026/11/28/",
+      "title": "2027 Fields Medal Symposium: Maryna Viazovska",
+      "date": "April 12 to April 16, 2027",
+      "url": "http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium",
       "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Camera Club Photo Walks",
-      "date": "November 29, 2026",
-      "url": "https://harthouse.ca/events/camera-club-photo-walks/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Hart House Chorus Concerts",
-      "date": "November 29, 2026",
-      "url": "https://harthouse.ca/events/chorus-concerts/2026/11/29/",
-      "departments": [
-        "Hart House"
+        "Fields Institute"
       ],
       "sources": [
         "U of T"
@@ -665,6 +621,17 @@
       ]
     },
     {
+      "title": "Hart House Jazz Ensembles Concert",
+      "date": "November 30, 2026",
+      "url": "https://harthouse.ca/events/hart-house-jazz-ensembles-concerts/2026/11/30/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Over and Over Again: JHI 2026-27 Art Exhibition",
       "date": "June 17, 2027",
       "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
@@ -676,9 +643,9 @@
       ]
     },
     {
-      "title": "Architectural Studies (BAAS) Info Session",
+      "title": "fORUM: Rouzbeh Akhbari with Shahram Khosravi",
       "date": "December 8, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session",
+      "url": "https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi",
       "departments": [
         "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
@@ -687,9 +654,9 @@
       ]
     },
     {
-      "title": "fORUM: Rouzbeh Akhbari with Shahram Khosravi",
+      "title": "Architectural Studies (BAAS) Info Session",
       "date": "December 8, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi",
+      "url": "https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session",
       "departments": [
         "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
@@ -767,6 +734,17 @@
       "title": "An Introduction to Climate Justice Education for Gr. 5-12 Educators: Cultivating Hope, Reciprocity & Action",
       "date": "January 13, 2027",
       "url": "https://www.oise.utoronto.ca/scan/events/01-13-27-introduction-climate-justice-education-gr-5-12-educators-cultivating-hope",
+      "departments": [
+        "Ontario Institute for Studies in Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Shelley Murphy: Trauma-Sensitive Mindfulness for Classrooms",
+      "date": "January 20, 2027",
+      "url": "https://www.oise.utoronto.ca/wellness/events/01-20-27-shelley-murphy-trauma-sensitive-mindfulness-classrooms",
       "departments": [
         "Ontario Institute for Studies in Education"
       ],
@@ -1028,6 +1006,17 @@
       ]
     },
     {
+      "title": "Sacred Music in a Sacred Space: December",
+      "date": "December 4, 2026",
+      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
+      "departments": [
+        "Trinity College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Faculty of Divinity: Kierkegaard Circle | Lecture: World-Pictures and Imaginative Empathy (opens in new tab)",
       "date": "December 4, 2026",
       "url": "https://sites.utoronto.ca/kierkegaard/upcoming.htm",
@@ -1039,9 +1028,9 @@
       ]
     },
     {
-      "title": "Sacred Music in a Sacred Space: December",
-      "date": "December 4, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
+      "title": "Advent Carol Service & Social",
+      "date": "December 6, 2026",
+      "url": "https://www.trinity.utoronto.ca/event/advent-carol-service-social/",
       "departments": [
         "Trinity College"
       ],

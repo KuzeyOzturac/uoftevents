@@ -3,44 +3,44 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2Fmeforum-Nov@uoftevents
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:MathEd Forum: November 2026
-DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoronto.ca/activities/26-27/meforum-Nov
-URL:http://www.fields.utoronto.ca/activities/26-27/meforum-Nov
+UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2F2026-directors-showcase@uoftevents
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:2026 Directors' Showcase
+DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/2026-directors-showcase
+URL:https://www.artsci.utoronto.ca/events/2026-directors-showcase
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1795881600%2Fgraduate-open-house@uoftevents
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Graduate Open House
-DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1795881600/graduate-open-house
-URL:https://www.daniels.utoronto.ca/events/1795881600/graduate-open-house
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2Fzining-wu-composition@uoftevents
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Zining Wu\, Composition
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/zining-wu-composition
+URL:https://music.utoronto.ca/event/zining-wu-composition
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fabout%2Fevents%2F11-28-26-2026-oise-education-innovation-symposium@uoftevents
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:2026 OISE Education Innovation Symposium
-DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/about/events/11-28-26-2026-oise-education-innovation-symposium
-URL:https://www.oise.utoronto.ca/about/events/11-28-26-2026-oise-education-innovation-symposium
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261129-choral-studies@uoftevents
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Choral Studies Concert
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261129-choral-studies
+URL:https://music.utoronto.ca/event/261129-choral-studies
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fforms.gle%2FB4KDtHtWx9xDtuTp8@uoftevents
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Margaret MacMillan Trinity One Program: Virtual Information Session for Prospective Students (opens in new tab)
-DESCRIPTION:Verify time\, location\, and registration: https://forms.gle/B4KDtHtWx9xDtuTp8
-URL:https://forms.gle/B4KDtHtWx9xDtuTp8
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fchorus-concerts%2F2026%2F11%2F29%2F@uoftevents
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Hart House Chorus Concerts
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/chorus-concerts/2026/11/29/
+URL:https://harthouse.ca/events/chorus-concerts/2026/11/29/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fvarsity-arenas-100th-anniversary-celebration@uoftevents
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Varsity Arena’s 100th Anniversary Celebration
-DESCRIPTION:Verify time\, location\, and registration: https://alumni.utoronto.ca/events/varsity-arenas-100th-anniversary-celebration
-URL:https://alumni.utoronto.ca/events/varsity-arenas-100th-anniversary-celebration
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcamera-club-photo-walks%2F@uoftevents
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Camera Club Photo Walks
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/camera-club-photo-walks/
+URL:https://harthouse.ca/events/camera-club-photo-walks/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -331,14 +331,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.u
 URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2F2026-directors-showcase@uoftevents
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:2026 Directors' Showcase
-DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/2026-directors-showcase
-URL:https://www.artsci.utoronto.ca/events/2026-directors-showcase
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Fnew-grounds-research-week-human-biology-lab-posters@uoftevents
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
@@ -363,6 +355,14 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoron
 URL:https://www.artsci.utoronto.ca/events/new-grounds-research-week-knowledge-fair
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Fcomputer-science-project-showcase@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Computer Science Project Showcase
+DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/computer-science-project-showcase
+URL:https://www.artsci.utoronto.ca/events/computer-science-project-showcase
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A%2F%2Fkpe.utoronto.ca%2Ftue-12082026-1800%2Fbetting-their-futures-gambling-harm-and-integrity-canadian-university-sport@uoftevents
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
@@ -371,28 +371,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://kpe.utoronto.ca/t
 URL:https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261128-wind-ensemble@uoftevents
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Wind Ensemble: Old Wine in New Bottles
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261128-wind-ensemble
-URL:https://music.utoronto.ca/event/261128-wind-ensemble
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2Fzining-wu-composition@uoftevents
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Zining Wu\, Composition
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/zining-wu-composition
-URL:https://music.utoronto.ca/event/zining-wu-composition
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261129-choral-studies@uoftevents
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Choral Studies Concert
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261129-choral-studies
-URL:https://music.utoronto.ca/event/261129-choral-studies
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261130-taiko@uoftevents
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Lobby Concert: Japanese Taiko Drumming Ensemble
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261130-taiko
+URL:https://music.utoronto.ca/event/261130-taiko
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2Feric-shaw-nicholson-trumpet@uoftevents
@@ -403,12 +387,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca
 URL:https://music.utoronto.ca/event/eric-shaw-nicholson-trumpet
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261130-taiko@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Lobby Concert: Japanese Taiko Drumming Ensemble
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261130-taiko
-URL:https://music.utoronto.ca/event/261130-taiko
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261201-cme@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Contemporary Music Ensemble: Re:SPECTR(ral) V: REMIX
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261201-cme
+URL:https://music.utoronto.ca/event/261201-cme
 END:VEVENT
 BEGIN:VEVENT
 UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2Fmeforum-Jan@uoftevents
@@ -443,28 +427,12 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/crossroads
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fshow%2Fclue%2F2026%2F11%2F28%2F@uoftevents
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Clue
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/theatre/show/clue/2026/11/28/
-URL:https://harthouse.ca/theatre/show/clue/2026/11/28/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcamera-club-photo-walks%2F@uoftevents
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Camera Club Photo Walks
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/camera-club-photo-walks/
-URL:https://harthouse.ca/events/camera-club-photo-walks/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fchorus-concerts%2F2026%2F11%2F29%2F@uoftevents
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Hart House Chorus Concerts
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/chorus-concerts/2026/11/29/
-URL:https://harthouse.ca/events/chorus-concerts/2026/11/29/
+UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2FFields-Medal-Symposium@uoftevents
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:2027 Fields Medal Symposium: Maryna Viazovska
+DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
+URL:http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fsymphonic-band-concerts%2F2026%2F11%2F29%2F@uoftevents
@@ -483,6 +451,14 @@ DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/even
 URL:https://harthouse.ca/events/mahjong-mondays/2026/11/30/
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fhart-house-jazz-ensembles-concerts%2F2026%2F11%2F30%2F@uoftevents
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Hart House Jazz Ensembles Concert
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/hart-house-jazz-ensembles-concerts/2026/11/30/
+URL:https://harthouse.ca/events/hart-house-jazz-ensembles-concerts/2026/11/30/
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
@@ -491,20 +467,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.humanities.ut
 URL:https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1796767200%2Farchitectural-studies-baas-info-session@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Architectural Studies (BAAS) Info Session
-DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session
-URL:https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1796772600%2Fforum-rouzbeh-akhbari-shahram-khosravi@uoftevents
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:fORUM: Rouzbeh Akhbari with Shahram Khosravi
 DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi
 URL:https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1796767200%2Farchitectural-studies-baas-info-session@uoftevents
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Architectural Studies (BAAS) Info Session
+DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session
+URL:https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.pharmacy.utoronto.ca%2Fevents%2Fdesigning-integration-innovations-new-pharmd-curriculum@uoftevents
@@ -561,6 +537,14 @@ DTEND;VALUE=DATE:20270114
 SUMMARY:An Introduction to Climate Justice Education for Gr. 5-12 Educators: Cultivating Hope\, Reciprocity & Action
 DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/scan/events/01-13-27-introduction-climate-justice-education-gr-5-12-educators-cultivating-hope
 URL:https://www.oise.utoronto.ca/scan/events/01-13-27-introduction-climate-justice-education-gr-5-12-educators-cultivating-hope
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fwellness%2Fevents%2F01-20-27-shelley-murphy-trauma-sensitive-mindfulness-classrooms@uoftevents
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Shelley Murphy: Trauma-Sensitive Mindfulness for Classrooms
+DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/wellness/events/01-20-27-shelley-murphy-trauma-sensitive-mindfulness-classrooms
+URL:https://www.oise.utoronto.ca/wellness/events/01-20-27-shelley-murphy-trauma-sensitive-mindfulness-classrooms
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2026%2Fdecember-2026%2Fdecember-7---nick-kindler%2F@uoftevents
@@ -747,6 +731,14 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoro
 URL:https://www.trinity.utoronto.ca/event/women-adapting-to-the-taliban-from-creative-resistance-to-digital-education/
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fsacred-music-in-a-sacred-space-december%2F@uoftevents
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Sacred Music in a Sacred Space: December
+DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/
+URL:https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A%2F%2Fsites.utoronto.ca%2Fkierkegaard%2Fupcoming.htm@uoftevents
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
@@ -755,12 +747,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://sites.utoronto.ca
 URL:https://sites.utoronto.ca/kierkegaard/upcoming.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fsacred-music-in-a-sacred-space-december%2F@uoftevents
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Sacred Music in a Sacred Space: December
-DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/
-URL:https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/
+UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fadvent-carol-service-social%2F@uoftevents
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Advent Carol Service & Social
+DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/advent-carol-service-social/
+URL:https://www.trinity.utoronto.ca/event/advent-carol-service-social/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.uc.utoronto.ca%2Fstudent-staff-hiring-2027%2F28@uoftevents
