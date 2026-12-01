@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-11-29T19:23:44.640897+00:00",
+  "updated_at": "2026-12-01T00:08:17.390482+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "2026 Directors' Showcase",
-      "date": "November 29, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/2026-directors-showcase",
+      "title": "Mindfulness Community of Practice for Educators",
+      "date": "November 30, 2026",
+      "url": "https://www.oise.utoronto.ca/wellness/events/10-06-25-mindfulness-community-practice",
       "departments": [
-        "Faculty of Arts & Science"
+        "Ontario Institute for Studies in Education"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Zining Wu, Composition",
-      "date": "November 29, 2026",
-      "url": "https://music.utoronto.ca/event/zining-wu-composition",
+      "title": "MITO 2026 National Conference",
+      "date": "November 30 to December 26, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/mito-2026-national-conference/",
       "departments": [
-        "Faculty of Music"
+        "U of T"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Choral Studies Concert",
-      "date": "November 29, 2026",
-      "url": "https://music.utoronto.ca/event/261129-choral-studies",
+      "title": "The Trauma-Pain Connection: Exploring Chronic Pain Through a Trauma-Informed Lens",
+      "date": "November 30, 2026",
+      "url": "https://socialwork.utoronto.ca/event/the-trauma-pain-connection-exploring-chronic-pain-through-a-trauma-informed-lens/",
       "departments": [
-        "Faculty of Music"
+        "Factor-Inwentash Faculty of Social Work"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Hart House Chorus Concerts",
-      "date": "November 29, 2026",
-      "url": "https://harthouse.ca/events/chorus-concerts/2026/11/29/",
+      "title": "FIFSW Postdoc Talks — Invisible Survivors: Addressing Sexual Violence Among Older Refugees, with Dr. Prossy Kiddu Namyalo",
+      "date": "November 30, 2026",
+      "url": "https://socialwork.utoronto.ca/event/postdoc-talk-invisible-survivors-addressing-sexual-violence-among-older-refugees-with-dr-prossy-kiddu-namyalo/",
       "departments": [
-        "Hart House"
+        "Factor-Inwentash Faculty of Social Work"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Camera Club Photo Walks",
-      "date": "November 29, 2026",
-      "url": "https://harthouse.ca/events/camera-club-photo-walks/",
+      "title": "Dalla Lana Fellowship in Journalism and Health Impact Video Open House",
+      "date": "November 30 to December 26, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/dalla-lana-fellowship-in-journalism-and-health-impact-video-open-house-6/",
       "departments": [
-        "Hart House"
+        "U of T"
       ],
       "sources": [
         "U of T"
@@ -84,7 +84,7 @@
     {
       "title": "U of T Alumni Virtual Book Club — The Lion Women of Tehran",
       "date": "October 9 to December 11, 2026",
-      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran",
+      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0",
       "departments": [
         "Alumni"
       ],
@@ -95,7 +95,7 @@
     {
       "title": "U of T Alumni Virtual Book Club — The Lion Women of Tehran",
       "date": "October 9 to December 11, 2026",
-      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0",
+      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran",
       "departments": [
         "Alumni"
       ],
@@ -173,17 +173,6 @@
       "title": "BMO Lab Open Studios",
       "date": "September 25 to December 4, 2026",
       "url": "https://www.cdtps.utoronto.ca/events/bmo-lab-open-studios",
-      "departments": [
-        "Centre for Drama, Theatre and Performance Studies"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Directors' Showcase 2026",
-      "date": "November 27 to November 29, 2026",
-      "url": "https://www.cdtps.utoronto.ca/events/2026DirectorsShowcase",
       "departments": [
         "Centre for Drama, Theatre and Performance Studies"
       ],
@@ -368,28 +357,6 @@
       ]
     },
     {
-      "title": "The Trauma-Pain Connection: Exploring Chronic Pain Through a Trauma-Informed Lens",
-      "date": "November 30, 2026",
-      "url": "https://socialwork.utoronto.ca/event/the-trauma-pain-connection-exploring-chronic-pain-through-a-trauma-informed-lens/",
-      "departments": [
-        "Factor-Inwentash Faculty of Social Work"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "FIFSW Postdoc Talks — Invisible Survivors: Addressing Sexual Violence Among Older Refugees, with Dr. Prossy Kiddu Namyalo",
-      "date": "November 30, 2026",
-      "url": "https://socialwork.utoronto.ca/event/postdoc-talk-invisible-survivors-addressing-sexual-violence-among-older-refugees-with-dr-prossy-kiddu-namyalo/",
-      "departments": [
-        "Factor-Inwentash Faculty of Social Work"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "ILCA Seminar: Caregiving and Decreased Longevity among Aging Parents of Individuals with Childhood-Onset Disabilities",
       "date": "December 3, 2026",
       "url": "https://socialwork.utoronto.ca/event/ilca-seminar-what-is-successful-aging-2-2/",
@@ -456,9 +423,9 @@
       ]
     },
     {
-      "title": "New Grounds - Research Week | Human Biology Lab Posters",
+      "title": "Seminar Series: African Pharmakon: The Asylum as Shrine from Slavery to the Return",
       "date": "December 1, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/new-grounds-research-week-human-biology-lab-posters",
+      "url": "https://www.artsci.utoronto.ca/events/seminar-series-african-pharmakon-asylum-shrine-slavery-return",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -467,9 +434,9 @@
       ]
     },
     {
-      "title": "Seminar Series: African Pharmakon: The Asylum as Shrine from Slavery to the Return",
+      "title": "New Grounds - Research Week | Human Biology Lab Posters",
       "date": "December 1, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/seminar-series-african-pharmakon-asylum-shrine-slavery-return",
+      "url": "https://www.artsci.utoronto.ca/events/new-grounds-research-week-human-biology-lab-posters",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -492,6 +459,17 @@
       "title": "Computer Science Project Showcase",
       "date": "December 9, 2026",
       "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase",
+      "departments": [
+        "Faculty of Arts & Science"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Islam: A Canadian Story [Book Launch] at the Muslims in Canada Archives",
+      "date": "December 10, 2026",
+      "url": "https://www.artsci.utoronto.ca/events/islam-canadian-story-book-launch-muslims-canada-archives",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -533,9 +511,31 @@
       ]
     },
     {
+      "title": "Tuesday Voice Series: Duets! Trios! Quartets!",
+      "date": "December 1, 2026",
+      "url": "https://music.utoronto.ca/event/261201-tuesday-voice-series",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Contemporary Music Ensemble: Re:SPECTR(ral) V: REMIX",
       "date": "December 1, 2026",
       "url": "https://music.utoronto.ca/event/261201-cme",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Songs of the Season",
+      "date": "December 2, 2026",
+      "url": "https://music.utoronto.ca/event/20261202-songs-of-the-season",
       "departments": [
         "Faculty of Music"
       ],
@@ -599,9 +599,9 @@
       ]
     },
     {
-      "title": "Hart House Symphonic Band Concerts",
-      "date": "November 29, 2026",
-      "url": "https://harthouse.ca/events/symphonic-band-concerts/2026/11/29/",
+      "title": "Hart House Jazz Ensembles Concert",
+      "date": "November 30, 2026",
+      "url": "https://harthouse.ca/events/hart-house-jazz-ensembles-concerts/2026/11/30/",
       "departments": [
         "Hart House"
       ],
@@ -621,9 +621,31 @@
       ]
     },
     {
-      "title": "Hart House Jazz Ensembles Concert",
-      "date": "November 30, 2026",
-      "url": "https://harthouse.ca/events/hart-house-jazz-ensembles-concerts/2026/11/30/",
+      "title": "How to Make a Musical",
+      "date": "December 1, 2026",
+      "url": "https://harthouse.ca/theatre/workshop/how-to-make-a-musical/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Darkroom Artist-in-Residence Open Hours",
+      "date": "December 1, 2026",
+      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/01/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "The Weekly Social Stop",
+      "date": "December 1, 2026",
+      "url": "https://harthouse.ca/events/weekly-social-stop/2026/12/01/",
       "departments": [
         "Hart House"
       ],
@@ -692,17 +714,6 @@
       "url": "https://www.pharmacy.utoronto.ca/events/stimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery",
       "departments": [
         "Leslie Dan Faculty of Pharmacy"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Mindfulness Community of Practice for Educators",
-      "date": "November 30, 2026",
-      "url": "https://www.oise.utoronto.ca/wellness/events/10-06-25-mindfulness-community-practice",
-      "departments": [
-        "Ontario Institute for Studies in Education"
       ],
       "sources": [
         "U of T"
@@ -819,9 +830,9 @@
       ]
     },
     {
-      "title": "Collegium Meeting",
+      "title": "SMC Christmas Market",
       "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
+      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
       "departments": [
         "St. Michael’s College"
       ],
@@ -830,9 +841,9 @@
       ]
     },
     {
-      "title": "SMC Christmas Market",
+      "title": "Collegium Meeting",
       "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
+      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
       "departments": [
         "St. Michael’s College"
       ],
@@ -951,17 +962,6 @@
       ]
     },
     {
-      "title": "Food as Medicine 2026 Update - 10 Years of Food as Medicine: Turning Knowledge into",
-      "date": "November 30, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/food-medicine-2026-update-10-years-food-medicine-turning-knowledge-practice",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "MITO2026 International Conference",
       "date": "November 30 to December 1, 2026",
       "url": "https://temertymedicine.utoronto.ca/event/mito2026-international-conference",
@@ -973,9 +973,20 @@
       ]
     },
     {
-      "title": "Free Webinar: Unlocking the Power of Coaching in",
+      "title": "Food as Medicine 2026 Update - 10 Years of Food as Medicine: Turning Knowledge into",
+      "date": "November 30, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/food-medicine-2026-update-10-years-food-medicine-turning-knowledge-practice",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Culture as Medicine: Inuk Guest",
       "date": "December 1, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health",
+      "url": "https://temertymedicine.utoronto.ca/event/culture-medicine-inuk-guest-artist",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -1006,9 +1017,9 @@
       ]
     },
     {
-      "title": "Sacred Music in a Sacred Space: December",
+      "title": "Faculty of Divinity: Kierkegaard Circle | Lecture: World-Pictures and Imaginative Empathy (opens in new tab)",
       "date": "December 4, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
+      "url": "https://sites.utoronto.ca/kierkegaard/upcoming.htm",
       "departments": [
         "Trinity College"
       ],
@@ -1017,9 +1028,9 @@
       ]
     },
     {
-      "title": "Faculty of Divinity: Kierkegaard Circle | Lecture: World-Pictures and Imaginative Empathy (opens in new tab)",
+      "title": "Sacred Music in a Sacred Space: December",
       "date": "December 4, 2026",
-      "url": "https://sites.utoronto.ca/kierkegaard/upcoming.htm",
+      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
       "departments": [
         "Trinity College"
       ],
