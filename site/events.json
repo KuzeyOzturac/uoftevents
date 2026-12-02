@@ -1,24 +1,35 @@
 {
-  "updated_at": "2026-12-01T00:08:17.390482+00:00",
+  "updated_at": "2026-12-02T09:07:01.278974+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "Mindfulness Community of Practice for Educators",
-      "date": "November 30, 2026",
-      "url": "https://www.oise.utoronto.ca/wellness/events/10-06-25-mindfulness-community-practice",
+      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
+      "date": "December 1, 2026",
+      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-01/",
       "departments": [
-        "Ontario Institute for Studies in Education"
+        "Faculty of Applied Science and Engineering"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "MITO 2026 National Conference",
-      "date": "November 30 to December 26, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mito-2026-national-conference/",
+      "title": "The Defence Economy: How to Break In and Capture your Share",
+      "date": "December 1, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/the-defence-economy-how-to-break-in-and-capture-your-share/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Learning Health Systems in Real Life: Shaping Healthier Communities Through Implementation Science",
+      "date": "December 1, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/learning-health-systems-in-real-life-shaping-healthier-communities-through-implementation-science/",
       "departments": [
         "U of T"
       ],
@@ -27,31 +38,20 @@
       ]
     },
     {
-      "title": "The Trauma-Pain Connection: Exploring Chronic Pain Through a Trauma-Informed Lens",
-      "date": "November 30, 2026",
-      "url": "https://socialwork.utoronto.ca/event/the-trauma-pain-connection-exploring-chronic-pain-through-a-trauma-informed-lens/",
+      "title": "We're hiring! University College 2027-2028 Residence and Off Campus Student Staff Applications",
+      "date": "December 1, 2026",
+      "url": "https://www.uc.utoronto.ca/student-staff-hiring-2027/28",
       "departments": [
-        "Factor-Inwentash Faculty of Social Work"
+        "University College"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "FIFSW Postdoc Talks — Invisible Survivors: Addressing Sexual Violence Among Older Refugees, with Dr. Prossy Kiddu Namyalo",
-      "date": "November 30, 2026",
-      "url": "https://socialwork.utoronto.ca/event/postdoc-talk-invisible-survivors-addressing-sexual-violence-among-older-refugees-with-dr-prossy-kiddu-namyalo/",
-      "departments": [
-        "Factor-Inwentash Faculty of Social Work"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Dalla Lana Fellowship in Journalism and Health Impact Video Open House",
-      "date": "November 30 to December 26, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/dalla-lana-fellowship-in-journalism-and-health-impact-video-open-house-6/",
+      "title": "Supporting Adults and Families Through Separation and Divorce Series (Session 4)",
+      "date": "December 1, 2026",
+      "url": "https://familycare.utoronto.ca/our-events/",
       "departments": [
         "U of T"
       ],
@@ -84,7 +84,7 @@
     {
       "title": "U of T Alumni Virtual Book Club — The Lion Women of Tehran",
       "date": "October 9 to December 11, 2026",
-      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0",
+      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran",
       "departments": [
         "Alumni"
       ],
@@ -95,7 +95,7 @@
     {
       "title": "U of T Alumni Virtual Book Club — The Lion Women of Tehran",
       "date": "October 9 to December 11, 2026",
-      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran",
+      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0",
       "departments": [
         "Alumni"
       ],
@@ -140,6 +140,17 @@
       "title": "MPH in Black Health Information Sessions – Dalla Lana School of Public Health",
       "date": "December 11, 2026",
       "url": "https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/",
+      "departments": [
+        "Black Research Network"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Patricia Faison Hewlin on ‘Staying True to You’ – Rotman School of Management",
+      "date": "January 19, 2027",
+      "url": "https://brn.utoronto.ca/event/patricia-faison-hewlin-on-staying-true-to-you-rotman-school-of-management/",
       "departments": [
         "Black Research Network"
       ],
@@ -369,17 +380,6 @@
     },
     {
       "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 1, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-01/",
-      "departments": [
-        "Faculty of Applied Science and Engineering"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
       "date": "December 8, 2026",
       "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-08/",
       "departments": [
@@ -489,20 +489,9 @@
       ]
     },
     {
-      "title": "Lobby Concert: Japanese Taiko Drumming Ensemble",
-      "date": "November 30, 2026",
-      "url": "https://music.utoronto.ca/event/261130-taiko",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Eric (Shaw) Nicholson, Trumpet",
-      "date": "November 30, 2026",
-      "url": "https://music.utoronto.ca/event/eric-shaw-nicholson-trumpet",
+      "title": "Contemporary Music Ensemble: Re:SPECTR(ral) V: REMIX",
+      "date": "December 1, 2026",
+      "url": "https://music.utoronto.ca/event/261201-cme",
       "departments": [
         "Faculty of Music"
       ],
@@ -522,9 +511,9 @@
       ]
     },
     {
-      "title": "Contemporary Music Ensemble: Re:SPECTR(ral) V: REMIX",
-      "date": "December 1, 2026",
-      "url": "https://music.utoronto.ca/event/261201-cme",
+      "title": "Songs of the Season",
+      "date": "December 2, 2026",
+      "url": "https://music.utoronto.ca/event/20261202-songs-of-the-season",
       "departments": [
         "Faculty of Music"
       ],
@@ -533,9 +522,20 @@
       ]
     },
     {
-      "title": "Songs of the Season",
+      "title": "Guitar Ensemble and Guitar/Flute Duos",
       "date": "December 2, 2026",
-      "url": "https://music.utoronto.ca/event/20261202-songs-of-the-season",
+      "url": "https://music.utoronto.ca/event/261202-guitar-ensemble",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Woodwind Chamber Music",
+      "date": "December 3, 2026",
+      "url": "https://music.utoronto.ca/event/261203-woodwind-chamber-music",
       "departments": [
         "Faculty of Music"
       ],
@@ -599,39 +599,6 @@
       ]
     },
     {
-      "title": "Hart House Jazz Ensembles Concert",
-      "date": "November 30, 2026",
-      "url": "https://harthouse.ca/events/hart-house-jazz-ensembles-concerts/2026/11/30/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Mahjong Mondays",
-      "date": "November 30, 2026",
-      "url": "https://harthouse.ca/events/mahjong-mondays/2026/11/30/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "How to Make a Musical",
-      "date": "December 1, 2026",
-      "url": "https://harthouse.ca/theatre/workshop/how-to-make-a-musical/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Darkroom Artist-in-Residence Open Hours",
       "date": "December 1, 2026",
       "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/01/",
@@ -646,6 +613,39 @@
       "title": "The Weekly Social Stop",
       "date": "December 1, 2026",
       "url": "https://harthouse.ca/events/weekly-social-stop/2026/12/01/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Bridge Club Weekly Duplicate Game",
+      "date": "December 1, 2026",
+      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/01/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Hart House Hubs",
+      "date": "December 1, 2026",
+      "url": "https://harthouse.ca/events/hart-house-hubs/2026/12/01/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "How to Make a Musical",
+      "date": "December 1, 2026",
+      "url": "https://harthouse.ca/theatre/workshop/how-to-make-a-musical/",
       "departments": [
         "Hart House"
       ],
@@ -830,9 +830,9 @@
       ]
     },
     {
-      "title": "SMC Christmas Market",
+      "title": "Collegium Meeting",
       "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
+      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
       "departments": [
         "St. Michael’s College"
       ],
@@ -841,9 +841,9 @@
       ]
     },
     {
-      "title": "Collegium Meeting",
+      "title": "SMC Christmas Market",
       "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
+      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
       "departments": [
         "St. Michael’s College"
       ],
@@ -973,20 +973,9 @@
       ]
     },
     {
-      "title": "Food as Medicine 2026 Update - 10 Years of Food as Medicine: Turning Knowledge into",
-      "date": "November 30, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/food-medicine-2026-update-10-years-food-medicine-turning-knowledge-practice",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Culture as Medicine: Inuk Guest",
+      "title": "Free Webinar: Unlocking the Power of Coaching in",
       "date": "December 1, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/culture-medicine-inuk-guest-artist",
+      "url": "https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -995,11 +984,11 @@
       ]
     },
     {
-      "title": "Lecture | Canada-European Cooperation for a Better World: Opportunities and Obstacles with Professor Jan Wouters (opens in new tab)",
-      "date": "November 30, 2026",
-      "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=JsKqeAMvTUuQN7RtVsVSEBGddLDQ5D9Js3KZ7H7VIiJUODVPUllKRlE4UlNKMUtBREUwTzUzR1dGVC4u",
+      "title": "Get Talking! Bench to clinic: challenges to",
+      "date": "December 1, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/get-talking-bench-clinic-challenges-innovation",
       "departments": [
-        "Trinity College"
+        "Temerty Faculty of Medicine"
       ],
       "sources": [
         "U of T"
@@ -1050,22 +1039,11 @@
       ]
     },
     {
-      "title": "We're hiring! University College 2027-2028 Residence and Off Campus Student Staff Applications",
-      "date": "December 1, 2026",
-      "url": "https://www.uc.utoronto.ca/student-staff-hiring-2027/28",
+      "title": "Is Canada Prepared for Its Aging Population?",
+      "date": "February 24, 2027",
+      "url": "https://www.trinity.utoronto.ca/event/is-canada-prepared-for-its-aging-population/",
       "departments": [
-        "University College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "The Defence Economy: How to Break In and Capture your Share",
-      "date": "December 1, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/the-defence-economy-how-to-break-in-and-capture-your-share/",
-      "departments": [
-        "U of T Entrepreneurship"
+        "Trinity College"
       ],
       "sources": [
         "U of T"

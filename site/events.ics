@@ -3,44 +3,44 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fwellness%2Fevents%2F10-06-25-mindfulness-community-practice@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Mindfulness Community of Practice for Educators
-DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/wellness/events/10-06-25-mindfulness-community-practice
-URL:https://www.oise.utoronto.ca/wellness/events/10-06-25-mindfulness-community-practice
+UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-01%2F@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
+DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-01/
+URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-01/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmito-2026-national-conference%2F@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:MITO 2026 National Conference
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mito-2026-national-conference/
-URL:https://www.dlsph.utoronto.ca/event/mito-2026-national-conference/
+UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fthe-defence-economy-how-to-break-in-and-capture-your-share%2F@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:The Defence Economy: How to Break In and Capture your Share
+DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/the-defence-economy-how-to-break-in-and-capture-your-share/
+URL:https://entrepreneurs.utoronto.ca/event/the-defence-economy-how-to-break-in-and-capture-your-share/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fsocialwork.utoronto.ca%2Fevent%2Fthe-trauma-pain-connection-exploring-chronic-pain-through-a-trauma-informed-lens%2F@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:The Trauma-Pain Connection: Exploring Chronic Pain Through a Trauma-Informed Lens
-DESCRIPTION:Verify time\, location\, and registration: https://socialwork.utoronto.ca/event/the-trauma-pain-connection-exploring-chronic-pain-through-a-trauma-informed-lens/
-URL:https://socialwork.utoronto.ca/event/the-trauma-pain-connection-exploring-chronic-pain-through-a-trauma-informed-lens/
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Flearning-health-systems-in-real-life-shaping-healthier-communities-through-implementation-science%2F@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Learning Health Systems in Real Life: Shaping Healthier Communities Through Implementation Science
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/learning-health-systems-in-real-life-shaping-healthier-communities-through-implementation-science/
+URL:https://www.dlsph.utoronto.ca/event/learning-health-systems-in-real-life-shaping-healthier-communities-through-implementation-science/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fsocialwork.utoronto.ca%2Fevent%2Fpostdoc-talk-invisible-survivors-addressing-sexual-violence-among-older-refugees-with-dr-prossy-kiddu-namyalo%2F@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:FIFSW Postdoc Talks — Invisible Survivors: Addressing Sexual Violence Among Older Refugees\, with Dr. Prossy Kiddu Namyalo
-DESCRIPTION:Verify time\, location\, and registration: https://socialwork.utoronto.ca/event/postdoc-talk-invisible-survivors-addressing-sexual-violence-among-older-refugees-with-dr-prossy-kiddu-namyalo/
-URL:https://socialwork.utoronto.ca/event/postdoc-talk-invisible-survivors-addressing-sexual-violence-among-older-refugees-with-dr-prossy-kiddu-namyalo/
+UID:https%3A%2F%2Fwww.uc.utoronto.ca%2Fstudent-staff-hiring-2027%2F28@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:We're hiring! University College 2027-2028 Residence and Off Campus Student Staff Applications
+DESCRIPTION:Verify time\, location\, and registration: https://www.uc.utoronto.ca/student-staff-hiring-2027/28
+URL:https://www.uc.utoronto.ca/student-staff-hiring-2027/28
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fdalla-lana-fellowship-in-journalism-and-health-impact-video-open-house-6%2F@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Dalla Lana Fellowship in Journalism and Health Impact Video Open House
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/dalla-lana-fellowship-in-journalism-and-health-impact-video-open-house-6/
-URL:https://www.dlsph.utoronto.ca/event/dalla-lana-fellowship-in-journalism-and-health-impact-video-open-house-6/
+UID:https%3A%2F%2Ffamilycare.utoronto.ca%2Four-events%2F@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Supporting Adults and Families Through Separation and Divorce Series (Session 4)
+DESCRIPTION:Verify time\, location\, and registration: https://familycare.utoronto.ca/our-events/
+URL:https://familycare.utoronto.ca/our-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -59,20 +59,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://alumni.utoronto.c
 URL:https://alumni.utoronto.ca/events/things-fall-apart
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fu-t-alumni-virtual-book-club-lion-women-tehran-0@uoftevents
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:U of T Alumni Virtual Book Club — The Lion Women of Tehran
-DESCRIPTION:Verify time\, location\, and registration: https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0
-URL:https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fu-t-alumni-virtual-book-club-lion-women-tehran@uoftevents
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:U of T Alumni Virtual Book Club — The Lion Women of Tehran
 DESCRIPTION:Verify time\, location\, and registration: https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran
 URL:https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fu-t-alumni-virtual-book-club-lion-women-tehran-0@uoftevents
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:U of T Alumni Virtual Book Club — The Lion Women of Tehran
+DESCRIPTION:Verify time\, location\, and registration: https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0
+URL:https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Ffall-engineering-outreach-programs@uoftevents
@@ -105,6 +105,14 @@ DTEND;VALUE=DATE:20261212
 SUMMARY:MPH in Black Health Information Sessions – Dalla Lana School of Public Health
 DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/
 URL:https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fpatricia-faison-hewlin-on-staying-true-to-you-rotman-school-of-management%2F@uoftevents
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Patricia Faison Hewlin on ‘Staying True to You’ – Rotman School of Management
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/patricia-faison-hewlin-on-staying-true-to-you-rotman-school-of-management/
+URL:https://brn.utoronto.ca/event/patricia-faison-hewlin-on-staying-true-to-you-rotman-school-of-management/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fcanssiontario.utoronto.ca%2Fevent%2Fisss-mingyao-li%2F@uoftevents
@@ -267,14 +275,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://socialwork.utoron
 URL:https://socialwork.utoronto.ca/event/ilca-seminar-what-is-successful-aging-2-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-01%2F@uoftevents
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
-DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-01/
-URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-01/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-08%2F@uoftevents
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
@@ -355,20 +355,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://kpe.utoronto.ca/t
 URL:https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261130-taiko@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Lobby Concert: Japanese Taiko Drumming Ensemble
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261130-taiko
-URL:https://music.utoronto.ca/event/261130-taiko
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2Feric-shaw-nicholson-trumpet@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Eric (Shaw) Nicholson\, Trumpet
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/eric-shaw-nicholson-trumpet
-URL:https://music.utoronto.ca/event/eric-shaw-nicholson-trumpet
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261201-cme@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Contemporary Music Ensemble: Re:SPECTR(ral) V: REMIX
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261201-cme
+URL:https://music.utoronto.ca/event/261201-cme
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261201-tuesday-voice-series@uoftevents
@@ -379,20 +371,28 @@ DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca
 URL:https://music.utoronto.ca/event/261201-tuesday-voice-series
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261201-cme@uoftevents
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Contemporary Music Ensemble: Re:SPECTR(ral) V: REMIX
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261201-cme
-URL:https://music.utoronto.ca/event/261201-cme
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F20261202-songs-of-the-season@uoftevents
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Songs of the Season
 DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/20261202-songs-of-the-season
 URL:https://music.utoronto.ca/event/20261202-songs-of-the-season
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261202-guitar-ensemble@uoftevents
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Guitar Ensemble and Guitar/Flute Duos
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261202-guitar-ensemble
+URL:https://music.utoronto.ca/event/261202-guitar-ensemble
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261203-woodwind-chamber-music@uoftevents
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Woodwind Chamber Music
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261203-woodwind-chamber-music
+URL:https://music.utoronto.ca/event/261203-woodwind-chamber-music
 END:VEVENT
 BEGIN:VEVENT
 UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2Fmeforum-Jan@uoftevents
@@ -435,30 +435,6 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fhart-house-jazz-ensembles-concerts%2F2026%2F11%2F30%2F@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Hart House Jazz Ensembles Concert
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/hart-house-jazz-ensembles-concerts/2026/11/30/
-URL:https://harthouse.ca/events/hart-house-jazz-ensembles-concerts/2026/11/30/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fmahjong-mondays%2F2026%2F11%2F30%2F@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Mahjong Mondays
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/mahjong-mondays/2026/11/30/
-URL:https://harthouse.ca/events/mahjong-mondays/2026/11/30/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fworkshop%2Fhow-to-make-a-musical%2F@uoftevents
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:How to Make a Musical
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/theatre/workshop/how-to-make-a-musical/
-URL:https://harthouse.ca/theatre/workshop/how-to-make-a-musical/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F01%2F@uoftevents
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
@@ -473,6 +449,30 @@ DTEND;VALUE=DATE:20261202
 SUMMARY:The Weekly Social Stop
 DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/weekly-social-stop/2026/12/01/
 URL:https://harthouse.ca/events/weekly-social-stop/2026/12/01/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F01%2F@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Bridge Club Weekly Duplicate Game
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/01/
+URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/01/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fhart-house-hubs%2F2026%2F12%2F01%2F@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Hart House Hubs
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/hart-house-hubs/2026/12/01/
+URL:https://harthouse.ca/events/hart-house-hubs/2026/12/01/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fworkshop%2Fhow-to-make-a-musical%2F@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:How to Make a Musical
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/theatre/workshop/how-to-make-a-musical/
+URL:https://harthouse.ca/theatre/workshop/how-to-make-a-musical/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
@@ -603,20 +603,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.
 URL:https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fsmc-christmas-market@uoftevents
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:SMC Christmas Market
-DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/smc-christmas-market
-URL:https://stmikes.utoronto.ca/event/smc-christmas-market
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fcollegium-meeting-3@uoftevents
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Collegium Meeting
 DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/collegium-meeting-3
 URL:https://stmikes.utoronto.ca/event/collegium-meeting-3
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fsmc-christmas-market@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:SMC Christmas Market
+DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/smc-christmas-market
+URL:https://stmikes.utoronto.ca/event/smc-christmas-market
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fschoolofcities.utoronto.ca%2Fevent%2Fknowledge-cafe-mobilizing-justice-addressing-transport-poverty-in-canada%2F@uoftevents
@@ -707,28 +707,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.u
 URL:https://temertymedicine.utoronto.ca/event/mito2026-international-conference
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Ffood-medicine-2026-update-10-years-food-medicine-turning-knowledge-practice@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Food as Medicine 2026 Update - 10 Years of Food as Medicine: Turning Knowledge into
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/food-medicine-2026-update-10-years-food-medicine-turning-knowledge-practice
-URL:https://temertymedicine.utoronto.ca/event/food-medicine-2026-update-10-years-food-medicine-turning-knowledge-practice
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fculture-medicine-inuk-guest-artist@uoftevents
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Ffree-webinar-unlocking-power-coaching-health@uoftevents
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:Culture as Medicine: Inuk Guest
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/culture-medicine-inuk-guest-artist
-URL:https://temertymedicine.utoronto.ca/event/culture-medicine-inuk-guest-artist
+SUMMARY:Free Webinar: Unlocking the Power of Coaching in
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health
+URL:https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fforms.cloud.microsoft%2FPages%2FResponsePage.aspx%3Fid%3DJsKqeAMvTUuQN7RtVsVSEBGddLDQ5D9Js3KZ7H7VIiJUODVPUllKRlE4UlNKMUtBREUwTzUzR1dGVC4u@uoftevents
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Lecture | Canada-European Cooperation for a Better World: Opportunities and Obstacles with Professor Jan Wouters (opens in new tab)
-DESCRIPTION:Verify time\, location\, and registration: https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=JsKqeAMvTUuQN7RtVsVSEBGddLDQ5D9Js3KZ7H7VIiJUODVPUllKRlE4UlNKMUtBREUwTzUzR1dGVC4u
-URL:https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=JsKqeAMvTUuQN7RtVsVSEBGddLDQ5D9Js3KZ7H7VIiJUODVPUllKRlE4UlNKMUtBREUwTzUzR1dGVC4u
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fget-talking-bench-clinic-challenges-innovation@uoftevents
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Get Talking! Bench to clinic: challenges to
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/get-talking-bench-clinic-challenges-innovation
+URL:https://temertymedicine.utoronto.ca/event/get-talking-bench-clinic-challenges-innovation
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fwomen-adapting-to-the-taliban-from-creative-resistance-to-digital-education%2F@uoftevents
@@ -763,20 +755,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoro
 URL:https://www.trinity.utoronto.ca/event/advent-carol-service-social/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.uc.utoronto.ca%2Fstudent-staff-hiring-2027%2F28@uoftevents
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:We're hiring! University College 2027-2028 Residence and Off Campus Student Staff Applications
-DESCRIPTION:Verify time\, location\, and registration: https://www.uc.utoronto.ca/student-staff-hiring-2027/28
-URL:https://www.uc.utoronto.ca/student-staff-hiring-2027/28
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fthe-defence-economy-how-to-break-in-and-capture-your-share%2F@uoftevents
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:The Defence Economy: How to Break In and Capture your Share
-DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/the-defence-economy-how-to-break-in-and-capture-your-share/
-URL:https://entrepreneurs.utoronto.ca/event/the-defence-economy-how-to-break-in-and-capture-your-share/
+UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fis-canada-prepared-for-its-aging-population%2F@uoftevents
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Is Canada Prepared for Its Aging Population?
+DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/is-canada-prepared-for-its-aging-population/
+URL:https://www.trinity.utoronto.ca/event/is-canada-prepared-for-its-aging-population/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fuoft-startup-holiday-market-2026%2F@uoftevents
