@@ -1,35 +1,13 @@
 {
-  "updated_at": "2026-12-02T09:07:01.278974+00:00",
+  "updated_at": "2026-12-03T13:33:19.595246+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 1, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-01/",
-      "departments": [
-        "Faculty of Applied Science and Engineering"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "The Defence Economy: How to Break In and Capture your Share",
-      "date": "December 1, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/the-defence-economy-how-to-break-in-and-capture-your-share/",
-      "departments": [
-        "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Learning Health Systems in Real Life: Shaping Healthier Communities Through Implementation Science",
-      "date": "December 1, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/learning-health-systems-in-real-life-shaping-healthier-communities-through-implementation-science/",
+      "title": "Fellowship in Journalism & Health Impact Open House 2025",
+      "date": "December 3, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/fellowship-in-journalism-health-impact-open-house-2025/",
       "departments": [
         "U of T"
       ],
@@ -38,22 +16,44 @@
       ]
     },
     {
-      "title": "We're hiring! University College 2027-2028 Residence and Off Campus Student Staff Applications",
-      "date": "December 1, 2026",
-      "url": "https://www.uc.utoronto.ca/student-staff-hiring-2027/28",
+      "title": "Drawing across the Disciplines: Zines Workshop",
+      "date": "December 3, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/drawing-across-the-disciplines-zines-workshop/",
       "departments": [
-        "University College"
+        "U of T"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Supporting Adults and Families Through Separation and Divorce Series (Session 4)",
-      "date": "December 1, 2026",
-      "url": "https://familycare.utoronto.ca/our-events/",
+      "title": "Visualizing Canadian Health: A Student Showcase",
+      "date": "December 3, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/visualizing-canadian-health-a-student-showcase/",
       "departments": [
         "U of T"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Community-Engaged Research from Principles to Practice 2: Understanding Cultural & Population Variation in Research",
+      "date": "December 3, 2026",
+      "url": "https://brn.utoronto.ca/event/community-engaged-research-from-principles-to-practice-2-understanding-cultural-population-variation-in-research/",
+      "departments": [
+        "Black Research Network"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Community-Engaged Research from Principles to Practice 2: Understanding Cultural & Population Variation in Research - Dec. 3, 2026",
+      "date": "December 3, 2026",
+      "url": "https://cris.utoronto.ca/event/community-engaged-research-from-principles-to-practice-2-understanding-cultural-population-variation-in-research/",
+      "departments": [
+        "Centre for Research & Innovation Support"
       ],
       "sources": [
         "U of T"
@@ -93,33 +93,11 @@
       ]
     },
     {
-      "title": "U of T Alumni Virtual Book Club — The Lion Women of Tehran",
-      "date": "October 9 to December 11, 2026",
-      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran-0",
-      "departments": [
-        "Alumni"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Fall Engineering Outreach Programs",
       "date": "November 1 to December 6, 2026",
       "url": "https://alumni.utoronto.ca/events/fall-engineering-outreach-programs",
       "departments": [
         "Alumni"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Community-Engaged Research from Principles to Practice 2: Understanding Cultural & Population Variation in Research",
-      "date": "December 3, 2026",
-      "url": "https://brn.utoronto.ca/event/community-engaged-research-from-principles-to-practice-2-understanding-cultural-population-variation-in-research/",
-      "departments": [
-        "Black Research Network"
       ],
       "sources": [
         "U of T"
@@ -151,6 +129,17 @@
       "title": "Patricia Faison Hewlin on ‘Staying True to You’ – Rotman School of Management",
       "date": "January 19, 2027",
       "url": "https://brn.utoronto.ca/event/patricia-faison-hewlin-on-staying-true-to-you-rotman-school-of-management/",
+      "departments": [
+        "Black Research Network"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
+      "date": "January 21, 2027",
+      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
       "departments": [
         "Black Research Network"
       ],
@@ -225,28 +214,6 @@
       ]
     },
     {
-      "title": "CRIS-JHI Developmental Editing and Your Scholarly Book - Dec. 2, 2026",
-      "date": "December 2, 2026",
-      "url": "https://cris.utoronto.ca/event/cris-jhi-developmental-editing-and-your-scholarly-book-dec-2-2026/",
-      "departments": [
-        "Centre for Research & Innovation Support"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Community-Engaged Research from Principles to Practice 2: Understanding Cultural & Population Variation in Research - Dec. 3, 2026",
-      "date": "December 3, 2026",
-      "url": "https://cris.utoronto.ca/event/community-engaged-research-from-principles-to-practice-2-understanding-cultural-population-variation-in-research/",
-      "departments": [
-        "Centre for Research & Innovation Support"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "CBRCanada - Renaud Goyer: Recipient of the Francophone Emerging Community-Based Researcher Award - Dec 3, 2026",
       "date": "December 3, 2026",
       "url": "https://cris.utoronto.ca/event/december-e-learning-centering-community-in-community-based-research-dec-3-2026/",
@@ -305,6 +272,17 @@
       "title": "MPH Indigenous Health Program Information Sessions",
       "date": "October 30 to December 25, 2026",
       "url": "https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/",
+      "departments": [
+        "Dalla Lana School of Public Health"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
+      "date": "November 18 to December 26, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
       "departments": [
         "Dalla Lana School of Public Health"
       ],
@@ -423,28 +401,6 @@
       ]
     },
     {
-      "title": "Seminar Series: African Pharmakon: The Asylum as Shrine from Slavery to the Return",
-      "date": "December 1, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/seminar-series-african-pharmakon-asylum-shrine-slavery-return",
-      "departments": [
-        "Faculty of Arts & Science"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "New Grounds - Research Week | Human Biology Lab Posters",
-      "date": "December 1, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/new-grounds-research-week-human-biology-lab-posters",
-      "departments": [
-        "Faculty of Arts & Science"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "New Grounds - Research Week | Knowledge Fair",
       "date": "December 3, 2026",
       "url": "https://www.artsci.utoronto.ca/events/new-grounds-research-week-knowledge-fair",
@@ -467,9 +423,31 @@
       ]
     },
     {
+      "title": "Schwartz-Reisman International Conference in Jewish Studies:",
+      "date": "December 9, 2026",
+      "url": "https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies",
+      "departments": [
+        "Faculty of Arts & Science"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Islam: A Canadian Story [Book Launch] at the Muslims in Canada Archives",
       "date": "December 10, 2026",
       "url": "https://www.artsci.utoronto.ca/events/islam-canadian-story-book-launch-muslims-canada-archives",
+      "departments": [
+        "Faculty of Arts & Science"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Info Session EF Hult Prize 2027 Qualifiers Competition at the U of T",
+      "date": "January 8, 2027",
+      "url": "https://www.artsci.utoronto.ca/events/info-session-ef-hult-prize-2027-qualifiers-competition-u-t",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -489,53 +467,53 @@
       ]
     },
     {
-      "title": "Contemporary Music Ensemble: Re:SPECTR(ral) V: REMIX",
-      "date": "December 1, 2026",
-      "url": "https://music.utoronto.ca/event/261201-cme",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Tuesday Voice Series: Duets! Trios! Quartets!",
-      "date": "December 1, 2026",
-      "url": "https://music.utoronto.ca/event/261201-tuesday-voice-series",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Songs of the Season",
-      "date": "December 2, 2026",
-      "url": "https://music.utoronto.ca/event/20261202-songs-of-the-season",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Guitar Ensemble and Guitar/Flute Duos",
-      "date": "December 2, 2026",
-      "url": "https://music.utoronto.ca/event/261202-guitar-ensemble",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Woodwind Chamber Music",
       "date": "December 3, 2026",
       "url": "https://music.utoronto.ca/event/261203-woodwind-chamber-music",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Lobby Concert: Trombone Studio",
+      "date": "December 4, 2026",
+      "url": "https://music.utoronto.ca/event/261204-lobby-concert-trombone-studio",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "PianoFest",
+      "date": "December 4, 2026",
+      "url": "https://music.utoronto.ca/event/261204-pianofest",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Wind Symphony: Surroundings",
+      "date": "December 4, 2026",
+      "url": "https://music.utoronto.ca/event/261204-wind-symphony",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "PianoFest",
+      "date": "December 5, 2026",
+      "url": "https://music.utoronto.ca/event/261205-pianofest",
       "departments": [
         "Faculty of Music"
       ],
@@ -599,9 +577,9 @@
       ]
     },
     {
-      "title": "Darkroom Artist-in-Residence Open Hours",
-      "date": "December 1, 2026",
-      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/01/",
+      "title": "Design Your Own Tote Bag",
+      "date": "December 3, 2026",
+      "url": "https://harthouse.ca/events/design-your-own-tote-bag/",
       "departments": [
         "Hart House"
       ],
@@ -610,9 +588,9 @@
       ]
     },
     {
-      "title": "The Weekly Social Stop",
-      "date": "December 1, 2026",
-      "url": "https://harthouse.ca/events/weekly-social-stop/2026/12/01/",
+      "title": "Annual Gala Night",
+      "date": "December 3, 2026",
+      "url": "https://harthouse.ca/events/annual-gala-night/",
       "departments": [
         "Hart House"
       ],
@@ -621,9 +599,9 @@
       ]
     },
     {
-      "title": "Bridge Club Weekly Duplicate Game",
-      "date": "December 1, 2026",
-      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/01/",
+      "title": "Wellness Packages and Therapy Dogs",
+      "date": "December 4, 2026",
+      "url": "https://harthouse.ca/events/wellness-packages-and-therapy-dogs/",
       "departments": [
         "Hart House"
       ],
@@ -632,9 +610,9 @@
       ]
     },
     {
-      "title": "Hart House Hubs",
-      "date": "December 1, 2026",
-      "url": "https://harthouse.ca/events/hart-house-hubs/2026/12/01/",
+      "title": "Hart House Jazz Choir Concerts",
+      "date": "December 4, 2026",
+      "url": "https://harthouse.ca/events/hart-house-choir-concerts/2026/12/04/",
       "departments": [
         "Hart House"
       ],
@@ -643,9 +621,9 @@
       ]
     },
     {
-      "title": "How to Make a Musical",
-      "date": "December 1, 2026",
-      "url": "https://harthouse.ca/theatre/workshop/how-to-make-a-musical/",
+      "title": "Rest Space Recovery Session",
+      "date": "December 4, 2026",
+      "url": "https://harthouse.ca/events/rest-space-recovery/2026/12/04/",
       "departments": [
         "Hart House"
       ],
@@ -779,7 +757,8 @@
       "date": "December 9, 2026",
       "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/",
       "departments": [
-        "Rotman School of Management"
+        "Rotman School of Management",
+        "U of T St. George"
       ],
       "sources": [
         "U of T"
@@ -918,17 +897,6 @@
       ]
     },
     {
-      "title": "Platform Extractivism: Data Work and the People Powering Artificial Intelligence",
-      "date": "December 2, 2026",
-      "url": "https://srinstitute.utoronto.ca/events-archive/platform-extractivism-posada",
-      "departments": [
-        "Schwartz Reisman Institute for Technology and Society"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "2026 SRI Graduate Symposium",
       "date": "December 4, 2026",
       "url": "https://srinstitute.utoronto.ca/events-archive/sri-graduate-symposium-2026",
@@ -962,9 +930,9 @@
       ]
     },
     {
-      "title": "MITO2026 International Conference",
-      "date": "November 30 to December 1, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/mito2026-international-conference",
+      "title": "Temerty Centre Speaker Series: Dr. Amir Rahmani & Dr. Stephen Schueller (Dec. 3)",
+      "date": "December 3, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/temerty-centre-speaker-series-dr-amir-rahmani-dr-stephen-schueller-dec-3",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -973,9 +941,9 @@
       ]
     },
     {
-      "title": "Free Webinar: Unlocking the Power of Coaching in",
-      "date": "December 1, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health",
+      "title": "Community-Engaged Research from Principles to Practice 2: Understanding Cultural & Population Variation in Research",
+      "date": "December 3, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/community-engaged-research-principles-practice-2-understanding-cultural-population-variation",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -984,9 +952,9 @@
       ]
     },
     {
-      "title": "Get Talking! Bench to clinic: challenges to",
-      "date": "December 1, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/get-talking-bench-clinic-challenges-innovation",
+      "title": "Deadline to submit detailed appraisal section of Royal Society of Canada nominations to RIHSE for editorial support",
+      "date": "December 4, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/deadline-submit-detailed-appraisal-section-royal-society-canada-nominations-rihse-editorial",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -995,9 +963,9 @@
       ]
     },
     {
-      "title": "Women Adapting to the Taliban: From Creative Resistance to Digital Education",
-      "date": "December 1, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/women-adapting-to-the-taliban-from-creative-resistance-to-digital-education/",
+      "title": "Sacred Music in a Sacred Space: December",
+      "date": "December 4, 2026",
+      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
       "departments": [
         "Trinity College"
       ],
@@ -1009,17 +977,6 @@
       "title": "Faculty of Divinity: Kierkegaard Circle | Lecture: World-Pictures and Imaginative Empathy (opens in new tab)",
       "date": "December 4, 2026",
       "url": "https://sites.utoronto.ca/kierkegaard/upcoming.htm",
-      "departments": [
-        "Trinity College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Sacred Music in a Sacred Space: December",
-      "date": "December 4, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
       "departments": [
         "Trinity College"
       ],
@@ -1050,22 +1007,11 @@
       ]
     },
     {
-      "title": "U of T Startup Holiday Market 2026",
-      "date": "December 2, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/uoft-startup-holiday-market-2026/",
+      "title": "Beyond Sciences Initiative: 12th Annual Conference – International and Online (opens in new tab)",
+      "date": "February 27, 2027",
+      "url": "https://www.beyondsciences.org/conference2027/",
       "departments": [
-        "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "UTE Winter Social",
-      "date": "December 2, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/ute-winter-social/",
-      "departments": [
-        "U of T Entrepreneurship"
+        "Trinity College"
       ],
       "sources": [
         "U of T"
@@ -1086,6 +1032,39 @@
       "title": "Beyond Excellence: The Courage to Evolve",
       "date": "December 3, 2026",
       "url": "https://entrepreneurs.utoronto.ca/event/beyond-excellence-the-courage-to-evolve/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "MedCP's Lessons from Leaders | From Research to Venture: Insights from Founders",
+      "date": "December 9, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/medcps-lessons-from-leaders-from-research-to-venture-insights-from-founders/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "From Books to Claim: Get SR&ED Right With Less Work",
+      "date": "December 10, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/from-books-to-claim-get-sred-right-with-less-work/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
+      "date": "December 16, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
       "departments": [
         "U of T Entrepreneurship"
       ],
