@@ -1,24 +1,13 @@
 {
-  "updated_at": "2026-12-04T19:46:20.973341+00:00",
+  "updated_at": "2026-12-05T19:21:20.730738+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "CPE Speaker Series: Strategic Placement and Accessibility of Naloxone Kits in Canadian Communities",
-      "date": "December 4, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/cpe-speaker-series-strategic-placement-and-accessibility-of-naloxone-kits-in-canadian-communities/",
-      "departments": [
-        "U of T"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "STAGE ISSS: Mingyao Li",
-      "date": "December 4, 2026",
-      "url": "https://canssiontario.utoronto.ca/event/isss-mingyao-li/",
+      "title": "STAGE ISSS: Laura Arbour",
+      "date": "December 5, 2026",
+      "url": "https://canssiontario.utoronto.ca/event/isss-laura-arbour/",
       "departments": [
         "CANSSI Ontario"
       ],
@@ -27,33 +16,44 @@
       ]
     },
     {
-      "title": "Drawing across the Disciplines: Fieldwork Workshop - Dec. 4, 2026",
-      "date": "December 4, 2026",
-      "url": "https://cris.utoronto.ca/event/drawing-across-the-disciplines-fieldwork-workshop-dec-4-2026/",
+      "title": "STAGE International Speaker Seminar Series – Dr. Laura Arbour",
+      "date": "December 5, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/stage-international-speaker-seminar-series-dr-laura-arbour/",
       "departments": [
-        "Centre for Research & Innovation Support"
+        "U of T"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "BRN Thought Leaders: Approaches to AI, Trust and Community",
-      "date": "December 4, 2026",
-      "url": "https://brn.utoronto.ca/event/brn-thought-leaders-approaches-to-ai-trust-and-community/",
+      "title": "PianoFest",
+      "date": "December 5, 2026",
+      "url": "https://music.utoronto.ca/event/261205-pianofest",
       "departments": [
-        "Black Research Network"
+        "Faculty of Music"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "2026 SRI Graduate Symposium",
-      "date": "December 4, 2026",
-      "url": "https://srinstitute.utoronto.ca/events-archive/sri-graduate-symposium-2026",
+      "title": "University of Toronto Symphony Orchestra: Palej Ordo Coronationis",
+      "date": "December 5, 2026",
+      "url": "https://music.utoronto.ca/event/261205-utso",
       "departments": [
-        "Schwartz Reisman Institute for Technology and Society"
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Advent Carol Service & Social",
+      "date": "December 6, 2026",
+      "url": "https://www.trinity.utoronto.ca/event/advent-carol-service-social/",
+      "departments": [
+        "Trinity College"
       ],
       "sources": [
         "U of T"
@@ -137,22 +137,22 @@
       ]
     },
     {
-      "title": "STAGE ISSS: Laura Arbour",
-      "date": "December 5, 2026",
-      "url": "https://canssiontario.utoronto.ca/event/isss-laura-arbour/",
+      "title": "How to Evaluate Your Research Impact Activities – CRIS",
+      "date": "February 4, 2027",
+      "url": "https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/",
       "departments": [
-        "CANSSI Ontario"
+        "Black Research Network"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "BMO Lab Open Studios",
-      "date": "September 25 to December 4, 2026",
-      "url": "https://www.cdtps.utoronto.ca/events/bmo-lab-open-studios",
+      "title": "A Celebration of Black History Through Music – Faculty of Music",
+      "date": "February 6, 2027",
+      "url": "https://brn.utoronto.ca/event/a-celebration-of-black-history-through-music-faculty-of-music-3/",
       "departments": [
-        "Centre for Drama, Theatre and Performance Studies"
+        "Black Research Network"
       ],
       "sources": [
         "U of T"
@@ -247,17 +247,6 @@
       ]
     },
     {
-      "title": "Kant & Post-Kantian German Philosophy Group Talk (Giuliano Infantino)",
-      "date": "December 4, 2026",
-      "url": "https://philosophy.utoronto.ca/event/kant-post-kantian-german-philosophy-group-talk-giuliano-infantino/",
-      "departments": [
-        "Department of Philosophy"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Logic and Philosophy of Science Group (Gordon Belot, Michigan)",
       "date": "December 8, 2026",
       "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-gordon-belot-michigan/",
@@ -294,6 +283,17 @@
       "title": "Logic and Philosophy of Science Group (Jennifer Jhun, Duke)",
       "date": "February 25, 2027",
       "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-jennifer-jhun-duke/",
+      "departments": [
+        "Department of Philosophy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Global Philosophy Research Interest Group Talk (Jeannie Miller, University of Toronto)",
+      "date": "March 4, 2027",
+      "url": "https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/",
       "departments": [
         "Department of Philosophy"
       ],
@@ -346,6 +346,17 @@
       ]
     },
     {
+      "title": "Pop-Up Cinematheque Season 3: Portrait of Arshile on 35mm and Donation on DCP!",
+      "date": "December 7, 2026",
+      "url": "https://www.artsci.utoronto.ca/events/pop-cinematheque-season-3-portrait-arshile-35mm-and-donation-dcp",
+      "departments": [
+        "Faculty of Arts & Science"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Schwartz-Reisman International Conference in Jewish Studies:",
       "date": "December 9, 2026",
       "url": "https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies",
@@ -390,17 +401,6 @@
       ]
     },
     {
-      "title": "Writing as Thinking: A Short Practice in Essay and Argument",
-      "date": "January 18, 2027",
-      "url": "https://www.artsci.utoronto.ca/events/writing-thinking-short-practice-essay-and-argument",
-      "departments": [
-        "Faculty of Arts & Science"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Brain Break",
       "date": "December 7, 2026",
       "url": "https://kpe.utoronto.ca/mon-12072026-1200/brain-break",
@@ -424,8 +424,8 @@
     },
     {
       "title": "PianoFest",
-      "date": "December 4, 2026",
-      "url": "https://music.utoronto.ca/event/261204-pianofest",
+      "date": "December 6, 2026",
+      "url": "https://music.utoronto.ca/event/261206-pianofest",
       "departments": [
         "Faculty of Music"
       ],
@@ -434,9 +434,9 @@
       ]
     },
     {
-      "title": "Wind Symphony: Surroundings",
-      "date": "December 4, 2026",
-      "url": "https://music.utoronto.ca/event/261204-wind-symphony",
+      "title": "Masterclass: Quinn Kelsey, baritone",
+      "date": "December 6, 2026",
+      "url": "https://music.utoronto.ca/event/261206-masterclass-quinn-kelsey",
       "departments": [
         "Faculty of Music"
       ],
@@ -445,31 +445,9 @@
       ]
     },
     {
-      "title": "Lobby Concert: Trombone Studio",
-      "date": "December 4, 2026",
-      "url": "https://music.utoronto.ca/event/261204-lobby-concert-trombone-studio",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "University of Toronto Symphony Orchestra: Palej Ordo Coronationis",
-      "date": "December 5, 2026",
-      "url": "https://music.utoronto.ca/event/261205-utso",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "PianoFest",
-      "date": "December 5, 2026",
-      "url": "https://music.utoronto.ca/event/261205-pianofest",
+      "title": "Brass Chamber Music",
+      "date": "December 7, 2026",
+      "url": "https://music.utoronto.ca/event/261207-brass-chamber-music",
       "departments": [
         "Faculty of Music"
       ],
@@ -533,39 +511,6 @@
       ]
     },
     {
-      "title": "Wellness Packages and Therapy Dogs",
-      "date": "December 4, 2026",
-      "url": "https://harthouse.ca/events/wellness-packages-and-therapy-dogs/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Hart House Jazz Choir Concerts",
-      "date": "December 4, 2026",
-      "url": "https://harthouse.ca/events/hart-house-choir-concerts/2026/12/04/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Rest Space Recovery Session",
-      "date": "December 4, 2026",
-      "url": "https://harthouse.ca/events/rest-space-recovery/2026/12/04/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Mahjong Mondays",
       "date": "December 7, 2026",
       "url": "https://harthouse.ca/events/mahjong-mondays/2026/12/07/",
@@ -588,6 +533,39 @@
       ]
     },
     {
+      "title": "The Weekly Social Stop",
+      "date": "December 8, 2026",
+      "url": "https://harthouse.ca/events/weekly-social-stop/2026/12/08/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Darkroom Artist-in-Residence Open Hours",
+      "date": "December 8, 2026",
+      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/08/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Hart House Hubs",
+      "date": "December 8, 2026",
+      "url": "https://harthouse.ca/events/hart-house-hubs/2026/12/08/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Over and Over Again: JHI 2026-27 Art Exhibition",
       "date": "June 17, 2027",
       "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
@@ -599,9 +577,9 @@
       ]
     },
     {
-      "title": "Architectural Studies (BAAS) Info Session",
+      "title": "fORUM: Rouzbeh Akhbari with Shahram Khosravi",
       "date": "December 8, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session",
+      "url": "https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi",
       "departments": [
         "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
@@ -610,9 +588,9 @@
       ]
     },
     {
-      "title": "fORUM: Rouzbeh Akhbari with Shahram Khosravi",
+      "title": "Architectural Studies (BAAS) Info Session",
       "date": "December 8, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi",
+      "url": "https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session",
       "departments": [
         "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
@@ -831,17 +809,6 @@
       ]
     },
     {
-      "title": "The Art of Intercultural Education - Dr. Cindy",
-      "date": "November 10 to December 14, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "The Art of Intercultural Education",
       "date": "November 10 to December 14, 2026",
       "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-0",
@@ -853,9 +820,9 @@
       ]
     },
     {
-      "title": "Deadline to submit detailed appraisal section of Royal Society of Canada nominations to RIHSE for editorial support",
-      "date": "December 4, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/deadline-submit-detailed-appraisal-section-royal-society-canada-nominations-rihse-editorial",
+      "title": "The Art of Intercultural Education - Dr. Cindy",
+      "date": "November 10 to December 14, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -886,33 +853,11 @@
       ]
     },
     {
-      "title": "Faculty of Divinity: Kierkegaard Circle | Lecture: World-Pictures and Imaginative Empathy (opens in new tab)",
-      "date": "December 4, 2026",
-      "url": "https://sites.utoronto.ca/kierkegaard/upcoming.htm",
+      "title": "SSHRC Insight Development Grant (IDG): Strategies for",
+      "date": "December 11, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/sshrc-insight-development-grant-idg-strategies-success",
       "departments": [
-        "Trinity College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Sacred Music in a Sacred Space: December",
-      "date": "December 4, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/sacred-music-in-a-sacred-space-december/",
-      "departments": [
-        "Trinity College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Advent Carol Service & Social",
-      "date": "December 6, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/advent-carol-service-social/",
-      "departments": [
-        "Trinity College"
+        "Temerty Faculty of Medicine"
       ],
       "sources": [
         "U of T"
