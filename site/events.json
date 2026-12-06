@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-05T19:21:20.730738+00:00",
+  "updated_at": "2026-12-06T19:21:51.140205+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "STAGE ISSS: Laura Arbour",
-      "date": "December 5, 2026",
-      "url": "https://canssiontario.utoronto.ca/event/isss-laura-arbour/",
+      "title": "Advent Carol Service & Social",
+      "date": "December 6, 2026",
+      "url": "https://www.trinity.utoronto.ca/event/advent-carol-service-social/",
       "departments": [
-        "CANSSI Ontario"
+        "Trinity College"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "STAGE International Speaker Seminar Series – Dr. Laura Arbour",
-      "date": "December 5, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/stage-international-speaker-seminar-series-dr-laura-arbour/",
+      "title": "Masterclass: Quinn Kelsey, baritone",
+      "date": "December 6, 2026",
+      "url": "https://music.utoronto.ca/event/261206-masterclass-quinn-kelsey",
       "departments": [
-        "U of T"
+        "Faculty of Music"
       ],
       "sources": [
         "U of T"
@@ -28,32 +28,32 @@
     },
     {
       "title": "PianoFest",
-      "date": "December 5, 2026",
-      "url": "https://music.utoronto.ca/event/261205-pianofest",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "University of Toronto Symphony Orchestra: Palej Ordo Coronationis",
-      "date": "December 5, 2026",
-      "url": "https://music.utoronto.ca/event/261205-utso",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Advent Carol Service & Social",
       "date": "December 6, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/advent-carol-service-social/",
+      "url": "https://music.utoronto.ca/event/261206-pianofest",
       "departments": [
-        "Trinity College"
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Nick Kindler on \"The Narrative Effect\"",
+      "date": "December 7, 2026",
+      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/december-7---nick-kindler/",
+      "departments": [
+        "Rotman School of Management"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "St. Michael’s Schola Cantorum Concert",
+      "date": "December 7, 2026",
+      "url": "https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert",
+      "departments": [
+        "St. Michael’s College"
       ],
       "sources": [
         "U of T"
@@ -236,9 +236,9 @@
       ]
     },
     {
-      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
-      "date": "November 18 to December 25, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
+      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
+      "date": "November 18 to December 26, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
       "departments": [
         "Dalla Lana School of Public Health"
       ],
@@ -357,9 +357,9 @@
       ]
     },
     {
-      "title": "Schwartz-Reisman International Conference in Jewish Studies:",
+      "title": "Computer Science Project Showcase",
       "date": "December 9, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies",
+      "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -368,9 +368,9 @@
       ]
     },
     {
-      "title": "Computer Science Project Showcase",
+      "title": "Schwartz-Reisman International Conference in Jewish Studies:",
       "date": "December 9, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase",
+      "url": "https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -423,20 +423,9 @@
       ]
     },
     {
-      "title": "PianoFest",
-      "date": "December 6, 2026",
-      "url": "https://music.utoronto.ca/event/261206-pianofest",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Masterclass: Quinn Kelsey, baritone",
-      "date": "December 6, 2026",
-      "url": "https://music.utoronto.ca/event/261206-masterclass-quinn-kelsey",
+      "title": "Lobby Concert: Steel Pan Ensemble",
+      "date": "December 7, 2026",
+      "url": "https://music.utoronto.ca/event/261207-steel-pan",
       "departments": [
         "Faculty of Music"
       ],
@@ -448,6 +437,17 @@
       "title": "Brass Chamber Music",
       "date": "December 7, 2026",
       "url": "https://music.utoronto.ca/event/261207-brass-chamber-music",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Lobby Concert: Brazilian Music Ensemble",
+      "date": "December 8, 2026",
+      "url": "https://music.utoronto.ca/event/261208-brazilian-music-ensemble",
       "departments": [
         "Faculty of Music"
       ],
@@ -533,17 +533,6 @@
       ]
     },
     {
-      "title": "The Weekly Social Stop",
-      "date": "December 8, 2026",
-      "url": "https://harthouse.ca/events/weekly-social-stop/2026/12/08/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Darkroom Artist-in-Residence Open Hours",
       "date": "December 8, 2026",
       "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/08/",
@@ -558,6 +547,17 @@
       "title": "Hart House Hubs",
       "date": "December 8, 2026",
       "url": "https://harthouse.ca/events/hart-house-hubs/2026/12/08/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Bridge Club Weekly Duplicate Game",
+      "date": "December 8, 2026",
+      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/08/",
       "departments": [
         "Hart House"
       ],
@@ -654,17 +654,6 @@
       ]
     },
     {
-      "title": "Nick Kindler on \"The Narrative Effect\"",
-      "date": "December 7, 2026",
-      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/december-7---nick-kindler/",
-      "departments": [
-        "Rotman School of Management"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Rotman Documentary Insights presents \"Setting the Tempo: Building Canada's First WNBA Franchise\"",
       "date": "December 9, 2026",
       "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/",
@@ -710,9 +699,9 @@
       ]
     },
     {
-      "title": "St. Michael’s Schola Cantorum Concert",
-      "date": "December 7, 2026",
-      "url": "https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert",
+      "title": "SMC Christmas Market",
+      "date": "December 9, 2026",
+      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
       "departments": [
         "St. Michael’s College"
       ],
@@ -724,17 +713,6 @@
       "title": "Collegium Meeting",
       "date": "December 9, 2026",
       "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
-      "departments": [
-        "St. Michael’s College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "SMC Christmas Market",
-      "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
       "departments": [
         "St. Michael’s College"
       ],
@@ -853,9 +831,9 @@
       ]
     },
     {
-      "title": "SSHRC Insight Development Grant (IDG): Strategies for",
+      "title": "Multidisciplinary Gynecologic Oncology Annual Lecture Series",
       "date": "December 11, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/sshrc-insight-development-grant-idg-strategies-success",
+      "url": "https://temertymedicine.utoronto.ca/event/multidisciplinary-gynecologic-oncology-annual-lecture-series-mygoals-1",
       "departments": [
         "Temerty Faculty of Medicine"
       ],

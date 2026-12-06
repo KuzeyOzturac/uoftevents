@@ -3,44 +3,44 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fcanssiontario.utoronto.ca%2Fevent%2Fisss-laura-arbour%2F@uoftevents
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:STAGE ISSS: Laura Arbour
-DESCRIPTION:Verify time\, location\, and registration: https://canssiontario.utoronto.ca/event/isss-laura-arbour/
-URL:https://canssiontario.utoronto.ca/event/isss-laura-arbour/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fstage-international-speaker-seminar-series-dr-laura-arbour%2F@uoftevents
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:STAGE International Speaker Seminar Series – Dr. Laura Arbour
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/stage-international-speaker-seminar-series-dr-laura-arbour/
-URL:https://www.dlsph.utoronto.ca/event/stage-international-speaker-seminar-series-dr-laura-arbour/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261205-pianofest@uoftevents
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:PianoFest
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261205-pianofest
-URL:https://music.utoronto.ca/event/261205-pianofest
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261205-utso@uoftevents
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:University of Toronto Symphony Orchestra: Palej Ordo Coronationis
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261205-utso
-URL:https://music.utoronto.ca/event/261205-utso
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fadvent-carol-service-social%2F@uoftevents
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Advent Carol Service & Social
 DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/advent-carol-service-social/
 URL:https://www.trinity.utoronto.ca/event/advent-carol-service-social/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261206-masterclass-quinn-kelsey@uoftevents
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Masterclass: Quinn Kelsey\, baritone
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261206-masterclass-quinn-kelsey
+URL:https://music.utoronto.ca/event/261206-masterclass-quinn-kelsey
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261206-pianofest@uoftevents
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PianoFest
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261206-pianofest
+URL:https://music.utoronto.ca/event/261206-pianofest
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2026%2Fdecember-2026%2Fdecember-7---nick-kindler%2F@uoftevents
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Nick Kindler on "The Narrative Effect"
+DESCRIPTION:Verify time\, location\, and registration: https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/december-7---nick-kindler/
+URL:https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/december-7---nick-kindler/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fst-michaels-schola-cantorum-concert@uoftevents
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:St. Michael’s Schola Cantorum Concert
+DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert
+URL:https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -171,12 +171,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoront
 URL:https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
-URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
+URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-gordon-belot-michigan%2F@uoftevents
@@ -259,20 +259,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoron
 URL:https://www.artsci.utoronto.ca/events/pop-cinematheque-season-3-portrait-arshile-35mm-and-donation-dcp
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Fschwartz-reisman-international-conference-jewish-studies@uoftevents
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Schwartz-Reisman International Conference in Jewish Studies:
-DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies
-URL:https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Fcomputer-science-project-showcase@uoftevents
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Computer Science Project Showcase
 DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/computer-science-project-showcase
 URL:https://www.artsci.utoronto.ca/events/computer-science-project-showcase
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Fschwartz-reisman-international-conference-jewish-studies@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Schwartz-Reisman International Conference in Jewish Studies:
+DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies
+URL:https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Fislam-canadian-story-book-launch-muslims-canada-archives@uoftevents
@@ -307,20 +307,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://kpe.utoronto.ca/t
 URL:https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261206-pianofest@uoftevents
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:PianoFest
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261206-pianofest
-URL:https://music.utoronto.ca/event/261206-pianofest
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261206-masterclass-quinn-kelsey@uoftevents
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Masterclass: Quinn Kelsey\, baritone
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261206-masterclass-quinn-kelsey
-URL:https://music.utoronto.ca/event/261206-masterclass-quinn-kelsey
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261207-steel-pan@uoftevents
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Lobby Concert: Steel Pan Ensemble
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261207-steel-pan
+URL:https://music.utoronto.ca/event/261207-steel-pan
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261207-brass-chamber-music@uoftevents
@@ -329,6 +321,14 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:Brass Chamber Music
 DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261207-brass-chamber-music
 URL:https://music.utoronto.ca/event/261207-brass-chamber-music
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261208-brazilian-music-ensemble@uoftevents
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Lobby Concert: Brazilian Music Ensemble
+DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261208-brazilian-music-ensemble
+URL:https://music.utoronto.ca/event/261208-brazilian-music-ensemble
 END:VEVENT
 BEGIN:VEVENT
 UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2Fmeforum-Jan@uoftevents
@@ -387,14 +387,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/even
 URL:https://harthouse.ca/events/barbershop/2026/12/07/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fweekly-social-stop%2F2026%2F12%2F08%2F@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:The Weekly Social Stop
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/weekly-social-stop/2026/12/08/
-URL:https://harthouse.ca/events/weekly-social-stop/2026/12/08/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F08%2F@uoftevents
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
@@ -409,6 +401,14 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:Hart House Hubs
 DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/hart-house-hubs/2026/12/08/
 URL:https://harthouse.ca/events/hart-house-hubs/2026/12/08/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F08%2F@uoftevents
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Bridge Club Weekly Duplicate Game
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/08/
+URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/08/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
@@ -475,14 +475,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto
 URL:https://www.oise.utoronto.ca/cbse/events/01-26-27-black-education-symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2026%2Fdecember-2026%2Fdecember-7---nick-kindler%2F@uoftevents
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Nick Kindler on "The Narrative Effect"
-DESCRIPTION:Verify time\, location\, and registration: https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/december-7---nick-kindler/
-URL:https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/december-7---nick-kindler/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2026%2Fdecember-2026%2Fdec-9-rotman-doc-insights-setting-the-tempo%2F@uoftevents
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
@@ -515,12 +507,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.rotman.utoron
 URL:https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2027/january-2027/jan-19---patricia-faison-hewlin/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fst-michaels-schola-cantorum-concert@uoftevents
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:St. Michael’s Schola Cantorum Concert
-DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert
-URL:https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert
+UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fsmc-christmas-market@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:SMC Christmas Market
+DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/smc-christmas-market
+URL:https://stmikes.utoronto.ca/event/smc-christmas-market
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fcollegium-meeting-3@uoftevents
@@ -529,14 +521,6 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:Collegium Meeting
 DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/collegium-meeting-3
 URL:https://stmikes.utoronto.ca/event/collegium-meeting-3
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fsmc-christmas-market@uoftevents
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:SMC Christmas Market
-DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/smc-christmas-market
-URL:https://stmikes.utoronto.ca/event/smc-christmas-market
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fschoolofcities.utoronto.ca%2Fevent%2Fknowledge-cafe-mobilizing-justice-addressing-transport-poverty-in-canada%2F@uoftevents
@@ -619,12 +603,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.u
 URL:https://temertymedicine.utoronto.ca/event/research-venture-insights-founders-medcps-lessons-leaders
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fsshrc-insight-development-grant-idg-strategies-success@uoftevents
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fmultidisciplinary-gynecologic-oncology-annual-lecture-series-mygoals-1@uoftevents
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:SSHRC Insight Development Grant (IDG): Strategies for
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/sshrc-insight-development-grant-idg-strategies-success
-URL:https://temertymedicine.utoronto.ca/event/sshrc-insight-development-grant-idg-strategies-success
+SUMMARY:Multidisciplinary Gynecologic Oncology Annual Lecture Series
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/multidisciplinary-gynecologic-oncology-annual-lecture-series-mygoals-1
+URL:https://temertymedicine.utoronto.ca/event/multidisciplinary-gynecologic-oncology-annual-lecture-series-mygoals-1
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fis-canada-prepared-for-its-aging-population%2F@uoftevents
