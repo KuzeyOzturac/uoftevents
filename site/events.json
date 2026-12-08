@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-08T00:34:34.152222+00:00",
+  "updated_at": "2026-12-08T22:27:04.281606+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "Nick Kindler on \"The Narrative Effect\"",
-      "date": "December 7, 2026",
-      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/december-7---nick-kindler/",
+      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
+      "date": "December 8, 2026",
+      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-08/",
       "departments": [
-        "Rotman School of Management"
+        "Faculty of Applied Science and Engineering"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "St. Michael’s Schola Cantorum Concert",
-      "date": "December 7, 2026",
-      "url": "https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert",
+      "title": "Logic and Philosophy of Science Group (Gordon Belot, Michigan)",
+      "date": "December 8, 2026",
+      "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-gordon-belot-michigan/",
       "departments": [
-        "St. Michael’s College"
+        "Department of Philosophy"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Nobel Week at U of T",
-      "date": "December 7 to December 10, 2026",
-      "url": "https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026",
+      "title": "fORUM: Rouzbeh Akhbari with Shahram Khosravi",
+      "date": "December 8, 2026",
+      "url": "https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi",
       "departments": [
-        "U of T St. George"
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Barbershop",
-      "date": "December 7, 2026",
-      "url": "https://harthouse.ca/events/barbershop/2026/12/07/",
+      "title": "Betting Their Futures: Gambling Harm and the Integrity of Canadian University Sport",
+      "date": "December 8, 2026",
+      "url": "https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport",
       "departments": [
-        "Hart House"
+        "Faculty of Kinesiology & Physical Education"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Mahjong Mondays",
-      "date": "December 7, 2026",
-      "url": "https://harthouse.ca/events/mahjong-mondays/2026/12/07/",
+      "title": "Architectural Studies (BAAS) Info Session",
+      "date": "December 8, 2026",
+      "url": "https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session",
       "departments": [
-        "Hart House"
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
       "sources": [
         "U of T"
@@ -126,6 +126,17 @@
       ]
     },
     {
+      "title": "Community-Engaged Research from Principles to Practice – CRIS",
+      "date": "January 20, 2027",
+      "url": "https://brn.utoronto.ca/event/community-engaged-research-from-principles-to-practice-cris/",
+      "departments": [
+        "Black Research Network"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
       "date": "January 21, 2027",
       "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
@@ -137,20 +148,9 @@
       ]
     },
     {
-      "title": "How to Evaluate Your Research Impact Activities – CRIS",
-      "date": "February 4, 2027",
-      "url": "https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/",
-      "departments": [
-        "Black Research Network"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "A Celebration of Black History Through Music – Faculty of Music",
-      "date": "February 6, 2027",
-      "url": "https://brn.utoronto.ca/event/a-celebration-of-black-history-through-music-faculty-of-music-3/",
+      "title": "Financial Strategy for Research Portfolios – CRIS",
+      "date": "January 21, 2027",
+      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
       "departments": [
         "Black Research Network"
       ],
@@ -236,22 +236,11 @@
       ]
     },
     {
-      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
-      "date": "November 18 to December 26, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
+      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
+      "date": "November 18 to December 25, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
       "departments": [
         "Dalla Lana School of Public Health"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Logic and Philosophy of Science Group (Gordon Belot, Michigan)",
-      "date": "December 8, 2026",
-      "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-gordon-belot-michigan/",
-      "departments": [
-        "Department of Philosophy"
       ],
       "sources": [
         "U of T"
@@ -280,33 +269,22 @@
       ]
     },
     {
+      "title": "Logic and Philosophy of Science Group (Ahmad Elabbar, Cambridge)",
+      "date": "January 13, 2027",
+      "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-ahmad-elabbar-cambridge/",
+      "departments": [
+        "Department of Philosophy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Logic and Philosophy of Science Group (Jennifer Jhun, Duke)",
       "date": "February 25, 2027",
       "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-jennifer-jhun-duke/",
       "departments": [
         "Department of Philosophy"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Continental Philosophy Research Group (Kaitlyn Creasy, CSU Bernardino)",
-      "date": "March 4, 2027",
-      "url": "https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/",
-      "departments": [
-        "Department of Philosophy"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 8, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-08/",
-      "departments": [
-        "Faculty of Applied Science and Engineering"
       ],
       "sources": [
         "U of T"
@@ -340,17 +318,6 @@
       "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/",
       "departments": [
         "Faculty of Applied Science and Engineering"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Pop-Up Cinematheque Season 3: Portrait of Arshile on 35mm and Donation on DCP!",
-      "date": "December 7, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/pop-cinematheque-season-3-portrait-arshile-35mm-and-donation-dcp",
-      "departments": [
-        "Faculty of Arts & Science"
       ],
       "sources": [
         "U of T"
@@ -401,44 +368,11 @@
       ]
     },
     {
-      "title": "Brain Break",
-      "date": "December 7, 2026",
-      "url": "https://kpe.utoronto.ca/mon-12072026-1200/brain-break",
+      "title": "Writing as Thinking: A Short Practice in Essay and Argument",
+      "date": "January 18, 2027",
+      "url": "https://www.artsci.utoronto.ca/events/writing-thinking-short-practice-essay-and-argument",
       "departments": [
-        "Faculty of Kinesiology & Physical Education"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Betting Their Futures: Gambling Harm and the Integrity of Canadian University Sport",
-      "date": "December 8, 2026",
-      "url": "https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport",
-      "departments": [
-        "Faculty of Kinesiology & Physical Education"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Brass Chamber Music",
-      "date": "December 7, 2026",
-      "url": "https://music.utoronto.ca/event/261207-brass-chamber-music",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Lobby Concert: Steel Pan Ensemble",
-      "date": "December 7, 2026",
-      "url": "https://music.utoronto.ca/event/261207-steel-pan",
-      "departments": [
-        "Faculty of Music"
+        "Faculty of Arts & Science"
       ],
       "sources": [
         "U of T"
@@ -533,6 +467,28 @@
       ]
     },
     {
+      "title": "Bridge Club Weekly Duplicate Game",
+      "date": "December 8, 2026",
+      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/08/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "The Weekly Social Stop",
+      "date": "December 8, 2026",
+      "url": "https://harthouse.ca/events/weekly-social-stop/2026/12/08/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Darkroom Artist-in-Residence Open Hours",
       "date": "December 8, 2026",
       "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/08/",
@@ -555,9 +511,9 @@
       ]
     },
     {
-      "title": "Bridge Club Weekly Duplicate Game",
-      "date": "December 8, 2026",
-      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/08/",
+      "title": "Fuel up for Finals",
+      "date": "December 9, 2026",
+      "url": "https://harthouse.ca/events/fuel-up-for-finals/",
       "departments": [
         "Hart House"
       ],
@@ -571,28 +527,6 @@
       "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
       "departments": [
         "Jackman Humanities Institute"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "fORUM: Rouzbeh Akhbari with Shahram Khosravi",
-      "date": "December 8, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi",
-      "departments": [
-        "John H. Daniels Faculty of Architecture, Landscape, and Design"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Architectural Studies (BAAS) Info Session",
-      "date": "December 8, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session",
-      "departments": [
-        "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
       "sources": [
         "U of T"
@@ -699,11 +633,11 @@
       ]
     },
     {
-      "title": "Collegium Meeting",
-      "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
+      "title": "Judy Eaton on Apologies, Trust and Building Stronger Relationships",
+      "date": "January 21, 2027",
+      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2027/january-2027/jan-21-judy-eaton/",
       "departments": [
-        "St. Michael’s College"
+        "Rotman School of Management"
       ],
       "sources": [
         "U of T"
@@ -713,6 +647,17 @@
       "title": "SMC Christmas Market",
       "date": "December 9, 2026",
       "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
+      "departments": [
+        "St. Michael’s College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Collegium Meeting",
+      "date": "December 9, 2026",
+      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
       "departments": [
         "St. Michael’s College"
       ],
@@ -732,9 +677,31 @@
       ]
     },
     {
+      "title": "SOCIAL | Community-led equitable climate adaptation in Indian cities",
+      "date": "January 13, 2027",
+      "url": "https://schoolofcities.utoronto.ca/event/social-community-led-equitable-climate-adaptation-in-indian-cities/",
+      "departments": [
+        "School of Cities"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Knowledge Cafe: The paradox of prioritization in public sector algorithms",
       "date": "January 20, 2027",
       "url": "https://schoolofcities.utoronto.ca/event/knowledge-cafe-the-paradox-of-prioritization-in-public-sector-algorithms/",
+      "departments": [
+        "School of Cities"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Stories of Change: The global shift to urban vitality",
+      "date": "January 28, 2027",
+      "url": "https://schoolofcities.utoronto.ca/event/women-changing-cities-toronto-book-launch/",
       "departments": [
         "School of Cities"
       ],
@@ -809,9 +776,9 @@
       ]
     },
     {
-      "title": "Temerty Medicine Research Excellence Awards - Full Application",
-      "date": "December 7, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/temerty-medicine-research-excellence-awards-full-application-deadline",
+      "title": "From Research to Venture: Insights from Founders (Med CP's Lessons from",
+      "date": "December 9, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/research-venture-insights-founders-medcps-lessons-leaders",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -820,9 +787,9 @@
       ]
     },
     {
-      "title": "From Research to Venture: Insights from Founders (Med CP's Lessons from",
-      "date": "December 9, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/research-venture-insights-founders-medcps-lessons-leaders",
+      "title": "SSHRC Insight Development Grant (IDG): Strategies for",
+      "date": "December 11, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/sshrc-insight-development-grant-idg-strategies-success",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -919,11 +886,11 @@
       ]
     },
     {
-      "title": "ConnectU: Connecting Students, Creating Community",
-      "date": "September 21 to December 7, 2026",
-      "url": "https://www.utsc.utoronto.ca/hwc/connectu-connecting-students-creating-community",
+      "title": "Nobel Week at U of T",
+      "date": "December 7 to December 10, 2026",
+      "url": "https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026",
       "departments": [
-        "U of T Scarborough"
+        "U of T St. George"
       ],
       "sources": [
         "U of T"
