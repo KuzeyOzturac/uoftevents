@@ -1,42 +1,9 @@
 {
-  "updated_at": "2026-12-06T19:21:51.140205+00:00",
+  "updated_at": "2026-12-08T00:34:34.152222+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
-    {
-      "title": "Advent Carol Service & Social",
-      "date": "December 6, 2026",
-      "url": "https://www.trinity.utoronto.ca/event/advent-carol-service-social/",
-      "departments": [
-        "Trinity College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Masterclass: Quinn Kelsey, baritone",
-      "date": "December 6, 2026",
-      "url": "https://music.utoronto.ca/event/261206-masterclass-quinn-kelsey",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "PianoFest",
-      "date": "December 6, 2026",
-      "url": "https://music.utoronto.ca/event/261206-pianofest",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
     {
       "title": "Nick Kindler on \"The Narrative Effect\"",
       "date": "December 7, 2026",
@@ -54,6 +21,39 @@
       "url": "https://stmikes.utoronto.ca/event/st-michaels-schola-cantorum-concert",
       "departments": [
         "St. Michael’s College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Nobel Week at U of T",
+      "date": "December 7 to December 10, 2026",
+      "url": "https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026",
+      "departments": [
+        "U of T St. George"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Barbershop",
+      "date": "December 7, 2026",
+      "url": "https://harthouse.ca/events/barbershop/2026/12/07/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Mahjong Mondays",
+      "date": "December 7, 2026",
+      "url": "https://harthouse.ca/events/mahjong-mondays/2026/12/07/",
+      "departments": [
+        "Hart House"
       ],
       "sources": [
         "U of T"
@@ -93,9 +93,9 @@
       ]
     },
     {
-      "title": "Fall Engineering Outreach Programs",
-      "date": "November 1 to December 6, 2026",
-      "url": "https://alumni.utoronto.ca/events/fall-engineering-outreach-programs",
+      "title": "How do robots find their way?",
+      "date": "January 13, 2027",
+      "url": "https://alumni.utoronto.ca/events/how-do-robots-find-their-way",
       "departments": [
         "Alumni"
       ],
@@ -291,9 +291,9 @@
       ]
     },
     {
-      "title": "Global Philosophy Research Interest Group Talk (Jeannie Miller, University of Toronto)",
+      "title": "Continental Philosophy Research Group (Kaitlyn Creasy, CSU Bernardino)",
       "date": "March 4, 2027",
-      "url": "https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/",
+      "url": "https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/",
       "departments": [
         "Department of Philosophy"
       ],
@@ -357,9 +357,9 @@
       ]
     },
     {
-      "title": "Computer Science Project Showcase",
+      "title": "Schwartz-Reisman International Conference in Jewish Studies:",
       "date": "December 9, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase",
+      "url": "https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -368,9 +368,9 @@
       ]
     },
     {
-      "title": "Schwartz-Reisman International Conference in Jewish Studies:",
+      "title": "Computer Science Project Showcase",
       "date": "December 9, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies",
+      "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -423,17 +423,6 @@
       ]
     },
     {
-      "title": "Lobby Concert: Steel Pan Ensemble",
-      "date": "December 7, 2026",
-      "url": "https://music.utoronto.ca/event/261207-steel-pan",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Brass Chamber Music",
       "date": "December 7, 2026",
       "url": "https://music.utoronto.ca/event/261207-brass-chamber-music",
@@ -445,9 +434,42 @@
       ]
     },
     {
+      "title": "Lobby Concert: Steel Pan Ensemble",
+      "date": "December 7, 2026",
+      "url": "https://music.utoronto.ca/event/261207-steel-pan",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Lobby Concert: Brazilian Music Ensemble",
       "date": "December 8, 2026",
       "url": "https://music.utoronto.ca/event/261208-brazilian-music-ensemble",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Saxophone Studio Transcription Concert",
+      "date": "December 9, 2026",
+      "url": "https://music.utoronto.ca/event/261209-saxophone-studio",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Aaron Chow, Piano",
+      "date": "December 14, 2026",
+      "url": "https://music.utoronto.ca/event/aaron-chow-piano",
       "departments": [
         "Faculty of Music"
       ],
@@ -505,28 +527,6 @@
       "url": "http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium",
       "departments": [
         "Fields Institute"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Mahjong Mondays",
-      "date": "December 7, 2026",
-      "url": "https://harthouse.ca/events/mahjong-mondays/2026/12/07/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Barbershop",
-      "date": "December 7, 2026",
-      "url": "https://harthouse.ca/events/barbershop/2026/12/07/",
-      "departments": [
-        "Hart House"
       ],
       "sources": [
         "U of T"
@@ -699,9 +699,9 @@
       ]
     },
     {
-      "title": "SMC Christmas Market",
+      "title": "Collegium Meeting",
       "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
+      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
       "departments": [
         "St. Michael’s College"
       ],
@@ -710,9 +710,9 @@
       ]
     },
     {
-      "title": "Collegium Meeting",
+      "title": "SMC Christmas Market",
       "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
+      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
       "departments": [
         "St. Michael’s College"
       ],
@@ -913,17 +913,6 @@
       "url": "https://entrepreneurs.utoronto.ca/event/info-session-ef-hult-prize-2027-qualifiers-competition-at-the-u-of-t-2/",
       "departments": [
         "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Nobel Week at U of T",
-      "date": "December 7 to December 10, 2026",
-      "url": "https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026",
-      "departments": [
-        "U of T St. George"
       ],
       "sources": [
         "U of T"
