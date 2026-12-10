@@ -1,59 +1,60 @@
 {
-  "updated_at": "2026-12-08T22:27:04.281606+00:00",
+  "updated_at": "2026-12-10T01:33:43.870173+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 8, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-08/",
+      "title": "Catalyst Seminar Series: Artificial Intelligence and data",
+      "date": "December 9, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/catalyst-seminar-series-artificial-intelligence-and-data/",
       "departments": [
-        "Faculty of Applied Science and Engineering"
+        "U of T"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Logic and Philosophy of Science Group (Gordon Belot, Michigan)",
-      "date": "December 8, 2026",
-      "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-gordon-belot-michigan/",
+      "title": "Festival of Homiletics",
+      "date": "December 9, 2026",
+      "url": "https://vicu.utoronto.ca/whats-happening/festival-of-homiletics",
       "departments": [
-        "Department of Philosophy"
+        "Victoria College"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "fORUM: Rouzbeh Akhbari with Shahram Khosravi",
-      "date": "December 8, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi",
+      "title": "MedCP's Lessons from Leaders | From Research to Venture: Insights from Founders",
+      "date": "December 9, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/medcps-lessons-from-leaders-from-research-to-venture-insights-from-founders/",
       "departments": [
-        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+        "U of T Entrepreneurship"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Betting Their Futures: Gambling Harm and the Integrity of Canadian University Sport",
-      "date": "December 8, 2026",
-      "url": "https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport",
+      "title": "Rotman Documentary Insights presents \"Setting the Tempo: Building Canada's First WNBA Franchise\"",
+      "date": "December 9, 2026",
+      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/",
       "departments": [
-        "Faculty of Kinesiology & Physical Education"
+        "Rotman School of Management",
+        "U of T St. George"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Architectural Studies (BAAS) Info Session",
-      "date": "December 8, 2026",
-      "url": "https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session",
+      "title": "Collegium Meeting",
+      "date": "December 9, 2026",
+      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
       "departments": [
-        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+        "St. Michael’s College"
       ],
       "sources": [
         "U of T"
@@ -236,9 +237,9 @@
       ]
     },
     {
-      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
-      "date": "November 18 to December 25, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
+      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
+      "date": "November 18 to December 26, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
       "departments": [
         "Dalla Lana School of Public Health"
       ],
@@ -272,6 +273,17 @@
       "title": "Logic and Philosophy of Science Group (Ahmad Elabbar, Cambridge)",
       "date": "January 13, 2027",
       "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-ahmad-elabbar-cambridge/",
+      "departments": [
+        "Department of Philosophy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Logic and Philosophy of Science Group (Agnes Bolinska, South Carolina)",
+      "date": "February 24, 2027",
+      "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-agnes-bolinska-south-carolina/",
       "departments": [
         "Department of Philosophy"
       ],
@@ -379,17 +391,6 @@
       ]
     },
     {
-      "title": "Lobby Concert: Brazilian Music Ensemble",
-      "date": "December 8, 2026",
-      "url": "https://music.utoronto.ca/event/261208-brazilian-music-ensemble",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Saxophone Studio Transcription Concert",
       "date": "December 9, 2026",
       "url": "https://music.utoronto.ca/event/261209-saxophone-studio",
@@ -467,53 +468,53 @@
       ]
     },
     {
-      "title": "Bridge Club Weekly Duplicate Game",
-      "date": "December 8, 2026",
-      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/08/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "The Weekly Social Stop",
-      "date": "December 8, 2026",
-      "url": "https://harthouse.ca/events/weekly-social-stop/2026/12/08/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Darkroom Artist-in-Residence Open Hours",
-      "date": "December 8, 2026",
-      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/08/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Hart House Hubs",
-      "date": "December 8, 2026",
-      "url": "https://harthouse.ca/events/hart-house-hubs/2026/12/08/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Fuel up for Finals",
       "date": "December 9, 2026",
       "url": "https://harthouse.ca/events/fuel-up-for-finals/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 10, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/10/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 11, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/11/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "U of T Drama Coalition Annual General Meeting",
+      "date": "December 11, 2026",
+      "url": "https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Charb Arts Studios Winter Dance Recital",
+      "date": "December 12, 2026",
+      "url": "https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/",
       "departments": [
         "Hart House"
       ],
@@ -588,18 +589,6 @@
       ]
     },
     {
-      "title": "Rotman Documentary Insights presents \"Setting the Tempo: Building Canada's First WNBA Franchise\"",
-      "date": "December 9, 2026",
-      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/",
-      "departments": [
-        "Rotman School of Management",
-        "U of T St. George"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "2027 Economic Outlook Roundtable: Insights on the Year Ahead",
       "date": "January 12, 2027",
       "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2027/january-2027/jan-12---2027-economic-outlook-roundtable-insights-on-the-year-ahead/",
@@ -647,17 +636,6 @@
       "title": "SMC Christmas Market",
       "date": "December 9, 2026",
       "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
-      "departments": [
-        "St. Michael’s College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Collegium Meeting",
-      "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
       "departments": [
         "St. Michael’s College"
       ],
@@ -831,17 +809,6 @@
       ]
     },
     {
-      "title": "MedCP's Lessons from Leaders | From Research to Venture: Insights from Founders",
-      "date": "December 9, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/medcps-lessons-from-leaders-from-research-to-venture-insights-from-founders/",
-      "departments": [
-        "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "From Books to Claim: Get SR&ED Right With Less Work",
       "date": "December 10, 2026",
       "url": "https://entrepreneurs.utoronto.ca/event/from-books-to-claim-get-sred-right-with-less-work/",
@@ -891,17 +858,6 @@
       "url": "https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026",
       "departments": [
         "U of T St. George"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Festival of Homiletics",
-      "date": "December 9, 2026",
-      "url": "https://vicu.utoronto.ca/whats-happening/festival-of-homiletics",
-      "departments": [
-        "Victoria College"
       ],
       "sources": [
         "U of T"

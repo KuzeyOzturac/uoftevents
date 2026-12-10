@@ -3,44 +3,44 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-08%2F@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
-DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-08/
-URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-08/
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fcatalyst-seminar-series-artificial-intelligence-and-data%2F@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Catalyst Seminar Series: Artificial Intelligence and data
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/catalyst-seminar-series-artificial-intelligence-and-data/
+URL:https://www.dlsph.utoronto.ca/event/catalyst-seminar-series-artificial-intelligence-and-data/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-gordon-belot-michigan%2F@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Logic and Philosophy of Science Group (Gordon Belot\, Michigan)
-DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-gordon-belot-michigan/
-URL:https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-gordon-belot-michigan/
+UID:https%3A%2F%2Fvicu.utoronto.ca%2Fwhats-happening%2Ffestival-of-homiletics@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Festival of Homiletics
+DESCRIPTION:Verify time\, location\, and registration: https://vicu.utoronto.ca/whats-happening/festival-of-homiletics
+URL:https://vicu.utoronto.ca/whats-happening/festival-of-homiletics
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1796772600%2Fforum-rouzbeh-akhbari-shahram-khosravi@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:fORUM: Rouzbeh Akhbari with Shahram Khosravi
-DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi
-URL:https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi
+UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fmedcps-lessons-from-leaders-from-research-to-venture-insights-from-founders%2F@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:MedCP's Lessons from Leaders | From Research to Venture: Insights from Founders
+DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/medcps-lessons-from-leaders-from-research-to-venture-insights-from-founders/
+URL:https://entrepreneurs.utoronto.ca/event/medcps-lessons-from-leaders-from-research-to-venture-insights-from-founders/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fkpe.utoronto.ca%2Ftue-12082026-1800%2Fbetting-their-futures-gambling-harm-and-integrity-canadian-university-sport@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Betting Their Futures: Gambling Harm and the Integrity of Canadian University Sport
-DESCRIPTION:Verify time\, location\, and registration: https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport
-URL:https://kpe.utoronto.ca/tue-12082026-1800/betting-their-futures-gambling-harm-and-integrity-canadian-university-sport
+UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2026%2Fdecember-2026%2Fdec-9-rotman-doc-insights-setting-the-tempo%2F@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Rotman Documentary Insights presents "Setting the Tempo: Building Canada's First WNBA Franchise"
+DESCRIPTION:Verify time\, location\, and registration: https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/
+URL:https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1796767200%2Farchitectural-studies-baas-info-session@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Architectural Studies (BAAS) Info Session
-DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session
-URL:https://www.daniels.utoronto.ca/events/1796767200/architectural-studies-baas-info-session
+UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fcollegium-meeting-3@uoftevents
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Collegium Meeting
+DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/collegium-meeting-3
+URL:https://stmikes.utoronto.ca/event/collegium-meeting-3
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -171,12 +171,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoront
 URL:https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
-URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
+URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Faesthetics-reading-group-alexandra-king-simon-fraser-university%2F@uoftevents
@@ -201,6 +201,14 @@ DTEND;VALUE=DATE:20270114
 SUMMARY:Logic and Philosophy of Science Group (Ahmad Elabbar\, Cambridge)
 DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-ahmad-elabbar-cambridge/
 URL:https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-ahmad-elabbar-cambridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-agnes-bolinska-south-carolina%2F@uoftevents
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Logic and Philosophy of Science Group (Agnes Bolinska\, South Carolina)
+DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-agnes-bolinska-south-carolina/
+URL:https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-agnes-bolinska-south-carolina/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-jennifer-jhun-duke%2F@uoftevents
@@ -275,14 +283,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoron
 URL:https://www.artsci.utoronto.ca/events/writing-thinking-short-practice-essay-and-argument
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261208-brazilian-music-ensemble@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Lobby Concert: Brazilian Music Ensemble
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/261208-brazilian-music-ensemble
-URL:https://music.utoronto.ca/event/261208-brazilian-music-ensemble
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2F261209-saxophone-studio@uoftevents
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
@@ -339,44 +339,44 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F08%2F@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Bridge Club Weekly Duplicate Game
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/08/
-URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/08/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fweekly-social-stop%2F2026%2F12%2F08%2F@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:The Weekly Social Stop
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/weekly-social-stop/2026/12/08/
-URL:https://harthouse.ca/events/weekly-social-stop/2026/12/08/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F08%2F@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Darkroom Artist-in-Residence Open Hours
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/08/
-URL:https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/08/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fhart-house-hubs%2F2026%2F12%2F08%2F@uoftevents
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Hart House Hubs
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/hart-house-hubs/2026/12/08/
-URL:https://harthouse.ca/events/hart-house-hubs/2026/12/08/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Ffuel-up-for-finals%2F@uoftevents
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Fuel up for Finals
 DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/fuel-up-for-finals/
 URL:https://harthouse.ca/events/fuel-up-for-finals/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F10%2F@uoftevents
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Gallery Grill Winter Cheer
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/10/
+URL:https://harthouse.ca/events/winter-cheer/2026/12/10/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F11%2F@uoftevents
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Gallery Grill Winter Cheer
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/11/
+URL:https://harthouse.ca/events/winter-cheer/2026/12/11/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fworkshop%2Fu-of-t-drama-coalition-annual-general-meeting-2026%2F@uoftevents
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:U of T Drama Coalition Annual General Meeting
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/
+URL:https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fshow%2Fcharb-arts-studios-winter-dance-recital%2F@uoftevents
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Charb Arts Studios Winter Dance Recital
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/
+URL:https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
@@ -427,14 +427,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto
 URL:https://www.oise.utoronto.ca/cbse/events/01-26-27-black-education-symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2026%2Fdecember-2026%2Fdec-9-rotman-doc-insights-setting-the-tempo%2F@uoftevents
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Rotman Documentary Insights presents "Setting the Tempo: Building Canada's First WNBA Franchise"
-DESCRIPTION:Verify time\, location\, and registration: https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/
-URL:https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2027%2Fjanuary-2027%2Fjan-12---2027-economic-outlook-roundtable-insights-on-the-year-ahead%2F@uoftevents
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -473,14 +465,6 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:SMC Christmas Market
 DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/smc-christmas-market
 URL:https://stmikes.utoronto.ca/event/smc-christmas-market
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fcollegium-meeting-3@uoftevents
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Collegium Meeting
-DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/collegium-meeting-3
-URL:https://stmikes.utoronto.ca/event/collegium-meeting-3
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fschoolofcities.utoronto.ca%2Fevent%2Fknowledge-cafe-mobilizing-justice-addressing-transport-poverty-in-canada%2F@uoftevents
@@ -603,14 +587,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.beyondscience
 URL:https://www.beyondsciences.org/conference2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fmedcps-lessons-from-leaders-from-research-to-venture-insights-from-founders%2F@uoftevents
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:MedCP's Lessons from Leaders | From Research to Venture: Insights from Founders
-DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/medcps-lessons-from-leaders-from-research-to-venture-insights-from-founders/
-URL:https://entrepreneurs.utoronto.ca/event/medcps-lessons-from-leaders-from-research-to-venture-insights-from-founders/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Ffrom-books-to-claim-get-sred-right-with-less-work%2F@uoftevents
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
@@ -649,13 +625,5 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:Nobel Week at U of T
 DESCRIPTION:Verify time\, location\, and registration: https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026
 URL:https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fvicu.utoronto.ca%2Fwhats-happening%2Ffestival-of-homiletics@uoftevents
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Festival of Homiletics
-DESCRIPTION:Verify time\, location\, and registration: https://vicu.utoronto.ca/whats-happening/festival-of-homiletics
-URL:https://vicu.utoronto.ca/whats-happening/festival-of-homiletics
 END:VEVENT
 END:VCALENDAR
