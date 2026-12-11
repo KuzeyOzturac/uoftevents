@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T01:33:43.870173+00:00",
+  "updated_at": "2026-12-11T04:28:48.004392+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "Catalyst Seminar Series: Artificial Intelligence and data",
-      "date": "December 9, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/catalyst-seminar-series-artificial-intelligence-and-data/",
+      "title": "Data Sciences Institute (DSI) Doctoral and Postdoctoral Fellowships Info Session",
+      "date": "December 10, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/data-sciences-institute-dsi-doctoral-and-postdoctoral-fellowships-info-session-2/",
       "departments": [
         "U of T"
       ],
@@ -16,45 +16,44 @@
       ]
     },
     {
-      "title": "Festival of Homiletics",
-      "date": "December 9, 2026",
-      "url": "https://vicu.utoronto.ca/whats-happening/festival-of-homiletics",
+      "title": "MPH Occupational and Environmental Health Information Session",
+      "date": "December 10, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/mph-occupational-and-environmental-health-information-session-2/",
       "departments": [
-        "Victoria College"
+        "U of T"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "MedCP's Lessons from Leaders | From Research to Venture: Insights from Founders",
-      "date": "December 9, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/medcps-lessons-from-leaders-from-research-to-venture-insights-from-founders/",
+      "title": "BMO Lab Fall 2026 Lectures: Joanna Zylinska",
+      "date": "December 10, 2026",
+      "url": "https://www.cdtps.utoronto.ca/events/bmo-lab-fall-2026-lectures-joanna-zylinska",
+      "departments": [
+        "Centre for Drama, Theatre and Performance Studies"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Aesthetics Reading Group (Alexandra King, Simon Fraser University)",
+      "date": "December 10, 2026",
+      "url": "https://philosophy.utoronto.ca/event/aesthetics-reading-group-alexandra-king-simon-fraser-university/",
+      "departments": [
+        "Department of Philosophy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "From Books to Claim: Get SR&ED Right With Less Work",
+      "date": "December 10, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/from-books-to-claim-get-sred-right-with-less-work/",
       "departments": [
         "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Rotman Documentary Insights presents \"Setting the Tempo: Building Canada's First WNBA Franchise\"",
-      "date": "December 9, 2026",
-      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2026/december-2026/dec-9-rotman-doc-insights-setting-the-tempo/",
-      "departments": [
-        "Rotman School of Management",
-        "U of T St. George"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Collegium Meeting",
-      "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-3",
-      "departments": [
-        "St. Michael’s College"
       ],
       "sources": [
         "U of T"
@@ -160,17 +159,6 @@
       ]
     },
     {
-      "title": "BMO Lab Fall 2026 Lectures: Joanna Zylinska",
-      "date": "December 10, 2026",
-      "url": "https://www.cdtps.utoronto.ca/events/bmo-lab-fall-2026-lectures-joanna-zylinska",
-      "departments": [
-        "Centre for Drama, Theatre and Performance Studies"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Canadian Association for Theatre Research Conference",
       "date": "May 31 to June 4, 2027",
       "url": "https://www.cdtps.utoronto.ca/events/2027-catr",
@@ -242,17 +230,6 @@
       "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
       "departments": [
         "Dalla Lana School of Public Health"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Aesthetics Reading Group (Alexandra King, Simon Fraser University)",
-      "date": "December 10, 2026",
-      "url": "https://philosophy.utoronto.ca/event/aesthetics-reading-group-alexandra-king-simon-fraser-university/",
-      "departments": [
-        "Department of Philosophy"
       ],
       "sources": [
         "U of T"
@@ -336,28 +313,6 @@
       ]
     },
     {
-      "title": "Schwartz-Reisman International Conference in Jewish Studies:",
-      "date": "December 9, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/schwartz-reisman-international-conference-jewish-studies",
-      "departments": [
-        "Faculty of Arts & Science"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Computer Science Project Showcase",
-      "date": "December 9, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase",
-      "departments": [
-        "Faculty of Arts & Science"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Islam: A Canadian Story [Book Launch] at the Muslims in Canada Archives",
       "date": "December 10, 2026",
       "url": "https://www.artsci.utoronto.ca/events/islam-canadian-story-book-launch-muslims-canada-archives",
@@ -391,11 +346,11 @@
       ]
     },
     {
-      "title": "Saxophone Studio Transcription Concert",
-      "date": "December 9, 2026",
-      "url": "https://music.utoronto.ca/event/261209-saxophone-studio",
+      "title": "What’s in a Name? Signatures, Autographie and Authenticity in Eighteenth-Century French Painting",
+      "date": "January 19, 2027",
+      "url": "https://www.artsci.utoronto.ca/events/whats-name-signatures-autographie-and-authenticity-eighteenth-century-french-painting",
       "departments": [
-        "Faculty of Music"
+        "Faculty of Arts & Science"
       ],
       "sources": [
         "U of T"
@@ -468,31 +423,9 @@
       ]
     },
     {
-      "title": "Fuel up for Finals",
-      "date": "December 9, 2026",
-      "url": "https://harthouse.ca/events/fuel-up-for-finals/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Gallery Grill Winter Cheer",
       "date": "December 10, 2026",
       "url": "https://harthouse.ca/events/winter-cheer/2026/12/10/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 11, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/11/",
       "departments": [
         "Hart House"
       ],
@@ -512,9 +445,31 @@
       ]
     },
     {
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 11, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/11/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Charb Arts Studios Winter Dance Recital",
       "date": "December 12, 2026",
       "url": "https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 14, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/14/",
       "departments": [
         "Hart House"
       ],
@@ -633,22 +588,11 @@
       ]
     },
     {
-      "title": "SMC Christmas Market",
-      "date": "December 9, 2026",
-      "url": "https://stmikes.utoronto.ca/event/smc-christmas-market",
+      "title": "Commercial Real Estate 2027: The Changing Nature of Work and the New Geography of Demand",
+      "date": "January 25, 2027",
+      "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2027/january-2027/jan-25-commercial-real-estate-2027/",
       "departments": [
-        "St. Michael’s College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Knowledge Cafe | Mobilizing Justice: Addressing transport poverty in Canada",
-      "date": "December 9, 2026",
-      "url": "https://schoolofcities.utoronto.ca/event/knowledge-cafe-mobilizing-justice-addressing-transport-poverty-in-canada/",
-      "departments": [
-        "School of Cities"
+        "Rotman School of Management"
       ],
       "sources": [
         "U of T"
@@ -754,17 +698,6 @@
       ]
     },
     {
-      "title": "From Research to Venture: Insights from Founders (Med CP's Lessons from",
-      "date": "December 9, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/research-venture-insights-founders-medcps-lessons-leaders",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "SSHRC Insight Development Grant (IDG): Strategies for",
       "date": "December 11, 2026",
       "url": "https://temertymedicine.utoronto.ca/event/sshrc-insight-development-grant-idg-strategies-success",
@@ -779,6 +712,17 @@
       "title": "Multidisciplinary Gynecologic Oncology Annual Lecture Series",
       "date": "December 11, 2026",
       "url": "https://temertymedicine.utoronto.ca/event/multidisciplinary-gynecologic-oncology-annual-lecture-series-mygoals-1",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Culture as Medicine: First Nations Guest",
+      "date": "December 15, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -809,9 +753,9 @@
       ]
     },
     {
-      "title": "From Books to Claim: Get SR&ED Right With Less Work",
-      "date": "December 10, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/from-books-to-claim-get-sred-right-with-less-work/",
+      "title": "Stop Being the Glue Holding Your Accounting Together",
+      "date": "December 16, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
       "departments": [
         "U of T Entrepreneurship"
       ],
@@ -831,9 +775,9 @@
       ]
     },
     {
-      "title": "Stop Being the Glue Holding Your Accounting Together",
-      "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
+      "title": "Info Session EF Hult Prize 2027 Qualifiers Competition at the U of T",
+      "date": "January 8, 2027",
+      "url": "https://entrepreneurs.utoronto.ca/event/info-session-ef-hult-prize-2027-qualifiers-competition-at-the-u-of-t-2/",
       "departments": [
         "U of T Entrepreneurship"
       ],
@@ -842,9 +786,9 @@
       ]
     },
     {
-      "title": "Info Session EF Hult Prize 2027 Qualifiers Competition at the U of T",
-      "date": "January 8, 2027",
-      "url": "https://entrepreneurs.utoronto.ca/event/info-session-ef-hult-prize-2027-qualifiers-competition-at-the-u-of-t-2/",
+      "title": "Climate Leadership Innovation Pitch",
+      "date": "January 29, 2027",
+      "url": "https://entrepreneurs.utoronto.ca/event/climate-leadership-innovation-pitch/",
       "departments": [
         "U of T Entrepreneurship"
       ],
