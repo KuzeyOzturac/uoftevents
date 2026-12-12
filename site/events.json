@@ -1,46 +1,24 @@
 {
-  "updated_at": "2026-12-11T04:28:48.004392+00:00",
+  "updated_at": "2026-12-12T04:18:19.075932+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "Data Sciences Institute (DSI) Doctoral and Postdoctoral Fellowships Info Session",
-      "date": "December 10, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/data-sciences-institute-dsi-doctoral-and-postdoctoral-fellowships-info-session-2/",
+      "title": "MPH in Black Health Information Sessions – Dalla Lana School of Public Health",
+      "date": "December 11, 2026",
+      "url": "https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/",
       "departments": [
-        "U of T"
+        "Black Research Network"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "MPH Occupational and Environmental Health Information Session",
-      "date": "December 10, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mph-occupational-and-environmental-health-information-session-2/",
-      "departments": [
-        "U of T"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "BMO Lab Fall 2026 Lectures: Joanna Zylinska",
-      "date": "December 10, 2026",
-      "url": "https://www.cdtps.utoronto.ca/events/bmo-lab-fall-2026-lectures-joanna-zylinska",
-      "departments": [
-        "Centre for Drama, Theatre and Performance Studies"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Aesthetics Reading Group (Alexandra King, Simon Fraser University)",
-      "date": "December 10, 2026",
-      "url": "https://philosophy.utoronto.ca/event/aesthetics-reading-group-alexandra-king-simon-fraser-university/",
+      "title": "Early Modern Philosophy Research Interest Group (Andreea Mihali, Wilfrid Laurier)",
+      "date": "December 11, 2026",
+      "url": "https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier/",
       "departments": [
         "Department of Philosophy"
       ],
@@ -49,11 +27,33 @@
       ]
     },
     {
-      "title": "From Books to Claim: Get SR&ED Right With Less Work",
-      "date": "December 10, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/from-books-to-claim-get-sred-right-with-less-work/",
+      "title": "Stimuli-Sensitive Hydrogels for Glucose Sensing and Rhythmic Hormone Delivery",
+      "date": "December 11, 2026",
+      "url": "https://www.pharmacy.utoronto.ca/events/stimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery",
       "departments": [
-        "U of T Entrepreneurship"
+        "Leslie Dan Faculty of Pharmacy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 11, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/11/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "U of T Drama Coalition Annual General Meeting",
+      "date": "December 11, 2026",
+      "url": "https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/",
+      "departments": [
+        "Hart House"
       ],
       "sources": [
         "U of T"
@@ -98,17 +98,6 @@
       "url": "https://alumni.utoronto.ca/events/how-do-robots-find-their-way",
       "departments": [
         "Alumni"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "MPH in Black Health Information Sessions – Dalla Lana School of Public Health",
-      "date": "December 11, 2026",
-      "url": "https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/",
-      "departments": [
-        "Black Research Network"
       ],
       "sources": [
         "U of T"
@@ -225,22 +214,11 @@
       ]
     },
     {
-      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
-      "date": "November 18 to December 26, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
+      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
+      "date": "November 18 to December 25, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
       "departments": [
         "Dalla Lana School of Public Health"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Early Modern Philosophy Research Interest Group (Andreea Mihali, Wilfrid Laurier)",
-      "date": "December 11, 2026",
-      "url": "https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier/",
-      "departments": [
-        "Department of Philosophy"
       ],
       "sources": [
         "U of T"
@@ -272,6 +250,17 @@
       "title": "Logic and Philosophy of Science Group (Jennifer Jhun, Duke)",
       "date": "February 25, 2027",
       "url": "https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-jennifer-jhun-duke/",
+      "departments": [
+        "Department of Philosophy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Continental Philosophy Research Group (Kaitlyn Creasy, CSU Bernardino)",
+      "date": "March 4, 2027",
+      "url": "https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/",
       "departments": [
         "Department of Philosophy"
       ],
@@ -313,17 +302,6 @@
       ]
     },
     {
-      "title": "Islam: A Canadian Story [Book Launch] at the Muslims in Canada Archives",
-      "date": "December 10, 2026",
-      "url": "https://www.artsci.utoronto.ca/events/islam-canadian-story-book-launch-muslims-canada-archives",
-      "departments": [
-        "Faculty of Arts & Science"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Info Session EF Hult Prize 2027 Qualifiers Competition at the U of T",
       "date": "January 8, 2027",
       "url": "https://www.artsci.utoronto.ca/events/info-session-ef-hult-prize-2027-qualifiers-competition-u-t",
@@ -349,6 +327,17 @@
       "title": "What’s in a Name? Signatures, Autographie and Authenticity in Eighteenth-Century French Painting",
       "date": "January 19, 2027",
       "url": "https://www.artsci.utoronto.ca/events/whats-name-signatures-autographie-and-authenticity-eighteenth-century-french-painting",
+      "departments": [
+        "Faculty of Arts & Science"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Quantum Colloquium and Public Talk by Physics Nobel Laureate Michel Devoret",
+      "date": "March 24, 2027",
+      "url": "https://www.artsci.utoronto.ca/events/quantum-colloquium-and-public-talk-physics-nobel-laureate-michel-devoret",
       "departments": [
         "Faculty of Arts & Science"
       ],
@@ -423,39 +412,6 @@
       ]
     },
     {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 10, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/10/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "U of T Drama Coalition Annual General Meeting",
-      "date": "December 11, 2026",
-      "url": "https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 11, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/11/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Charb Arts Studios Winter Dance Recital",
       "date": "December 12, 2026",
       "url": "https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/",
@@ -478,22 +434,22 @@
       ]
     },
     {
-      "title": "Over and Over Again: JHI 2026-27 Art Exhibition",
-      "date": "June 17, 2027",
-      "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 15, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/15/",
       "departments": [
-        "Jackman Humanities Institute"
+        "Hart House"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Stimuli-Sensitive Hydrogels for Glucose Sensing and Rhythmic Hormone Delivery",
-      "date": "December 11, 2026",
-      "url": "https://www.pharmacy.utoronto.ca/events/stimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery",
+      "title": "Over and Over Again: JHI 2026-27 Art Exhibition",
+      "date": "June 17, 2027",
+      "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
       "departments": [
-        "Leslie Dan Faculty of Pharmacy"
+        "Jackman Humanities Institute"
       ],
       "sources": [
         "U of T"
@@ -676,9 +632,9 @@
       ]
     },
     {
-      "title": "The Art of Intercultural Education",
+      "title": "The Art of Intercultural Education - Dr. Cindy",
       "date": "November 10 to December 14, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-0",
+      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -687,9 +643,9 @@
       ]
     },
     {
-      "title": "The Art of Intercultural Education - Dr. Cindy",
+      "title": "The Art of Intercultural Education",
       "date": "November 10 to December 14, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair",
+      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-0",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -753,9 +709,9 @@
       ]
     },
     {
-      "title": "Stop Being the Glue Holding Your Accounting Together",
+      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
       "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
+      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
       "departments": [
         "U of T Entrepreneurship"
       ],
@@ -764,9 +720,9 @@
       ]
     },
     {
-      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
+      "title": "Stop Being the Glue Holding Your Accounting Together",
       "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
+      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
       "departments": [
         "U of T Entrepreneurship"
       ],
@@ -797,11 +753,11 @@
       ]
     },
     {
-      "title": "Nobel Week at U of T",
-      "date": "December 7 to December 10, 2026",
-      "url": "https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026",
+      "title": "Hacking Higher Ed",
+      "date": "January 30, 2027",
+      "url": "https://entrepreneurs.utoronto.ca/event/hacking-higher-ed/",
       "departments": [
-        "U of T St. George"
+        "U of T Entrepreneurship"
       ],
       "sources": [
         "U of T"

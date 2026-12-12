@@ -3,44 +3,44 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fdata-sciences-institute-dsi-doctoral-and-postdoctoral-fellowships-info-session-2%2F@uoftevents
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Data Sciences Institute (DSI) Doctoral and Postdoctoral Fellowships Info Session
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/data-sciences-institute-dsi-doctoral-and-postdoctoral-fellowships-info-session-2/
-URL:https://www.dlsph.utoronto.ca/event/data-sciences-institute-dsi-doctoral-and-postdoctoral-fellowships-info-session-2/
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fmph-in-black-health-information-sessions-dalla-lana-school-of-public-health%2F@uoftevents
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:MPH in Black Health Information Sessions – Dalla Lana School of Public Health
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/
+URL:https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmph-occupational-and-environmental-health-information-session-2%2F@uoftevents
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:MPH Occupational and Environmental Health Information Session
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mph-occupational-and-environmental-health-information-session-2/
-URL:https://www.dlsph.utoronto.ca/event/mph-occupational-and-environmental-health-information-session-2/
+UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fearly-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier%2F@uoftevents
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Early Modern Philosophy Research Interest Group (Andreea Mihali\, Wilfrid Laurier)
+DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier/
+URL:https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.cdtps.utoronto.ca%2Fevents%2Fbmo-lab-fall-2026-lectures-joanna-zylinska@uoftevents
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:BMO Lab Fall 2026 Lectures: Joanna Zylinska
-DESCRIPTION:Verify time\, location\, and registration: https://www.cdtps.utoronto.ca/events/bmo-lab-fall-2026-lectures-joanna-zylinska
-URL:https://www.cdtps.utoronto.ca/events/bmo-lab-fall-2026-lectures-joanna-zylinska
+UID:https%3A%2F%2Fwww.pharmacy.utoronto.ca%2Fevents%2Fstimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery@uoftevents
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Stimuli-Sensitive Hydrogels for Glucose Sensing and Rhythmic Hormone Delivery
+DESCRIPTION:Verify time\, location\, and registration: https://www.pharmacy.utoronto.ca/events/stimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery
+URL:https://www.pharmacy.utoronto.ca/events/stimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Faesthetics-reading-group-alexandra-king-simon-fraser-university%2F@uoftevents
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Aesthetics Reading Group (Alexandra King\, Simon Fraser University)
-DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/aesthetics-reading-group-alexandra-king-simon-fraser-university/
-URL:https://philosophy.utoronto.ca/event/aesthetics-reading-group-alexandra-king-simon-fraser-university/
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F11%2F@uoftevents
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Gallery Grill Winter Cheer
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/11/
+URL:https://harthouse.ca/events/winter-cheer/2026/12/11/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Ffrom-books-to-claim-get-sred-right-with-less-work%2F@uoftevents
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:From Books to Claim: Get SR&ED Right With Less Work
-DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/from-books-to-claim-get-sred-right-with-less-work/
-URL:https://entrepreneurs.utoronto.ca/event/from-books-to-claim-get-sred-right-with-less-work/
+UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fworkshop%2Fu-of-t-drama-coalition-annual-general-meeting-2026%2F@uoftevents
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:U of T Drama Coalition Annual General Meeting
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/
+URL:https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -73,14 +73,6 @@ DTEND;VALUE=DATE:20270114
 SUMMARY:How do robots find their way?
 DESCRIPTION:Verify time\, location\, and registration: https://alumni.utoronto.ca/events/how-do-robots-find-their-way
 URL:https://alumni.utoronto.ca/events/how-do-robots-find-their-way
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fmph-in-black-health-information-sessions-dalla-lana-school-of-public-health%2F@uoftevents
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:MPH in Black Health Information Sessions – Dalla Lana School of Public Health
-DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/
-URL:https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fpatricia-faison-hewlin-on-staying-true-to-you-rotman-school-of-management%2F@uoftevents
@@ -163,20 +155,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoront
 URL:https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
-URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fearly-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier%2F@uoftevents
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Early Modern Philosophy Research Interest Group (Andreea Mihali\, Wilfrid Laurier)
-DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier/
-URL:https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier/
+SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-ahmad-elabbar-cambridge%2F@uoftevents
@@ -203,6 +187,14 @@ DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoron
 URL:https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-jennifer-jhun-duke/
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fcontinental-philosophy-research-group-kaitlyn-creasy-csu-bernardino%2F@uoftevents
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Continental Philosophy Research Group (Kaitlyn Creasy\, CSU Bernardino)
+DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/
+URL:https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-15%2F@uoftevents
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -227,14 +219,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.u
 URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Fislam-canadian-story-book-launch-muslims-canada-archives@uoftevents
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Islam: A Canadian Story [Book Launch] at the Muslims in Canada Archives
-DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/islam-canadian-story-book-launch-muslims-canada-archives
-URL:https://www.artsci.utoronto.ca/events/islam-canadian-story-book-launch-muslims-canada-archives
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Finfo-session-ef-hult-prize-2027-qualifiers-competition-u-t@uoftevents
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -257,6 +241,14 @@ DTEND;VALUE=DATE:20270120
 SUMMARY:What’s in a Name? Signatures\, Autographie and Authenticity in Eighteenth-Century French Painting
 DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/whats-name-signatures-autographie-and-authenticity-eighteenth-century-french-painting
 URL:https://www.artsci.utoronto.ca/events/whats-name-signatures-autographie-and-authenticity-eighteenth-century-french-painting
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Fquantum-colloquium-and-public-talk-physics-nobel-laureate-michel-devoret@uoftevents
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Quantum Colloquium and Public Talk by Physics Nobel Laureate Michel Devoret
+DESCRIPTION:Verify time\, location\, and registration: https://www.artsci.utoronto.ca/events/quantum-colloquium-and-public-talk-physics-nobel-laureate-michel-devoret
+URL:https://www.artsci.utoronto.ca/events/quantum-colloquium-and-public-talk-physics-nobel-laureate-michel-devoret
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2Faaron-chow-piano@uoftevents
@@ -307,30 +299,6 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F10%2F@uoftevents
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/10/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/10/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fworkshop%2Fu-of-t-drama-coalition-annual-general-meeting-2026%2F@uoftevents
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:U of T Drama Coalition Annual General Meeting
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/
-URL:https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F11%2F@uoftevents
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/11/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/11/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fshow%2Fcharb-arts-studios-winter-dance-recital%2F@uoftevents
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -347,20 +315,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/even
 URL:https://harthouse.ca/events/winter-cheer/2026/12/14/
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F15%2F@uoftevents
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Gallery Grill Winter Cheer
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/15/
+URL:https://harthouse.ca/events/winter-cheer/2026/12/15/
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Over and Over Again: JHI 2026-27 Art Exhibition
 DESCRIPTION:Verify time\, location\, and registration: https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition
 URL:https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.pharmacy.utoronto.ca%2Fevents%2Fstimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery@uoftevents
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Stimuli-Sensitive Hydrogels for Glucose Sensing and Rhythmic Hormone Delivery
-DESCRIPTION:Verify time\, location\, and registration: https://www.pharmacy.utoronto.ca/events/stimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery
-URL:https://www.pharmacy.utoronto.ca/events/stimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Futoronto.zoom.us%2Fmeeting%2Fregister%2FCzND83IhRsq-1JPHOwhDaA@uoftevents
@@ -491,20 +459,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.environment.u
 URL:https://www.environment.utoronto.ca/events/environment-seminar-series-only-flag-worth-flying-direct-action-and-enforcement-international
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fart-intercultural-education-0@uoftevents
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:The Art of Intercultural Education
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/art-intercultural-education-0
-URL:https://temertymedicine.utoronto.ca/event/art-intercultural-education-0
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fart-intercultural-education-dr-cindy-sinclair@uoftevents
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:The Art of Intercultural Education - Dr. Cindy
 DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair
 URL:https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fart-intercultural-education-0@uoftevents
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:The Art of Intercultural Education
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/art-intercultural-education-0
+URL:https://temertymedicine.utoronto.ca/event/art-intercultural-education-0
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fsshrc-insight-development-grant-idg-strategies-success@uoftevents
@@ -547,20 +515,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.beyondscience
 URL:https://www.beyondsciences.org/conference2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fstop-being-the-glue-holding-your-accounting-together%2F@uoftevents
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Stop Being the Glue Holding Your Accounting Together
-DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/
-URL:https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Ftoronto-coffee-club-early-stage-b2b-founders-funders-2%2F@uoftevents
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Toronto Coffee Club | Early-Stage B2B Founders & Funders
 DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/
 URL:https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fstop-being-the-glue-holding-your-accounting-together%2F@uoftevents
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Stop Being the Glue Holding Your Accounting Together
+DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/
+URL:https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Finfo-session-ef-hult-prize-2027-qualifiers-competition-at-the-u-of-t-2%2F@uoftevents
@@ -579,11 +547,11 @@ DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.uto
 URL:https://entrepreneurs.utoronto.ca/event/climate-leadership-innovation-pitch/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.utoronto.ca%2Futogether%2Fnobel-week-u-of-t-2026@uoftevents
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Nobel Week at U of T
-DESCRIPTION:Verify time\, location\, and registration: https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026
-URL:https://www.utoronto.ca/utogether/nobel-week-u-of-t-2026
+UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fhacking-higher-ed%2F@uoftevents
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Hacking Higher Ed
+DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/hacking-higher-ed/
+URL:https://entrepreneurs.utoronto.ca/event/hacking-higher-ed/
 END:VEVENT
 END:VCALENDAR
