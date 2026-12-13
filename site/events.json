@@ -1,37 +1,26 @@
 {
-  "updated_at": "2026-12-12T04:18:19.075932+00:00",
+  "updated_at": "2026-12-13T02:59:47.764091+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "MPH in Black Health Information Sessions – Dalla Lana School of Public Health",
-      "date": "December 11, 2026",
-      "url": "https://brn.utoronto.ca/event/mph-in-black-health-information-sessions-dalla-lana-school-of-public-health/",
+      "title": "Charb Arts Studios Winter Dance Recital",
+      "date": "December 12, 2026",
+      "url": "https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/",
       "departments": [
-        "Black Research Network"
+        "Hart House"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Early Modern Philosophy Research Interest Group (Andreea Mihali, Wilfrid Laurier)",
-      "date": "December 11, 2026",
-      "url": "https://philosophy.utoronto.ca/event/early-modern-philosophy-research-interest-group-andreea-mihali-wilfrid-laurier/",
+      "title": "Mindfulness Community of Practice for Educators",
+      "date": "December 14, 2026",
+      "url": "https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA",
       "departments": [
-        "Department of Philosophy"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Stimuli-Sensitive Hydrogels for Glucose Sensing and Rhythmic Hormone Delivery",
-      "date": "December 11, 2026",
-      "url": "https://www.pharmacy.utoronto.ca/events/stimuli-sensitive-hydrogels-glucose-sensing-and-rhythmic-hormone-delivery",
-      "departments": [
-        "Leslie Dan Faculty of Pharmacy"
+        "Ontario Institute for Studies in Education"
       ],
       "sources": [
         "U of T"
@@ -39,8 +28,8 @@
     },
     {
       "title": "Gallery Grill Winter Cheer",
-      "date": "December 11, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/11/",
+      "date": "December 14, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/14/",
       "departments": [
         "Hart House"
       ],
@@ -49,11 +38,22 @@
       ]
     },
     {
-      "title": "U of T Drama Coalition Annual General Meeting",
-      "date": "December 11, 2026",
-      "url": "https://harthouse.ca/theatre/workshop/u-of-t-drama-coalition-annual-general-meeting-2026/",
+      "title": "Aaron Chow, Piano",
+      "date": "December 14, 2026",
+      "url": "https://music.utoronto.ca/event/aaron-chow-piano",
       "departments": [
-        "Hart House"
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
+      "date": "December 15, 2026",
+      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-15/",
+      "departments": [
+        "Faculty of Applied Science and Engineering"
       ],
       "sources": [
         "U of T"
@@ -74,17 +74,6 @@
       "title": "Things Fall Apart",
       "date": "September 26 to December 20, 2026",
       "url": "https://alumni.utoronto.ca/events/things-fall-apart",
-      "departments": [
-        "Alumni"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "U of T Alumni Virtual Book Club — The Lion Women of Tehran",
-      "date": "October 9 to December 11, 2026",
-      "url": "https://alumni.utoronto.ca/events/u-t-alumni-virtual-book-club-lion-women-tehran",
       "departments": [
         "Alumni"
       ],
@@ -140,6 +129,17 @@
       "title": "Financial Strategy for Research Portfolios – CRIS",
       "date": "January 21, 2027",
       "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
+      "departments": [
+        "Black Research Network"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music",
+      "date": "February 4, 2027",
+      "url": "https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/",
       "departments": [
         "Black Research Network"
       ],
@@ -258,6 +258,17 @@
       ]
     },
     {
+      "title": "Global Philosophy Research Interest Group Talk (Jeannie Miller, University of Toronto)",
+      "date": "March 4, 2027",
+      "url": "https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/",
+      "departments": [
+        "Department of Philosophy"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Continental Philosophy Research Group (Kaitlyn Creasy, CSU Bernardino)",
       "date": "March 4, 2027",
       "url": "https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/",
@@ -269,11 +280,22 @@
       ]
     },
     {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 15, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-15/",
+      "title": "When Therapy Gets Stuck: Recognizing and Responding to Emotional Protection with Amanda Neves",
+      "date": "January 25, 2027",
+      "url": "https://socialwork.utoronto.ca/event/when-therapy-gets-stuck-recognizing-and-responding-to-emotional-protection-with-amanda-neves/",
       "departments": [
-        "Faculty of Applied Science and Engineering"
+        "Factor-Inwentash Faculty of Social Work"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Understanding and Evidence Based Treatment Approaches with Dr. Jessica Westcott",
+      "date": "February 8, 2027",
+      "url": "https://socialwork.utoronto.ca/event/understanding-evidence-based-approaches-with-dr-jessica-westcott/",
+      "departments": [
+        "Factor-Inwentash Faculty of Social Work"
       ],
       "sources": [
         "U of T"
@@ -346,17 +368,6 @@
       ]
     },
     {
-      "title": "Aaron Chow, Piano",
-      "date": "December 14, 2026",
-      "url": "https://music.utoronto.ca/event/aaron-chow-piano",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "MathEd Forum: January 2027 - Research Day",
       "date": "January 30, 2027",
       "url": "http://www.fields.utoronto.ca/activities/26-27/meforum-Jan",
@@ -412,31 +423,31 @@
       ]
     },
     {
-      "title": "Charb Arts Studios Winter Dance Recital",
-      "date": "December 12, 2026",
-      "url": "https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 14, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/14/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Gallery Grill Winter Cheer",
       "date": "December 15, 2026",
       "url": "https://harthouse.ca/events/winter-cheer/2026/12/15/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Darkroom Artist-in-Residence Open Hours",
+      "date": "December 15, 2026",
+      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Bridge Club Weekly Duplicate Game",
+      "date": "December 15, 2026",
+      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/",
       "departments": [
         "Hart House"
       ],
@@ -456,11 +467,55 @@
       ]
     },
     {
-      "title": "Mindfulness Community of Practice for Educators",
-      "date": "December 14, 2026",
-      "url": "https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA",
+      "title": "World Concrete / Concrete Worlds: Architecture and its Material Effects",
+      "date": "January 28, 2027",
+      "url": "https://www.daniels.utoronto.ca/events/1801179000/world-concrete-concrete-worlds-architecture-and-its-material-effects",
       "departments": [
-        "Ontario Institute for Studies in Education"
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "People, Place, Purpose, Poetry",
+      "date": "February 4, 2027",
+      "url": "https://www.daniels.utoronto.ca/events/1801783800/people-place-purpose-poetry",
+      "departments": [
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "17 Volcanoes: Reenacting Geology",
+      "date": "February 10, 2027",
+      "url": "https://www.daniels.utoronto.ca/events/1802298600/17-volcanoes-reenacting-geology",
+      "departments": [
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Architectural [RE]Arrangement: Anthony Kalimungabo Wako",
+      "date": "February 11, 2027",
+      "url": "https://www.daniels.utoronto.ca/events/1802388600/architectural-rearrangement-anthony-kalimungabo-wako",
+      "departments": [
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Architecture and the Right to Housing: Lessons from Across the Americas Exhibition",
+      "date": "March 4, 2027",
+      "url": "https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas-exhibition",
+      "departments": [
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
       "sources": [
         "U of T"
@@ -654,31 +709,31 @@
       ]
     },
     {
-      "title": "SSHRC Insight Development Grant (IDG): Strategies for",
-      "date": "December 11, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/sshrc-insight-development-grant-idg-strategies-success",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Multidisciplinary Gynecologic Oncology Annual Lecture Series",
-      "date": "December 11, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/multidisciplinary-gynecologic-oncology-annual-lecture-series-mygoals-1",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Culture as Medicine: First Nations Guest",
       "date": "December 15, 2026",
       "url": "https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Faculty Writing Accelerator: Journal",
+      "date": "January 8, 2027",
+      "url": "https://temertymedicine.utoronto.ca/event/faculty-writing-accelerator-journal-articles",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Cracking the Cancer Code: Pathways to Pathogenesis (LMPSU Conference",
+      "date": "January 16, 2027",
+      "url": "https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
