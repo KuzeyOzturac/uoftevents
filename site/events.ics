@@ -3,14 +3,6 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Ftheatre%2Fshow%2Fcharb-arts-studios-winter-dance-recital%2F@uoftevents
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Charb Arts Studios Winter Dance Recital
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/
-URL:https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Futoronto.zoom.us%2Fmeeting%2Fregister%2FCzND83IhRsq-1JPHOwhDaA@uoftevents
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
@@ -41,6 +33,14 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
 DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-15/
 URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F15%2F@uoftevents
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Gallery Grill Winter Cheer
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/15/
+URL:https://harthouse.ca/events/winter-cheer/2026/12/15/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -83,20 +83,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/e
 URL:https://brn.utoronto.ca/event/community-engaged-research-from-principles-to-practice-cris/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fbrn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers%2F@uoftevents
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers
-DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
-URL:https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Ffinancial-strategy-for-research-portfolios-cris%2F@uoftevents
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Financial Strategy for Research Portfolios – CRIS
 DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
 URL:https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fbrn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers%2F@uoftevents
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
+URL:https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fdual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music%2F@uoftevents
@@ -307,14 +307,6 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F15%2F@uoftevents
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/15/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/15/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F15%2F@uoftevents
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -329,6 +321,14 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:Bridge Club Weekly Duplicate Game
 DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/
 URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F16%2F@uoftevents
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Gallery Grill Winter Cheer
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/16/
+URL:https://harthouse.ca/events/winter-cheer/2026/12/16/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
@@ -371,12 +371,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoro
 URL:https://www.daniels.utoronto.ca/events/1802388600/architectural-rearrangement-anthony-kalimungabo-wako
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1804136400%2Farchitecture-and-right-housing-lessons-across-americas-exhibition@uoftevents
+UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1804136400%2Farchitecture-and-right-housing-lessons-across-americas@uoftevents
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Architecture and the Right to Housing: Lessons from Across the Americas Exhibition
-DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas-exhibition
-URL:https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas-exhibition
+SUMMARY:Architecture and the Right to Housing: Lessons from Across the Americas
+DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas
+URL:https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fscan%2Fevents%2F01-13-27-introduction-climate-justice-education-gr-5-12-educators-cultivating-hope@uoftevents
@@ -499,20 +499,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.environment.u
 URL:https://www.environment.utoronto.ca/events/environment-seminar-series-only-flag-worth-flying-direct-action-and-enforcement-international
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fart-intercultural-education-dr-cindy-sinclair@uoftevents
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:The Art of Intercultural Education - Dr. Cindy
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair
-URL:https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fart-intercultural-education-0@uoftevents
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:The Art of Intercultural Education
 DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/art-intercultural-education-0
 URL:https://temertymedicine.utoronto.ca/event/art-intercultural-education-0
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fart-intercultural-education-dr-cindy-sinclair@uoftevents
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:The Art of Intercultural Education - Dr. Cindy
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair
+URL:https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fculture-medicine-first-nations-guest-artist@uoftevents

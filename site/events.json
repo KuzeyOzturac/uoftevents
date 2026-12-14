@@ -1,20 +1,9 @@
 {
-  "updated_at": "2026-12-13T02:59:47.764091+00:00",
+  "updated_at": "2026-12-14T02:31:07.319169+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
-    {
-      "title": "Charb Arts Studios Winter Dance Recital",
-      "date": "December 12, 2026",
-      "url": "https://harthouse.ca/theatre/show/charb-arts-studios-winter-dance-recital/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
     {
       "title": "Mindfulness Community of Practice for Educators",
       "date": "December 14, 2026",
@@ -54,6 +43,17 @@
       "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-15/",
       "departments": [
         "Faculty of Applied Science and Engineering"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 15, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/15/",
+      "departments": [
+        "Hart House"
       ],
       "sources": [
         "U of T"
@@ -115,9 +115,9 @@
       ]
     },
     {
-      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
+      "title": "Financial Strategy for Research Portfolios – CRIS",
       "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
+      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
       "departments": [
         "Black Research Network"
       ],
@@ -126,9 +126,9 @@
       ]
     },
     {
-      "title": "Financial Strategy for Research Portfolios – CRIS",
+      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
       "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
+      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
       "departments": [
         "Black Research Network"
       ],
@@ -423,17 +423,6 @@
       ]
     },
     {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 15, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/15/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Darkroom Artist-in-Residence Open Hours",
       "date": "December 15, 2026",
       "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/",
@@ -448,6 +437,17 @@
       "title": "Bridge Club Weekly Duplicate Game",
       "date": "December 15, 2026",
       "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 16, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/16/",
       "departments": [
         "Hart House"
       ],
@@ -511,9 +511,9 @@
       ]
     },
     {
-      "title": "Architecture and the Right to Housing: Lessons from Across the Americas Exhibition",
+      "title": "Architecture and the Right to Housing: Lessons from Across the Americas",
       "date": "March 4, 2027",
-      "url": "https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas-exhibition",
+      "url": "https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas",
       "departments": [
         "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
@@ -687,9 +687,9 @@
       ]
     },
     {
-      "title": "The Art of Intercultural Education - Dr. Cindy",
+      "title": "The Art of Intercultural Education",
       "date": "November 10 to December 14, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair",
+      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-0",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -698,9 +698,9 @@
       ]
     },
     {
-      "title": "The Art of Intercultural Education",
+      "title": "The Art of Intercultural Education - Dr. Cindy",
       "date": "November 10 to December 14, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-0",
+      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
