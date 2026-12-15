@@ -3,30 +3,6 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Futoronto.zoom.us%2Fmeeting%2Fregister%2FCzND83IhRsq-1JPHOwhDaA@uoftevents
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Mindfulness Community of Practice for Educators
-DESCRIPTION:Verify time\, location\, and registration: https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA
-URL:https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F14%2F@uoftevents
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/14/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/14/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fmusic.utoronto.ca%2Fevent%2Faaron-chow-piano@uoftevents
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Aaron Chow\, Piano
-DESCRIPTION:Verify time\, location\, and registration: https://music.utoronto.ca/event/aaron-chow-piano
-URL:https://music.utoronto.ca/event/aaron-chow-piano
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-15%2F@uoftevents
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -41,6 +17,30 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:Gallery Grill Winter Cheer
 DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/15/
 URL:https://harthouse.ca/events/winter-cheer/2026/12/15/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F15%2F@uoftevents
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Darkroom Artist-in-Residence Open Hours
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/
+URL:https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F15%2F@uoftevents
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Bridge Club Weekly Duplicate Game
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/
+URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fculture-medicine-first-nations-guest-artist@uoftevents
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Culture as Medicine: First Nations Guest
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist
+URL:https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -83,20 +83,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/e
 URL:https://brn.utoronto.ca/event/community-engaged-research-from-principles-to-practice-cris/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Ffinancial-strategy-for-research-portfolios-cris%2F@uoftevents
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Financial Strategy for Research Portfolios – CRIS
-DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
-URL:https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fbrn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers%2F@uoftevents
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers
 DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
 URL:https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Ffinancial-strategy-for-research-portfolios-cris%2F@uoftevents
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Financial Strategy for Research Portfolios – CRIS
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
+URL:https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fdual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music%2F@uoftevents
@@ -155,12 +155,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoront
 URL:https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
-URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
+URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-ahmad-elabbar-cambridge%2F@uoftevents
@@ -307,28 +307,20 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F15%2F@uoftevents
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Darkroom Artist-in-Residence Open Hours
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/
-URL:https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F15%2F@uoftevents
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Bridge Club Weekly Duplicate Game
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/
-URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F16%2F@uoftevents
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Gallery Grill Winter Cheer
 DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/16/
 URL:https://harthouse.ca/events/winter-cheer/2026/12/16/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fmanifestations-movies%2F@uoftevents
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Manifestations & Movies
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/manifestations-movies/
+URL:https://harthouse.ca/events/manifestations-movies/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
@@ -371,12 +363,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoro
 URL:https://www.daniels.utoronto.ca/events/1802388600/architectural-rearrangement-anthony-kalimungabo-wako
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1804136400%2Farchitecture-and-right-housing-lessons-across-americas@uoftevents
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
-SUMMARY:Architecture and the Right to Housing: Lessons from Across the Americas
-DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas
-URL:https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas
+UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1803598200%2Fart-impossible-interdisciplinarity-and-institutional-change-ariane-koek@uoftevents
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:The Art of the Im/Possible: Interdisciplinarity and Institutional Change: Ariane Koek
+DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1803598200/art-impossible-interdisciplinarity-and-institutional-change-ariane-koek
+URL:https://www.daniels.utoronto.ca/events/1803598200/art-impossible-interdisciplinarity-and-institutional-change-ariane-koek
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fscan%2Fevents%2F01-13-27-introduction-climate-justice-education-gr-5-12-educators-cultivating-hope@uoftevents
@@ -395,12 +387,28 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto
 URL:https://www.oise.utoronto.ca/wellness/events/01-20-27-shelley-murphy-trauma-sensitive-mindfulness-classrooms
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A%2F%2Futoronto.zoom.us%2Fmeeting%2Fregister%2FCzND83IhRsq-1JPHOwhDaA@uoftevents
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Mindfulness Community of Practice for Educators
+DESCRIPTION:Verify time\, location\, and registration: https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA
+URL:https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fcbse%2Fevents%2F01-26-27-black-education-symposium@uoftevents
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Black Education Symposium
 DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/cbse/events/01-26-27-black-education-symposium
 URL:https://www.oise.utoronto.ca/cbse/events/01-26-27-black-education-symposium
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fcbse%2Fevents%2F02-01-27-black-history-month-sunrise-gathering@uoftevents
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Black History Month: "Sunrise Gathering"
+DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering
+URL:https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2027%2Fjanuary-2027%2Fjan-12---2027-economic-outlook-roundtable-insights-on-the-year-ahead%2F@uoftevents
@@ -499,30 +507,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.environment.u
 URL:https://www.environment.utoronto.ca/events/environment-seminar-series-only-flag-worth-flying-direct-action-and-enforcement-international
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fart-intercultural-education-0@uoftevents
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:The Art of Intercultural Education
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/art-intercultural-education-0
-URL:https://temertymedicine.utoronto.ca/event/art-intercultural-education-0
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fart-intercultural-education-dr-cindy-sinclair@uoftevents
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:The Art of Intercultural Education - Dr. Cindy
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair
-URL:https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fculture-medicine-first-nations-guest-artist@uoftevents
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Culture as Medicine: First Nations Guest
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist
-URL:https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Ffaculty-writing-accelerator-journal-articles@uoftevents
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -537,6 +521,22 @@ DTEND;VALUE=DATE:20270117
 SUMMARY:Cracking the Cancer Code: Pathways to Pathogenesis (LMPSU Conference
 DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027
 URL:https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fcoaching-essentials-healthcare-professionals-0@uoftevents
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Coaching Essentials for Healthcare
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/coaching-essentials-healthcare-professionals-0
+URL:https://temertymedicine.utoronto.ca/event/coaching-essentials-healthcare-professionals-0
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Ffinancial-strategy-research-portfolios@uoftevents
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Financial Strategy for Research
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/financial-strategy-research-portfolios
+URL:https://temertymedicine.utoronto.ca/event/financial-strategy-research-portfolios
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fis-canada-prepared-for-its-aging-population%2F@uoftevents
@@ -555,20 +555,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.beyondscience
 URL:https://www.beyondsciences.org/conference2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Ftoronto-coffee-club-early-stage-b2b-founders-funders-2%2F@uoftevents
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Toronto Coffee Club | Early-Stage B2B Founders & Funders
-DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/
-URL:https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fstop-being-the-glue-holding-your-accounting-together%2F@uoftevents
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Stop Being the Glue Holding Your Accounting Together
 DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/
 URL:https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Ftoronto-coffee-club-early-stage-b2b-founders-funders-2%2F@uoftevents
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Toronto Coffee Club | Early-Stage B2B Founders & Funders
+DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/
+URL:https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Finfo-session-ef-hult-prize-2027-qualifiers-competition-at-the-u-of-t-2%2F@uoftevents

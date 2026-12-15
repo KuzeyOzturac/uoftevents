@@ -1,42 +1,9 @@
 {
-  "updated_at": "2026-12-14T02:31:07.319169+00:00",
+  "updated_at": "2026-12-15T08:44:24.233026+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
-    {
-      "title": "Mindfulness Community of Practice for Educators",
-      "date": "December 14, 2026",
-      "url": "https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA",
-      "departments": [
-        "Ontario Institute for Studies in Education"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 14, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/14/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Aaron Chow, Piano",
-      "date": "December 14, 2026",
-      "url": "https://music.utoronto.ca/event/aaron-chow-piano",
-      "departments": [
-        "Faculty of Music"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
     {
       "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
       "date": "December 15, 2026",
@@ -54,6 +21,39 @@
       "url": "https://harthouse.ca/events/winter-cheer/2026/12/15/",
       "departments": [
         "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Darkroom Artist-in-Residence Open Hours",
+      "date": "December 15, 2026",
+      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Bridge Club Weekly Duplicate Game",
+      "date": "December 15, 2026",
+      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Culture as Medicine: First Nations Guest",
+      "date": "December 15, 2026",
+      "url": "https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist",
+      "departments": [
+        "Temerty Faculty of Medicine"
       ],
       "sources": [
         "U of T"
@@ -115,9 +115,9 @@
       ]
     },
     {
-      "title": "Financial Strategy for Research Portfolios – CRIS",
+      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
       "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
+      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
       "departments": [
         "Black Research Network"
       ],
@@ -126,9 +126,9 @@
       ]
     },
     {
-      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
+      "title": "Financial Strategy for Research Portfolios – CRIS",
       "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
+      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
       "departments": [
         "Black Research Network"
       ],
@@ -214,9 +214,9 @@
       ]
     },
     {
-      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
-      "date": "November 18 to December 25, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
+      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
+      "date": "November 18 to December 26, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
       "departments": [
         "Dalla Lana School of Public Health"
       ],
@@ -423,31 +423,20 @@
       ]
     },
     {
-      "title": "Darkroom Artist-in-Residence Open Hours",
-      "date": "December 15, 2026",
-      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Bridge Club Weekly Duplicate Game",
-      "date": "December 15, 2026",
-      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Gallery Grill Winter Cheer",
       "date": "December 16, 2026",
       "url": "https://harthouse.ca/events/winter-cheer/2026/12/16/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Manifestations & Movies",
+      "date": "December 17, 2026",
+      "url": "https://harthouse.ca/events/manifestations-movies/",
       "departments": [
         "Hart House"
       ],
@@ -511,9 +500,9 @@
       ]
     },
     {
-      "title": "Architecture and the Right to Housing: Lessons from Across the Americas",
-      "date": "March 4, 2027",
-      "url": "https://www.daniels.utoronto.ca/events/1804136400/architecture-and-right-housing-lessons-across-americas",
+      "title": "The Art of the Im/Possible: Interdisciplinarity and Institutional Change: Ariane Koek",
+      "date": "February 25, 2027",
+      "url": "https://www.daniels.utoronto.ca/events/1803598200/art-impossible-interdisciplinarity-and-institutional-change-ariane-koek",
       "departments": [
         "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
@@ -544,9 +533,31 @@
       ]
     },
     {
+      "title": "Mindfulness Community of Practice for Educators",
+      "date": "January 25, 2027",
+      "url": "https://utoronto.zoom.us/meeting/register/CzND83IhRsq-1JPHOwhDaA",
+      "departments": [
+        "Ontario Institute for Studies in Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Black Education Symposium",
       "date": "January 26, 2027",
       "url": "https://www.oise.utoronto.ca/cbse/events/01-26-27-black-education-symposium",
+      "departments": [
+        "Ontario Institute for Studies in Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Black History Month: \"Sunrise Gathering\"",
+      "date": "February 1, 2027",
+      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering",
       "departments": [
         "Ontario Institute for Studies in Education"
       ],
@@ -687,39 +698,6 @@
       ]
     },
     {
-      "title": "The Art of Intercultural Education",
-      "date": "November 10 to December 14, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-0",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "The Art of Intercultural Education - Dr. Cindy",
-      "date": "November 10 to December 14, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/art-intercultural-education-dr-cindy-sinclair",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Culture as Medicine: First Nations Guest",
-      "date": "December 15, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Faculty Writing Accelerator: Journal",
       "date": "January 8, 2027",
       "url": "https://temertymedicine.utoronto.ca/event/faculty-writing-accelerator-journal-articles",
@@ -734,6 +712,28 @@
       "title": "Cracking the Cancer Code: Pathways to Pathogenesis (LMPSU Conference",
       "date": "January 16, 2027",
       "url": "https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Coaching Essentials for Healthcare",
+      "date": "January 19, 2027",
+      "url": "https://temertymedicine.utoronto.ca/event/coaching-essentials-healthcare-professionals-0",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Financial Strategy for Research",
+      "date": "January 21, 2027",
+      "url": "https://temertymedicine.utoronto.ca/event/financial-strategy-research-portfolios",
       "departments": [
         "Temerty Faculty of Medicine"
       ],
@@ -764,9 +764,9 @@
       ]
     },
     {
-      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
+      "title": "Stop Being the Glue Holding Your Accounting Together",
       "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
+      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
       "departments": [
         "U of T Entrepreneurship"
       ],
@@ -775,9 +775,9 @@
       ]
     },
     {
-      "title": "Stop Being the Glue Holding Your Accounting Together",
+      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
       "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
+      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
       "departments": [
         "U of T Entrepreneurship"
       ],
