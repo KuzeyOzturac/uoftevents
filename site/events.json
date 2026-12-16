@@ -1,15 +1,48 @@
 {
-  "updated_at": "2026-12-16T05:04:20.542870+00:00",
+  "updated_at": "2026-12-16T20:20:07.199375+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 15, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-15/",
+      "title": "Climate Change and Health Research Symposium: Advances, Challenges, and Opportunities",
+      "date": "December 16, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/climate-change-and-health-research-symposium-advances-challenges-and-opportunities/",
       "departments": [
-        "Faculty of Applied Science and Engineering"
+        "U of T"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "CVPD Webinar — “What’s New in RSV Immunization for Infants: The Canadian Landscape”",
+      "date": "December 16, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/cvpd-webinar-whats-new-in-rsv-immunization-for-infants-the-canadian-landscape/",
+      "departments": [
+        "U of T"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
+      "date": "December 16, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Stop Being the Glue Holding Your Accounting Together",
+      "date": "December 16, 2026",
+      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
+      "departments": [
+        "U of T Entrepreneurship"
       ],
       "sources": [
         "U of T"
@@ -17,43 +50,10 @@
     },
     {
       "title": "Gallery Grill Winter Cheer",
-      "date": "December 15, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/15/",
+      "date": "December 16, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/16/",
       "departments": [
         "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Darkroom Artist-in-Residence Open Hours",
-      "date": "December 15, 2026",
-      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/15/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Bridge Club Weekly Duplicate Game",
-      "date": "December 15, 2026",
-      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/15/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Culture as Medicine: First Nations Guest",
-      "date": "December 15, 2026",
-      "url": "https://temertymedicine.utoronto.ca/event/culture-medicine-first-nations-guest-artist",
-      "departments": [
-        "Temerty Faculty of Medicine"
       ],
       "sources": [
         "U of T"
@@ -137,9 +137,9 @@
       ]
     },
     {
-      "title": "How to Evaluate Your Research Impact Activities – CRIS",
+      "title": "Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music",
       "date": "February 4, 2027",
-      "url": "https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/",
+      "url": "https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/",
       "departments": [
         "Black Research Network"
       ],
@@ -423,9 +423,9 @@
       ]
     },
     {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 16, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/16/",
+      "title": "Manifestations & Movies",
+      "date": "December 17, 2026",
+      "url": "https://harthouse.ca/events/manifestations-movies/",
       "departments": [
         "Hart House"
       ],
@@ -437,6 +437,28 @@
       "title": "Gallery Grill Winter Cheer",
       "date": "December 17, 2026",
       "url": "https://harthouse.ca/events/winter-cheer/2026/12/17/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Casual Play Fridays",
+      "date": "December 18, 2026",
+      "url": "https://harthouse.ca/events/casual-play-fridays/2026/12/18/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 18, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/18/",
       "departments": [
         "Hart House"
       ],
@@ -709,6 +731,17 @@
       ]
     },
     {
+      "title": "Psych Refresh",
+      "date": "January 11 to January 15, 2027",
+      "url": "https://temertymedicine.utoronto.ca/event/psych-refresh",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Cracking the Cancer Code: Pathways to Pathogenesis (LMPSU Conference",
       "date": "January 16, 2027",
       "url": "https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027",
@@ -758,28 +791,6 @@
       "url": "https://www.beyondsciences.org/conference2027/",
       "departments": [
         "Trinity College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
-      "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
-      "departments": [
-        "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Stop Being the Glue Holding Your Accounting Together",
-      "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
-      "departments": [
-        "U of T Entrepreneurship"
       ],
       "sources": [
         "U of T"
