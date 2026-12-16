@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:44:24.233026+00:00",
+  "updated_at": "2026-12-16T05:04:20.542870+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
@@ -115,17 +115,6 @@
       ]
     },
     {
-      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
-      "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
-      "departments": [
-        "Black Research Network"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Financial Strategy for Research Portfolios – CRIS",
       "date": "January 21, 2027",
       "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
@@ -137,9 +126,20 @@
       ]
     },
     {
-      "title": "Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music",
+      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
+      "date": "January 21, 2027",
+      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
+      "departments": [
+        "Black Research Network"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "How to Evaluate Your Research Impact Activities – CRIS",
       "date": "February 4, 2027",
-      "url": "https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/",
+      "url": "https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/",
       "departments": [
         "Black Research Network"
       ],
@@ -434,9 +434,9 @@
       ]
     },
     {
-      "title": "Manifestations & Movies",
+      "title": "Gallery Grill Winter Cheer",
       "date": "December 17, 2026",
-      "url": "https://harthouse.ca/events/manifestations-movies/",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/17/",
       "departments": [
         "Hart House"
       ],
@@ -764,9 +764,9 @@
       ]
     },
     {
-      "title": "Stop Being the Glue Holding Your Accounting Together",
+      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
       "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
+      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
       "departments": [
         "U of T Entrepreneurship"
       ],
@@ -775,9 +775,9 @@
       ]
     },
     {
-      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
+      "title": "Stop Being the Glue Holding Your Accounting Together",
       "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
+      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
       "departments": [
         "U of T Entrepreneurship"
       ],
