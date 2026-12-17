@@ -3,44 +3,44 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fclimate-change-and-health-research-symposium-advances-challenges-and-opportunities%2F@uoftevents
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Climate Change and Health Research Symposium: Advances\, Challenges\, and Opportunities
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/climate-change-and-health-research-symposium-advances-challenges-and-opportunities/
-URL:https://www.dlsph.utoronto.ca/event/climate-change-and-health-research-symposium-advances-challenges-and-opportunities/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fcvpd-webinar-whats-new-in-rsv-immunization-for-infants-the-canadian-landscape%2F@uoftevents
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:CVPD Webinar — “What’s New in RSV Immunization for Infants: The Canadian Landscape”
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/cvpd-webinar-whats-new-in-rsv-immunization-for-infants-the-canadian-landscape/
-URL:https://www.dlsph.utoronto.ca/event/cvpd-webinar-whats-new-in-rsv-immunization-for-infants-the-canadian-landscape/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Ftoronto-coffee-club-early-stage-b2b-founders-funders-2%2F@uoftevents
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Toronto Coffee Club | Early-Stage B2B Founders & Funders
-DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/
-URL:https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fstop-being-the-glue-holding-your-accounting-together%2F@uoftevents
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Stop Being the Glue Holding Your Accounting Together
-DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/
-URL:https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F16%2F@uoftevents
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F17%2F@uoftevents
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/16/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/16/
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/17/
+URL:https://harthouse.ca/events/winter-cheer/2026/12/17/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fmanifestations-movies%2F@uoftevents
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Manifestations & Movies
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/manifestations-movies/
+URL:https://harthouse.ca/events/manifestations-movies/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F18%2F@uoftevents
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Gallery Grill Winter Cheer
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/18/
+URL:https://harthouse.ca/events/winter-cheer/2026/12/18/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-break-dinner%2F@uoftevents
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Winter Break Dinner at Hart House
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-break-dinner/
+URL:https://harthouse.ca/events/winter-break-dinner/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcasual-play-fridays%2F2026%2F12%2F18%2F@uoftevents
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Casual Play Fridays
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/casual-play-fridays/2026/12/18/
+URL:https://harthouse.ca/events/casual-play-fridays/2026/12/18/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -99,12 +99,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/e
 URL:https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fdual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music%2F@uoftevents
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fhow-to-evaluate-your-research-impact-activities-cris%2F@uoftevents
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music
-DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/
-URL:https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/
+SUMMARY:How to Evaluate Your Research Impact Activities – CRIS
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/
+URL:https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.cdtps.utoronto.ca%2Fevents%2F2027-catr@uoftevents
@@ -155,12 +155,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoront
 URL:https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
-URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
+SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-ahmad-elabbar-cambridge%2F@uoftevents
@@ -275,6 +275,14 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/meforum-Jan
 END:VEVENT
 BEGIN:VEVENT
+UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2Fstudents_skills@uoftevents
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Did Students’ Non-Cognitive Skills Recover after the Pandemic? Evidence from PISA
+DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoronto.ca/activities/26-27/students_skills
+URL:http://www.fields.utoronto.ca/activities/26-27/students_skills
+END:VEVENT
+BEGIN:VEVENT
 UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2Fmeforum-Feb@uoftevents
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -299,46 +307,6 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/crossroads
 END:VEVENT
 BEGIN:VEVENT
-UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2FFields-Medal-Symposium@uoftevents
-DTSTART;VALUE=DATE:20270412
-DTEND;VALUE=DATE:20270413
-SUMMARY:2027 Fields Medal Symposium: Maryna Viazovska
-DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
-URL:http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fmanifestations-movies%2F@uoftevents
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Manifestations & Movies
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/manifestations-movies/
-URL:https://harthouse.ca/events/manifestations-movies/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F17%2F@uoftevents
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/17/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/17/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcasual-play-fridays%2F2026%2F12%2F18%2F@uoftevents
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Casual Play Fridays
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/casual-play-fridays/2026/12/18/
-URL:https://harthouse.ca/events/casual-play-fridays/2026/12/18/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F18%2F@uoftevents
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/18/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/18/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
@@ -353,6 +321,14 @@ DTEND;VALUE=DATE:20270129
 SUMMARY:World Concrete / Concrete Worlds: Architecture and its Material Effects
 DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1801179000/world-concrete-concrete-worlds-architecture-and-its-material-effects
 URL:https://www.daniels.utoronto.ca/events/1801179000/world-concrete-concrete-worlds-architecture-and-its-material-effects
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1801112400%2Fundercurrents-winter-2027-public-program@uoftevents
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Undercurrents: Winter 2027 Public Program
+DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1801112400/undercurrents-winter-2027-public-program
+URL:https://www.daniels.utoronto.ca/events/1801112400/undercurrents-winter-2027-public-program
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1801783800%2Fpeople-place-purpose-poetry@uoftevents
@@ -377,14 +353,6 @@ DTEND;VALUE=DATE:20270212
 SUMMARY:Architectural [RE]Arrangement: Anthony Kalimungabo Wako
 DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1802388600/architectural-rearrangement-anthony-kalimungabo-wako
 URL:https://www.daniels.utoronto.ca/events/1802388600/architectural-rearrangement-anthony-kalimungabo-wako
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.daniels.utoronto.ca%2Fevents%2F1803598200%2Fart-impossible-interdisciplinarity-and-institutional-change-ariane-koek@uoftevents
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
-SUMMARY:The Art of the Im/Possible: Interdisciplinarity and Institutional Change: Ariane Koek
-DESCRIPTION:Verify time\, location\, and registration: https://www.daniels.utoronto.ca/events/1803598200/art-impossible-interdisciplinarity-and-institutional-change-ariane-koek
-URL:https://www.daniels.utoronto.ca/events/1803598200/art-impossible-interdisciplinarity-and-institutional-change-ariane-koek
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fscan%2Fevents%2F01-13-27-introduction-climate-justice-education-gr-5-12-educators-cultivating-hope@uoftevents
@@ -601,5 +569,21 @@ DTEND;VALUE=DATE:20270131
 SUMMARY:Hacking Higher Ed
 DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/hacking-higher-ed/
 URL:https://entrepreneurs.utoronto.ca/event/hacking-higher-ed/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fobio-investment-summit%2F@uoftevents
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:OBIO Investment Summit
+DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/obio-investment-summit/
+URL:https://entrepreneurs.utoronto.ca/event/obio-investment-summit/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Fagritech-2027%2F@uoftevents
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:AgriTech 2027
+DESCRIPTION:Verify time\, location\, and registration: https://entrepreneurs.utoronto.ca/event/agritech-2027/
+URL:https://entrepreneurs.utoronto.ca/event/agritech-2027/
 END:VEVENT
 END:VCALENDAR

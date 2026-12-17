@@ -1,48 +1,26 @@
 {
-  "updated_at": "2026-12-16T20:20:07.199375+00:00",
+  "updated_at": "2026-12-17T17:14:41.957227+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "Climate Change and Health Research Symposium: Advances, Challenges, and Opportunities",
-      "date": "December 16, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/climate-change-and-health-research-symposium-advances-challenges-and-opportunities/",
+      "title": "Gallery Grill Winter Cheer",
+      "date": "December 17, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/17/",
       "departments": [
-        "U of T"
+        "Hart House"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "CVPD Webinar — “What’s New in RSV Immunization for Infants: The Canadian Landscape”",
-      "date": "December 16, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/cvpd-webinar-whats-new-in-rsv-immunization-for-infants-the-canadian-landscape/",
+      "title": "Manifestations & Movies",
+      "date": "December 17, 2026",
+      "url": "https://harthouse.ca/events/manifestations-movies/",
       "departments": [
-        "U of T"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Toronto Coffee Club | Early-Stage B2B Founders & Funders",
-      "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/toronto-coffee-club-early-stage-b2b-founders-funders-2/",
-      "departments": [
-        "U of T Entrepreneurship"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Stop Being the Glue Holding Your Accounting Together",
-      "date": "December 16, 2026",
-      "url": "https://entrepreneurs.utoronto.ca/event/stop-being-the-glue-holding-your-accounting-together/",
-      "departments": [
-        "U of T Entrepreneurship"
+        "Hart House"
       ],
       "sources": [
         "U of T"
@@ -50,8 +28,30 @@
     },
     {
       "title": "Gallery Grill Winter Cheer",
-      "date": "December 16, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/16/",
+      "date": "December 18, 2026",
+      "url": "https://harthouse.ca/events/winter-cheer/2026/12/18/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Winter Break Dinner at Hart House",
+      "date": "December 18, 2026",
+      "url": "https://harthouse.ca/events/winter-break-dinner/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Casual Play Fridays",
+      "date": "December 18, 2026",
+      "url": "https://harthouse.ca/events/casual-play-fridays/2026/12/18/",
       "departments": [
         "Hart House"
       ],
@@ -137,9 +137,9 @@
       ]
     },
     {
-      "title": "Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music",
+      "title": "How to Evaluate Your Research Impact Activities – CRIS",
       "date": "February 4, 2027",
-      "url": "https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/",
+      "url": "https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/",
       "departments": [
         "Black Research Network"
       ],
@@ -214,9 +214,9 @@
       ]
     },
     {
-      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
-      "date": "November 18 to December 26, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
+      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
+      "date": "November 18 to December 25, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
       "departments": [
         "Dalla Lana School of Public Health"
       ],
@@ -379,6 +379,17 @@
       ]
     },
     {
+      "title": "Did Students’ Non-Cognitive Skills Recover after the Pandemic? Evidence from PISA",
+      "date": "February 3, 2027",
+      "url": "http://www.fields.utoronto.ca/activities/26-27/students_skills",
+      "departments": [
+        "Fields Institute"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "MathEd Forum: February 2027",
       "date": "February 27, 2027",
       "url": "http://www.fields.utoronto.ca/activities/26-27/meforum-Feb",
@@ -412,61 +423,6 @@
       ]
     },
     {
-      "title": "2027 Fields Medal Symposium: Maryna Viazovska",
-      "date": "April 12 to April 16, 2027",
-      "url": "http://www.fields.utoronto.ca/activities/26-27/Fields-Medal-Symposium",
-      "departments": [
-        "Fields Institute"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Manifestations & Movies",
-      "date": "December 17, 2026",
-      "url": "https://harthouse.ca/events/manifestations-movies/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 17, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/17/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Casual Play Fridays",
-      "date": "December 18, 2026",
-      "url": "https://harthouse.ca/events/casual-play-fridays/2026/12/18/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 18, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/18/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Over and Over Again: JHI 2026-27 Art Exhibition",
       "date": "June 17, 2027",
       "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
@@ -481,6 +437,17 @@
       "title": "World Concrete / Concrete Worlds: Architecture and its Material Effects",
       "date": "January 28, 2027",
       "url": "https://www.daniels.utoronto.ca/events/1801179000/world-concrete-concrete-worlds-architecture-and-its-material-effects",
+      "departments": [
+        "John H. Daniels Faculty of Architecture, Landscape, and Design"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Undercurrents: Winter 2027 Public Program",
+      "date": "January 28, 2027",
+      "url": "https://www.daniels.utoronto.ca/events/1801112400/undercurrents-winter-2027-public-program",
       "departments": [
         "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
@@ -514,17 +481,6 @@
       "title": "Architectural [RE]Arrangement: Anthony Kalimungabo Wako",
       "date": "February 11, 2027",
       "url": "https://www.daniels.utoronto.ca/events/1802388600/architectural-rearrangement-anthony-kalimungabo-wako",
-      "departments": [
-        "John H. Daniels Faculty of Architecture, Landscape, and Design"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "The Art of the Im/Possible: Interdisciplinarity and Institutional Change: Ariane Koek",
-      "date": "February 25, 2027",
-      "url": "https://www.daniels.utoronto.ca/events/1803598200/art-impossible-interdisciplinarity-and-institutional-change-ariane-koek",
       "departments": [
         "John H. Daniels Faculty of Architecture, Landscape, and Design"
       ],
@@ -822,6 +778,28 @@
       "title": "Hacking Higher Ed",
       "date": "January 30, 2027",
       "url": "https://entrepreneurs.utoronto.ca/event/hacking-higher-ed/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "OBIO Investment Summit",
+      "date": "February 2, 2027",
+      "url": "https://entrepreneurs.utoronto.ca/event/obio-investment-summit/",
+      "departments": [
+        "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "AgriTech 2027",
+      "date": "March 25, 2027",
+      "url": "https://entrepreneurs.utoronto.ca/event/agritech-2027/",
       "departments": [
         "U of T Entrepreneurship"
       ],
