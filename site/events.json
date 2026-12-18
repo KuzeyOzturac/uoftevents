@@ -1,31 +1,9 @@
 {
-  "updated_at": "2026-12-17T17:14:41.957227+00:00",
+  "updated_at": "2026-12-18T16:49:34.836556+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
-    {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 17, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/17/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Manifestations & Movies",
-      "date": "December 17, 2026",
-      "url": "https://harthouse.ca/events/manifestations-movies/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
     {
       "title": "Gallery Grill Winter Cheer",
       "date": "December 18, 2026",
@@ -52,6 +30,28 @@
       "title": "Casual Play Fridays",
       "date": "December 18, 2026",
       "url": "https://harthouse.ca/events/casual-play-fridays/2026/12/18/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
+      "date": "December 22, 2026",
+      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/",
+      "departments": [
+        "Faculty of Applied Science and Engineering"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Darkroom Artist-in-Residence Open Hours",
+      "date": "December 22, 2026",
+      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/22/",
       "departments": [
         "Hart House"
       ],
@@ -170,17 +170,6 @@
       ]
     },
     {
-      "title": "MPH in Black Health Information Sessions",
-      "date": "September 24 to December 17, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mph-in-black-health-information-sessions-4/",
-      "departments": [
-        "Dalla Lana School of Public Health"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "2026 Future Student Information Sessions",
       "date": "September 29 to December 26, 2026",
       "url": "https://www.dlsph.utoronto.ca/event/2026-future-student-information-sessions/",
@@ -217,6 +206,17 @@
       "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
       "date": "November 18 to December 25, 2026",
       "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
+      "departments": [
+        "Dalla Lana School of Public Health"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
+      "date": "November 18 to December 26, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
       "departments": [
         "Dalla Lana School of Public Health"
       ],
@@ -296,17 +296,6 @@
       "url": "https://socialwork.utoronto.ca/event/understanding-evidence-based-approaches-with-dr-jessica-westcott/",
       "departments": [
         "Factor-Inwentash Faculty of Social Work"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 22, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/",
-      "departments": [
-        "Faculty of Applied Science and Engineering"
       ],
       "sources": [
         "U of T"
@@ -423,6 +412,17 @@
       ]
     },
     {
+      "title": "Bridge Club Weekly Duplicate Game",
+      "date": "December 22, 2026",
+      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Over and Over Again: JHI 2026-27 Art Exhibition",
       "date": "June 17, 2027",
       "url": "https://www.humanities.utoronto.ca/events/over-and-over-again-jhi-2026-27-art-exhibition",
@@ -533,9 +533,9 @@
       ]
     },
     {
-      "title": "Black History Month: \"Sunrise Gathering\"",
+      "title": "Black History Month: \"Teach-in Marathon\"",
       "date": "February 1, 2027",
-      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering",
+      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-teach-marathon",
       "departments": [
         "Ontario Institute for Studies in Education"
       ],
@@ -698,31 +698,31 @@
       ]
     },
     {
+      "title": "SPROUT Orientation: Managing RAM, X-ray and Laser Permits",
+      "date": "January 13, 2027",
+      "url": "https://temertymedicine.utoronto.ca/event/sprout-orientation-managing-ram-x-ray-and-laser-permits",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "SPROUT Orientation: Radioisotope Management",
+      "date": "January 14, 2027",
+      "url": "https://temertymedicine.utoronto.ca/event/sprout-orientation-radioisotope-management",
+      "departments": [
+        "Temerty Faculty of Medicine"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Cracking the Cancer Code: Pathways to Pathogenesis (LMPSU Conference",
       "date": "January 16, 2027",
       "url": "https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Coaching Essentials for Healthcare",
-      "date": "January 19, 2027",
-      "url": "https://temertymedicine.utoronto.ca/event/coaching-essentials-healthcare-professionals-0",
-      "departments": [
-        "Temerty Faculty of Medicine"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Financial Strategy for Research",
-      "date": "January 21, 2027",
-      "url": "https://temertymedicine.utoronto.ca/event/financial-strategy-research-portfolios",
       "departments": [
         "Temerty Faculty of Medicine"
       ],

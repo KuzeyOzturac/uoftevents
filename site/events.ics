@@ -3,22 +3,6 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F17%2F@uoftevents
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/17/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/17/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fmanifestations-movies%2F@uoftevents
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Manifestations & Movies
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/manifestations-movies/
-URL:https://harthouse.ca/events/manifestations-movies/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F18%2F@uoftevents
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -41,6 +25,22 @@ DTEND;VALUE=DATE:20261219
 SUMMARY:Casual Play Fridays
 DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/casual-play-fridays/2026/12/18/
 URL:https://harthouse.ca/events/casual-play-fridays/2026/12/18/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-22%2F@uoftevents
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
+DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/
+URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F22%2F@uoftevents
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Darkroom Artist-in-Residence Open Hours
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/22/
+URL:https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/22/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
@@ -123,14 +123,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.entrepreneurs
 URL:https://www.entrepreneurship.artsci.utoronto.ca/events/info-session-ef-hult-prize-2027-qualifiers-competition-university-toronto-0
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmph-in-black-health-information-sessions-4%2F@uoftevents
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:MPH in Black Health Information Sessions
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mph-in-black-health-information-sessions-4/
-URL:https://www.dlsph.utoronto.ca/event/mph-in-black-health-information-sessions-4/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2F2026-future-student-information-sessions%2F@uoftevents
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
@@ -161,6 +153,14 @@ DTEND;VALUE=DATE:20261119
 SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
 DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
 URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
+URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-ahmad-elabbar-cambridge%2F@uoftevents
@@ -217,14 +217,6 @@ DTEND;VALUE=DATE:20270209
 SUMMARY:Understanding and Evidence Based Treatment Approaches with Dr. Jessica Westcott
 DESCRIPTION:Verify time\, location\, and registration: https://socialwork.utoronto.ca/event/understanding-evidence-based-approaches-with-dr-jessica-westcott/
 URL:https://socialwork.utoronto.ca/event/understanding-evidence-based-approaches-with-dr-jessica-westcott/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-22%2F@uoftevents
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
-DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/
-URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-29%2F@uoftevents
@@ -307,6 +299,14 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/crossroads
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F22%2F@uoftevents
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bridge Club Weekly Duplicate Game
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/
+URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
@@ -387,12 +387,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto
 URL:https://www.oise.utoronto.ca/cbse/events/01-26-27-black-education-symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fcbse%2Fevents%2F02-01-27-black-history-month-sunrise-gathering@uoftevents
+UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fcbse%2Fevents%2F02-01-27-black-history-month-teach-marathon@uoftevents
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Black History Month: "Sunrise Gathering"
-DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering
-URL:https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering
+SUMMARY:Black History Month: "Teach-in Marathon"
+DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-teach-marathon
+URL:https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-teach-marathon
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2027%2Fjanuary-2027%2Fjan-12---2027-economic-outlook-roundtable-insights-on-the-year-ahead%2F@uoftevents
@@ -507,28 +507,28 @@ DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.u
 URL:https://temertymedicine.utoronto.ca/event/psych-refresh
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fsprout-orientation-managing-ram-x-ray-and-laser-permits@uoftevents
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:SPROUT Orientation: Managing RAM\, X-ray and Laser Permits
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/sprout-orientation-managing-ram-x-ray-and-laser-permits
+URL:https://temertymedicine.utoronto.ca/event/sprout-orientation-managing-ram-x-ray-and-laser-permits
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fsprout-orientation-radioisotope-management@uoftevents
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:SPROUT Orientation: Radioisotope Management
+DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/sprout-orientation-radioisotope-management
+URL:https://temertymedicine.utoronto.ca/event/sprout-orientation-radioisotope-management
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fcracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027@uoftevents
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Cracking the Cancer Code: Pathways to Pathogenesis (LMPSU Conference
 DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027
 URL:https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Fcoaching-essentials-healthcare-professionals-0@uoftevents
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Coaching Essentials for Healthcare
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/coaching-essentials-healthcare-professionals-0
-URL:https://temertymedicine.utoronto.ca/event/coaching-essentials-healthcare-professionals-0
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Ftemertymedicine.utoronto.ca%2Fevent%2Ffinancial-strategy-research-portfolios@uoftevents
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Financial Strategy for Research
-DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.utoronto.ca/event/financial-strategy-research-portfolios
-URL:https://temertymedicine.utoronto.ca/event/financial-strategy-research-portfolios
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fis-canada-prepared-for-its-aging-population%2F@uoftevents
