@@ -3,30 +3,6 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-cheer%2F2026%2F12%2F18%2F@uoftevents
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Gallery Grill Winter Cheer
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-cheer/2026/12/18/
-URL:https://harthouse.ca/events/winter-cheer/2026/12/18/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-break-dinner%2F@uoftevents
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Winter Break Dinner at Hart House
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-break-dinner/
-URL:https://harthouse.ca/events/winter-break-dinner/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcasual-play-fridays%2F2026%2F12%2F18%2F@uoftevents
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Casual Play Fridays
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/casual-play-fridays/2026/12/18/
-URL:https://harthouse.ca/events/casual-play-fridays/2026/12/18/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-22%2F@uoftevents
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -43,12 +19,28 @@ DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/even
 URL:https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/22/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fpublic-history-lab-hitler-and-stalin-today-professor-timothy-snyder@uoftevents
-DTSTART;VALUE=DATE:20260720
-DTEND;VALUE=DATE:20260721
-SUMMARY:Public History Lab: Hitler and Stalin Today by Professor Timothy Snyder
-DESCRIPTION:Verify time\, location\, and registration: https://alumni.utoronto.ca/events/public-history-lab-hitler-and-stalin-today-professor-timothy-snyder
-URL:https://alumni.utoronto.ca/events/public-history-lab-hitler-and-stalin-today-professor-timothy-snyder
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-walk%2F@uoftevents
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Winter Walk
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-walk/
+URL:https://harthouse.ca/events/winter-walk/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-game-night%2F@uoftevents
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Winter Game Night: Mario Kart Tournament & Board Games
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-game-night/
+URL:https://harthouse.ca/events/winter-game-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F22%2F@uoftevents
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bridge Club Weekly Duplicate Game
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/
+URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fthings-fall-apart@uoftevents
@@ -283,6 +275,14 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/meforum-Feb
 END:VEVENT
 BEGIN:VEVENT
+UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2FABC-conjecture@uoftevents
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Understanding the ABC Conjecture
+DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoronto.ca/activities/26-27/ABC-conjecture
+URL:http://www.fields.utoronto.ca/activities/26-27/ABC-conjecture
+END:VEVENT
+BEGIN:VEVENT
 UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2Fmeforum-Mar@uoftevents
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
@@ -291,20 +291,12 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/meforum-Mar
 END:VEVENT
 BEGIN:VEVENT
-UID:http%3A%2F%2Fwww.fields.utoronto.ca%2Factivities%2F26-27%2Fcrossroads@uoftevents
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
-SUMMARY:Noncommutative Geometry at Crossroads
-DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoronto.ca/activities/26-27/crossroads
-URL:http://www.fields.utoronto.ca/activities/26-27/crossroads
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F22%2F@uoftevents
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcocoa-quizzes%2F2026%2F12%2F22%2F@uoftevents
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Bridge Club Weekly Duplicate Game
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/
-URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/
+SUMMARY:Cocoa & Quizzes: Winter Break Trivia
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/cocoa-quizzes/2026/12/22/
+URL:https://harthouse.ca/events/cocoa-quizzes/2026/12/22/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents

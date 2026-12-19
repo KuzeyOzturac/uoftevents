@@ -1,42 +1,9 @@
 {
-  "updated_at": "2026-12-18T16:49:34.836556+00:00",
+  "updated_at": "2026-12-19T15:56:32.760736+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
-    {
-      "title": "Gallery Grill Winter Cheer",
-      "date": "December 18, 2026",
-      "url": "https://harthouse.ca/events/winter-cheer/2026/12/18/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Winter Break Dinner at Hart House",
-      "date": "December 18, 2026",
-      "url": "https://harthouse.ca/events/winter-break-dinner/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Casual Play Fridays",
-      "date": "December 18, 2026",
-      "url": "https://harthouse.ca/events/casual-play-fridays/2026/12/18/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
     {
       "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
       "date": "December 22, 2026",
@@ -60,11 +27,33 @@
       ]
     },
     {
-      "title": "Public History Lab: Hitler and Stalin Today by Professor Timothy Snyder",
-      "date": "July 20 to December 18, 2026",
-      "url": "https://alumni.utoronto.ca/events/public-history-lab-hitler-and-stalin-today-professor-timothy-snyder",
+      "title": "Winter Walk",
+      "date": "December 22, 2026",
+      "url": "https://harthouse.ca/events/winter-walk/",
       "departments": [
-        "Alumni"
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Winter Game Night: Mario Kart Tournament & Board Games",
+      "date": "December 22, 2026",
+      "url": "https://harthouse.ca/events/winter-game-night/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Bridge Club Weekly Duplicate Game",
+      "date": "December 22, 2026",
+      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/",
+      "departments": [
+        "Hart House"
       ],
       "sources": [
         "U of T"
@@ -390,6 +379,17 @@
       ]
     },
     {
+      "title": "Understanding the ABC Conjecture",
+      "date": "March 1 to March 5, 2027",
+      "url": "http://www.fields.utoronto.ca/activities/26-27/ABC-conjecture",
+      "departments": [
+        "Fields Institute"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "MathEd Forum: March 2027",
       "date": "March 27, 2027",
       "url": "http://www.fields.utoronto.ca/activities/26-27/meforum-Mar",
@@ -401,20 +401,9 @@
       ]
     },
     {
-      "title": "Noncommutative Geometry at Crossroads",
-      "date": "March 29 to March 2, 2027",
-      "url": "http://www.fields.utoronto.ca/activities/26-27/crossroads",
-      "departments": [
-        "Fields Institute"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Bridge Club Weekly Duplicate Game",
+      "title": "Cocoa & Quizzes: Winter Break Trivia",
       "date": "December 22, 2026",
-      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/",
+      "url": "https://harthouse.ca/events/cocoa-quizzes/2026/12/22/",
       "departments": [
         "Hart House"
       ],
