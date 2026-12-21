@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:56:32.760736+00:00",
+  "updated_at": "2026-12-21T20:17:45.713459+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
@@ -60,17 +60,6 @@
       ]
     },
     {
-      "title": "Things Fall Apart",
-      "date": "September 26 to December 20, 2026",
-      "url": "https://alumni.utoronto.ca/events/things-fall-apart",
-      "departments": [
-        "Alumni"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "How do robots find their way?",
       "date": "January 13, 2027",
       "url": "https://alumni.utoronto.ca/events/how-do-robots-find-their-way",
@@ -104,17 +93,6 @@
       ]
     },
     {
-      "title": "Financial Strategy for Research Portfolios – CRIS",
-      "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
-      "departments": [
-        "Black Research Network"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
       "date": "January 21, 2027",
       "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
@@ -126,9 +104,20 @@
       ]
     },
     {
-      "title": "How to Evaluate Your Research Impact Activities – CRIS",
+      "title": "Financial Strategy for Research Portfolios – CRIS",
+      "date": "January 21, 2027",
+      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
+      "departments": [
+        "Black Research Network"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music",
       "date": "February 4, 2027",
-      "url": "https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/",
+      "url": "https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/",
       "departments": [
         "Black Research Network"
       ],
@@ -522,9 +511,9 @@
       ]
     },
     {
-      "title": "Black History Month: \"Teach-in Marathon\"",
+      "title": "Black History Month: \"Sunrise Gathering\"",
       "date": "February 1, 2027",
-      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-teach-marathon",
+      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering",
       "departments": [
         "Ontario Institute for Studies in Education"
       ],
