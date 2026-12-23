@@ -3,44 +3,44 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-22%2F@uoftevents
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
-DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/
-URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F23%2F@uoftevents
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Winter Break: Community Connections
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/23/
+URL:https://harthouse.ca/events/community-connections/2026/12/23/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F22%2F@uoftevents
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Darkroom Artist-in-Residence Open Hours
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/22/
-URL:https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/22/
+UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fholiday-closure@uoftevents
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Holiday Closure
+DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/holiday-closure
+URL:https://stmikes.utoronto.ca/event/holiday-closure
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-walk%2F@uoftevents
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Winter Walk
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-walk/
-URL:https://harthouse.ca/events/winter-walk/
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F24%2F@uoftevents
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Winter Break: Community Connections
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/24/
+URL:https://harthouse.ca/events/community-connections/2026/12/24/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fwinter-game-night%2F@uoftevents
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Winter Game Night: Mario Kart Tournament & Board Games
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/winter-game-night/
-URL:https://harthouse.ca/events/winter-game-night/
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcasual-play-fridays%2F2026%2F12%2F25%2F@uoftevents
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Casual Play Fridays
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/casual-play-fridays/2026/12/25/
+URL:https://harthouse.ca/events/casual-play-fridays/2026/12/25/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fbridge-club-duplicate-game%2F2026%2F12%2F22%2F@uoftevents
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Bridge Club Weekly Duplicate Game
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/
-URL:https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F25%2F@uoftevents
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Winter Break: Community Connections
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/25/
+URL:https://harthouse.ca/events/community-connections/2026/12/25/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fhow-do-robots-find-their-way@uoftevents
@@ -67,20 +67,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/e
 URL:https://brn.utoronto.ca/event/community-engaged-research-from-principles-to-practice-cris/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fbrn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers%2F@uoftevents
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers
-DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
-URL:https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Ffinancial-strategy-for-research-portfolios-cris%2F@uoftevents
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Financial Strategy for Research Portfolios – CRIS
 DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
 URL:https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fbrn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers%2F@uoftevents
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
+URL:https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fdual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music%2F@uoftevents
@@ -131,20 +131,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoront
 URL:https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
-URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
 DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
 URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
+URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-ahmad-elabbar-cambridge%2F@uoftevents
@@ -283,12 +283,12 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/meforum-Mar
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcocoa-quizzes%2F2026%2F12%2F22%2F@uoftevents
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Cocoa & Quizzes: Winter Break Trivia
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/cocoa-quizzes/2026/12/22/
-URL:https://harthouse.ca/events/cocoa-quizzes/2026/12/22/
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F26%2F@uoftevents
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Winter Break: Community Connections
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/26/
+URL:https://harthouse.ca/events/community-connections/2026/12/26/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents

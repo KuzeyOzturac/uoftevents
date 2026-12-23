@@ -1,24 +1,13 @@
 {
-  "updated_at": "2026-12-22T18:00:15.710217+00:00",
+  "updated_at": "2026-12-23T17:56:47.136981+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 22, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-22/",
-      "departments": [
-        "Faculty of Applied Science and Engineering"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Darkroom Artist-in-Residence Open Hours",
-      "date": "December 22, 2026",
-      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/22/",
+      "title": "Winter Break: Community Connections",
+      "date": "December 23, 2026",
+      "url": "https://harthouse.ca/events/community-connections/2026/12/23/",
       "departments": [
         "Hart House"
       ],
@@ -27,9 +16,20 @@
       ]
     },
     {
-      "title": "Winter Walk",
-      "date": "December 22, 2026",
-      "url": "https://harthouse.ca/events/winter-walk/",
+      "title": "Holiday Closure",
+      "date": "December 24, 2026",
+      "url": "https://stmikes.utoronto.ca/event/holiday-closure",
+      "departments": [
+        "St. Michael’s College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Winter Break: Community Connections",
+      "date": "December 24, 2026",
+      "url": "https://harthouse.ca/events/community-connections/2026/12/24/",
       "departments": [
         "Hart House"
       ],
@@ -38,9 +38,9 @@
       ]
     },
     {
-      "title": "Winter Game Night: Mario Kart Tournament & Board Games",
-      "date": "December 22, 2026",
-      "url": "https://harthouse.ca/events/winter-game-night/",
+      "title": "Casual Play Fridays",
+      "date": "December 25, 2026",
+      "url": "https://harthouse.ca/events/casual-play-fridays/2026/12/25/",
       "departments": [
         "Hart House"
       ],
@@ -49,9 +49,9 @@
       ]
     },
     {
-      "title": "Bridge Club Weekly Duplicate Game",
-      "date": "December 22, 2026",
-      "url": "https://harthouse.ca/events/bridge-club-duplicate-game/2026/12/22/",
+      "title": "Winter Break: Community Connections",
+      "date": "December 25, 2026",
+      "url": "https://harthouse.ca/events/community-connections/2026/12/25/",
       "departments": [
         "Hart House"
       ],
@@ -93,9 +93,9 @@
       ]
     },
     {
-      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
+      "title": "Financial Strategy for Research Portfolios – CRIS",
       "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
+      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
       "departments": [
         "Black Research Network"
       ],
@@ -104,9 +104,9 @@
       ]
     },
     {
-      "title": "Financial Strategy for Research Portfolios – CRIS",
+      "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
       "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
+      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
       "departments": [
         "Black Research Network"
       ],
@@ -181,9 +181,9 @@
       ]
     },
     {
-      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
-      "date": "November 18 to December 26, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
+      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
+      "date": "November 18 to December 25, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
       "departments": [
         "Dalla Lana School of Public Health"
       ],
@@ -192,9 +192,9 @@
       ]
     },
     {
-      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
-      "date": "November 18 to December 25, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
+      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
+      "date": "November 18 to December 26, 2026",
+      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
       "departments": [
         "Dalla Lana School of Public Health"
       ],
@@ -390,9 +390,9 @@
       ]
     },
     {
-      "title": "Cocoa & Quizzes: Winter Break Trivia",
-      "date": "December 22, 2026",
-      "url": "https://harthouse.ca/events/cocoa-quizzes/2026/12/22/",
+      "title": "Winter Break: Community Connections",
+      "date": "December 26, 2026",
+      "url": "https://harthouse.ca/events/community-connections/2026/12/26/",
       "departments": [
         "Hart House"
       ],
