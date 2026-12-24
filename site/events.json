@@ -1,20 +1,9 @@
 {
-  "updated_at": "2026-12-23T17:56:47.136981+00:00",
+  "updated_at": "2026-12-24T17:48:09.279557+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
-    {
-      "title": "Winter Break: Community Connections",
-      "date": "December 23, 2026",
-      "url": "https://harthouse.ca/events/community-connections/2026/12/23/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
     {
       "title": "Holiday Closure",
       "date": "December 24, 2026",
@@ -52,6 +41,17 @@
       "title": "Winter Break: Community Connections",
       "date": "December 25, 2026",
       "url": "https://harthouse.ca/events/community-connections/2026/12/25/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Winter Break: Community Connections",
+      "date": "December 26, 2026",
+      "url": "https://harthouse.ca/events/community-connections/2026/12/26/",
       "departments": [
         "Hart House"
       ],
@@ -115,9 +115,9 @@
       ]
     },
     {
-      "title": "Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music",
+      "title": "How to Evaluate Your Research Impact Activities – CRIS",
       "date": "February 4, 2027",
-      "url": "https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/",
+      "url": "https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/",
       "departments": [
         "Black Research Network"
       ],
@@ -142,6 +142,61 @@
       "url": "https://www.entrepreneurship.artsci.utoronto.ca/events/info-session-ef-hult-prize-2027-qualifiers-competition-university-toronto-0",
       "departments": [
         "Centre for Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "S2. SGS: OISE",
+      "date": "June 2, 2027",
+      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-2/",
+      "departments": [
+        "Convocation"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "S4. SGS: Public Health, UTM/IMI",
+      "date": "June 2, 2027",
+      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-4/",
+      "departments": [
+        "Convocation"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "S6. School of Graduate Studies, Nursing",
+      "date": "June 3, 2027",
+      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-6/",
+      "departments": [
+        "Convocation"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "S5. Information, Music, SGS",
+      "date": "June 3, 2027",
+      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-5/",
+      "departments": [
+        "Convocation"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "S8. Dentistry, Pharmacy, SGS",
+      "date": "June 4, 2027",
+      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/",
+      "departments": [
+        "Convocation"
       ],
       "sources": [
         "U of T"
@@ -391,8 +446,8 @@
     },
     {
       "title": "Winter Break: Community Connections",
-      "date": "December 26, 2026",
-      "url": "https://harthouse.ca/events/community-connections/2026/12/26/",
+      "date": "December 27, 2026",
+      "url": "https://harthouse.ca/events/community-connections/2026/12/27/",
       "departments": [
         "Hart House"
       ],
@@ -610,9 +665,20 @@
       ]
     },
     {
-      "title": "Knowledge Café: Caring for others, struggling for shelter",
-      "date": "March 17, 2027",
-      "url": "https://schoolofcities.utoronto.ca/event/knowledge-cafe-caring-for-others-struggling-for-shelter/",
+      "title": "SOCIAL | (Almost) Everything you wanted to know about Indian urbanization but were afraid to ask",
+      "date": "February 10, 2027",
+      "url": "https://schoolofcities.utoronto.ca/event/social-almost-everything-you-wanted-to-know-about-indian-urbanization-but-were-afraid-to-ask/",
+      "departments": [
+        "School of Cities"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Knowledge Café | Mapping household wealth in North American neighbourhoods",
+      "date": "February 17, 2027",
+      "url": "https://schoolofcities.utoronto.ca/event/knowledge-cafe-mapping-household-wealth-in-north-american-neighbourhoods/",
       "departments": [
         "School of Cities"
       ],

@@ -3,14 +3,6 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F23%2F@uoftevents
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Winter Break: Community Connections
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/23/
-URL:https://harthouse.ca/events/community-connections/2026/12/23/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fholiday-closure@uoftevents
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
@@ -41,6 +33,14 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:Winter Break: Community Connections
 DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/25/
 URL:https://harthouse.ca/events/community-connections/2026/12/25/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F26%2F@uoftevents
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Winter Break: Community Connections
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/26/
+URL:https://harthouse.ca/events/community-connections/2026/12/26/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fhow-do-robots-find-their-way@uoftevents
@@ -83,12 +83,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/e
 URL:https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fdual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music%2F@uoftevents
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fhow-to-evaluate-your-research-impact-activities-cris%2F@uoftevents
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music
-DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/
-URL:https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/
+SUMMARY:How to Evaluate Your Research Impact Activities – CRIS
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/
+URL:https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.cdtps.utoronto.ca%2Fevents%2F2027-catr@uoftevents
@@ -105,6 +105,46 @@ DTEND;VALUE=DATE:20270109
 SUMMARY:Info Session EF Hult Prize 2027 Qualifiers Competition at the University of Toronto
 DESCRIPTION:Verify time\, location\, and registration: https://www.entrepreneurship.artsci.utoronto.ca/events/info-session-ef-hult-prize-2027-qualifiers-competition-university-toronto-0
 URL:https://www.entrepreneurship.artsci.utoronto.ca/events/info-session-ef-hult-prize-2027-qualifiers-competition-university-toronto-0
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-2%2F@uoftevents
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:S2. SGS: OISE
+DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-2/
+URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-4%2F@uoftevents
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:S4. SGS: Public Health\, UTM/IMI
+DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-4/
+URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-6%2F@uoftevents
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:S6. School of Graduate Studies\, Nursing
+DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-6/
+URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-5%2F@uoftevents
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:S5. Information\, Music\, SGS
+DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-5/
+URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-8%2F@uoftevents
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:S8. Dentistry\, Pharmacy\, SGS
+DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/
+URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2F2026-future-student-information-sessions%2F@uoftevents
@@ -283,12 +323,12 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/meforum-Mar
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F26%2F@uoftevents
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F27%2F@uoftevents
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 SUMMARY:Winter Break: Community Connections
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/26/
-URL:https://harthouse.ca/events/community-connections/2026/12/26/
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/27/
+URL:https://harthouse.ca/events/community-connections/2026/12/27/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
@@ -443,12 +483,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://schoolofcities.ut
 URL:https://schoolofcities.utoronto.ca/event/women-changing-cities-toronto-book-launch/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fschoolofcities.utoronto.ca%2Fevent%2Fknowledge-cafe-caring-for-others-struggling-for-shelter%2F@uoftevents
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
-SUMMARY:Knowledge Café: Caring for others\, struggling for shelter
-DESCRIPTION:Verify time\, location\, and registration: https://schoolofcities.utoronto.ca/event/knowledge-cafe-caring-for-others-struggling-for-shelter/
-URL:https://schoolofcities.utoronto.ca/event/knowledge-cafe-caring-for-others-struggling-for-shelter/
+UID:https%3A%2F%2Fschoolofcities.utoronto.ca%2Fevent%2Fsocial-almost-everything-you-wanted-to-know-about-indian-urbanization-but-were-afraid-to-ask%2F@uoftevents
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:SOCIAL | (Almost) Everything you wanted to know about Indian urbanization but were afraid to ask
+DESCRIPTION:Verify time\, location\, and registration: https://schoolofcities.utoronto.ca/event/social-almost-everything-you-wanted-to-know-about-indian-urbanization-but-were-afraid-to-ask/
+URL:https://schoolofcities.utoronto.ca/event/social-almost-everything-you-wanted-to-know-about-indian-urbanization-but-were-afraid-to-ask/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fschoolofcities.utoronto.ca%2Fevent%2Fknowledge-cafe-mapping-household-wealth-in-north-american-neighbourhoods%2F@uoftevents
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Knowledge Café | Mapping household wealth in North American neighbourhoods
+DESCRIPTION:Verify time\, location\, and registration: https://schoolofcities.utoronto.ca/event/knowledge-cafe-mapping-household-wealth-in-north-american-neighbourhoods/
+URL:https://schoolofcities.utoronto.ca/event/knowledge-cafe-mapping-household-wealth-in-north-american-neighbourhoods/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.environment.utoronto.ca%2Fevents%2Fenvironment-and-health-seminar-series-exposure-air-pollution-and-brain-health-study-adults@uoftevents
