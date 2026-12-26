@@ -139,12 +139,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.uto
 URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-5/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-8%2F@uoftevents
+UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-7%2F@uoftevents
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
-SUMMARY:S8. Dentistry\, Pharmacy\, SGS
-DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/
-URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/
+SUMMARY:S7. Daniels Faculty
+DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-7/
+URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2F2026-future-student-information-sessions%2F@uoftevents
@@ -171,20 +171,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoront
 URL:https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
-URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
 DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
 URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
+DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-ahmad-elabbar-cambridge%2F@uoftevents
@@ -211,20 +211,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoron
 URL:https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-jennifer-jhun-duke/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fglobal-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto%2F@uoftevents
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
-SUMMARY:Global Philosophy Research Interest Group Talk (Jeannie Miller\, University of Toronto)
-DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/
-URL:https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fcontinental-philosophy-research-group-kaitlyn-creasy-csu-bernardino%2F@uoftevents
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Continental Philosophy Research Group (Kaitlyn Creasy\, CSU Bernardino)
 DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/
 URL:https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fglobal-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto%2F@uoftevents
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Global Philosophy Research Interest Group Talk (Jeannie Miller\, University of Toronto)
+DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/
+URL:https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fsocialwork.utoronto.ca%2Fevent%2Fwhen-therapy-gets-stuck-recognizing-and-responding-to-emotional-protection-with-amanda-neves%2F@uoftevents
