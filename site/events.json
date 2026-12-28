@@ -1,24 +1,13 @@
 {
-  "updated_at": "2026-12-26T16:52:55.307653+00:00",
+  "updated_at": "2026-12-28T21:33:57.452392+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "Holiday Closure",
-      "date": "December 24, 2026",
-      "url": "https://stmikes.utoronto.ca/event/holiday-closure",
-      "departments": [
-        "St. Michael’s College"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "Winter Break: Community Connections",
-      "date": "December 24, 2026",
-      "url": "https://harthouse.ca/events/community-connections/2026/12/24/",
+      "date": "December 28, 2026",
+      "url": "https://harthouse.ca/events/community-connections/2026/12/28/",
       "departments": [
         "Hart House"
       ],
@@ -27,9 +16,31 @@
       ]
     },
     {
-      "title": "Casual Play Fridays",
-      "date": "December 25, 2026",
-      "url": "https://harthouse.ca/events/casual-play-fridays/2026/12/25/",
+      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
+      "date": "December 29, 2026",
+      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/",
+      "departments": [
+        "Faculty of Applied Science and Engineering"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Darkroom Artist-in-Residence Open Hours",
+      "date": "December 29, 2026",
+      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/29/",
+      "departments": [
+        "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Winter Warm-Up: A Cozy Movie Night",
+      "date": "December 29, 2026",
+      "url": "https://harthouse.ca/events/cozy-movie-night/",
       "departments": [
         "Hart House"
       ],
@@ -39,19 +50,8 @@
     },
     {
       "title": "Winter Break: Community Connections",
-      "date": "December 25, 2026",
-      "url": "https://harthouse.ca/events/community-connections/2026/12/25/",
-      "departments": [
-        "Hart House"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Winter Break: Community Connections",
-      "date": "December 26, 2026",
-      "url": "https://harthouse.ca/events/community-connections/2026/12/26/",
+      "date": "December 29, 2026",
+      "url": "https://harthouse.ca/events/community-connections/2026/12/29/",
       "departments": [
         "Hart House"
       ],
@@ -93,17 +93,6 @@
       ]
     },
     {
-      "title": "Financial Strategy for Research Portfolios – CRIS",
-      "date": "January 21, 2027",
-      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
-      "departments": [
-        "Black Research Network"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
       "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
       "date": "January 21, 2027",
       "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/",
@@ -115,9 +104,20 @@
       ]
     },
     {
-      "title": "How to Evaluate Your Research Impact Activities – CRIS",
+      "title": "Financial Strategy for Research Portfolios – CRIS",
+      "date": "January 21, 2027",
+      "url": "https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/",
+      "departments": [
+        "Black Research Network"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music",
       "date": "February 4, 2027",
-      "url": "https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/",
+      "url": "https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/",
       "departments": [
         "Black Research Network"
       ],
@@ -192,66 +192,11 @@
       ]
     },
     {
-      "title": "S7. Daniels Faculty",
+      "title": "S8. Dentistry, Pharmacy, SGS",
       "date": "June 4, 2027",
-      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-7/",
+      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/",
       "departments": [
         "Convocation"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "2026 Future Student Information Sessions",
-      "date": "September 29 to December 26, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/2026-future-student-information-sessions/",
-      "departments": [
-        "Dalla Lana School of Public Health"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Master of Health Science – Bioethics Info Sessions",
-      "date": "October 28 to December 25, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/master-of-health-science-bioethics-info-session-2025/",
-      "departments": [
-        "Dalla Lana School of Public Health"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "MPH Indigenous Health Program Information Sessions",
-      "date": "October 30 to December 25, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/",
-      "departments": [
-        "Dalla Lana School of Public Health"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "MScCH-​Addiction & Mental Health: Information Sessions",
-      "date": "November 18 to December 26, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/",
-      "departments": [
-        "Dalla Lana School of Public Health"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "Future Student Information Sessions for MScCH Program in Addiction and Mental Health",
-      "date": "November 18 to December 25, 2026",
-      "url": "https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/",
-      "departments": [
-        "Dalla Lana School of Public Health"
       ],
       "sources": [
         "U of T"
@@ -291,9 +236,9 @@
       ]
     },
     {
-      "title": "Continental Philosophy Research Group (Kaitlyn Creasy, CSU Bernardino)",
+      "title": "Global Philosophy Research Interest Group Talk (Jeannie Miller, University of Toronto)",
       "date": "March 4, 2027",
-      "url": "https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/",
+      "url": "https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/",
       "departments": [
         "Department of Philosophy"
       ],
@@ -302,9 +247,9 @@
       ]
     },
     {
-      "title": "Global Philosophy Research Interest Group Talk (Jeannie Miller, University of Toronto)",
+      "title": "Continental Philosophy Research Group (Kaitlyn Creasy, CSU Bernardino)",
       "date": "March 4, 2027",
-      "url": "https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/",
+      "url": "https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/",
       "departments": [
         "Department of Philosophy"
       ],
@@ -329,17 +274,6 @@
       "url": "https://socialwork.utoronto.ca/event/understanding-evidence-based-approaches-with-dr-jessica-westcott/",
       "departments": [
         "Factor-Inwentash Faculty of Social Work"
-      ],
-      "sources": [
-        "U of T"
-      ]
-    },
-    {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 29, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/",
-      "departments": [
-        "Faculty of Applied Science and Engineering"
       ],
       "sources": [
         "U of T"
@@ -445,9 +379,9 @@
       ]
     },
     {
-      "title": "Winter Break: Community Connections",
-      "date": "December 27, 2026",
-      "url": "https://harthouse.ca/events/community-connections/2026/12/27/",
+      "title": "Cocoa & Quizzes: Winter Break Trivia",
+      "date": "December 29, 2026",
+      "url": "https://harthouse.ca/events/cocoa-quizzes/2026/12/29/",
       "departments": [
         "Hart House"
       ],
@@ -566,9 +500,9 @@
       ]
     },
     {
-      "title": "Black History Month: \"Sunrise Gathering\"",
+      "title": "Black History Month: \"Teach-in Marathon\"",
       "date": "February 1, 2027",
-      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering",
+      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-teach-marathon",
       "departments": [
         "Ontario Institute for Studies in Education"
       ],
@@ -775,9 +709,9 @@
       ]
     },
     {
-      "title": "Is Canada Prepared for Its Aging Population?",
-      "date": "February 24, 2027",
-      "url": "https://www.trinity.utoronto.ca/event/is-canada-prepared-for-its-aging-population/",
+      "title": "Trinity College: A Sketchy History",
+      "date": "January 15, 2027",
+      "url": "https://www.trinity.utoronto.ca/event/a-sketchy-history-175/",
       "departments": [
         "Trinity College"
       ],
@@ -786,9 +720,42 @@
       ]
     },
     {
-      "title": "Beyond Sciences Initiative: 12th Annual Conference – International and Online (opens in new tab)",
-      "date": "February 27, 2027",
-      "url": "https://www.beyondsciences.org/conference2027/",
+      "title": "Margaret MacMillan Trinity One Program: Virtual Information Session for Prospective Students (opens in new tab)",
+      "date": "January 16, 2027",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5Yj8Km1F3-RmzwLqTmcflxrw0FrA-shcXyAH1iIifnMtWpQ/viewform",
+      "departments": [
+        "Trinity College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Toronto School of Theology | TST-wide Ecumenical Service During the Week of Prayer for Christian Unit (opens in new tab)",
+      "date": "January 20, 2027",
+      "url": "https://www.tst.edu/about/events/tst-wide-ecumenical-service-during-week-prayer-christian-unity-0",
+      "departments": [
+        "Trinity College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Choral Evensong: Trinity College Chapel Choir at St. James Cathedral",
+      "date": "January 24, 2027",
+      "url": "https://www.trinity.utoronto.ca/event/choral-evensong-trinity-college-chapel-choir-at-st-james-cathedral/",
+      "departments": [
+        "Trinity College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Supporting Youth Well-Being: A Conversation for Everyone",
+      "date": "January 25, 2027",
+      "url": "https://www.trinity.utoronto.ca/event/supporting-youth-well-being-trinity-minds/",
       "departments": [
         "Trinity College"
       ],

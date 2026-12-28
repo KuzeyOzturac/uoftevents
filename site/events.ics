@@ -3,44 +3,44 @@ VERSION:2.0
 PRODID:-//UofT Event Scout//EN
 X-WR-CALNAME:U of T Events
 BEGIN:VEVENT
-UID:https%3A%2F%2Fstmikes.utoronto.ca%2Fevent%2Fholiday-closure@uoftevents
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Holiday Closure
-DESCRIPTION:Verify time\, location\, and registration: https://stmikes.utoronto.ca/event/holiday-closure
-URL:https://stmikes.utoronto.ca/event/holiday-closure
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F24%2F@uoftevents
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F28%2F@uoftevents
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 SUMMARY:Winter Break: Community Connections
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/24/
-URL:https://harthouse.ca/events/community-connections/2026/12/24/
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/28/
+URL:https://harthouse.ca/events/community-connections/2026/12/28/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcasual-play-fridays%2F2026%2F12%2F25%2F@uoftevents
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Casual Play Fridays
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/casual-play-fridays/2026/12/25/
-URL:https://harthouse.ca/events/casual-play-fridays/2026/12/25/
+UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-29%2F@uoftevents
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
+DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/
+URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F25%2F@uoftevents
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fdarkroom-artist-in-residence-open-hours%2F2026%2F12%2F29%2F@uoftevents
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Darkroom Artist-in-Residence Open Hours
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/29/
+URL:https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/29/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcozy-movie-night%2F@uoftevents
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Winter Warm-Up: A Cozy Movie Night
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/cozy-movie-night/
+URL:https://harthouse.ca/events/cozy-movie-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F29%2F@uoftevents
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
 SUMMARY:Winter Break: Community Connections
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/25/
-URL:https://harthouse.ca/events/community-connections/2026/12/25/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F26%2F@uoftevents
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Winter Break: Community Connections
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/26/
-URL:https://harthouse.ca/events/community-connections/2026/12/26/
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/29/
+URL:https://harthouse.ca/events/community-connections/2026/12/29/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Falumni.utoronto.ca%2Fevents%2Fhow-do-robots-find-their-way@uoftevents
@@ -67,14 +67,6 @@ DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/e
 URL:https://brn.utoronto.ca/event/community-engaged-research-from-principles-to-practice-cris/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Ffinancial-strategy-for-research-portfolios-cris%2F@uoftevents
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Financial Strategy for Research Portfolios – CRIS
-DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
-URL:https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fbrn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers%2F@uoftevents
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -83,12 +75,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/e
 URL:https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fhow-to-evaluate-your-research-impact-activities-cris%2F@uoftevents
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Ffinancial-strategy-for-research-portfolios-cris%2F@uoftevents
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Financial Strategy for Research Portfolios – CRIS
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
+URL:https://brn.utoronto.ca/event/financial-strategy-for-research-portfolios-cris/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fbrn.utoronto.ca%2Fevent%2Fdual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music%2F@uoftevents
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:How to Evaluate Your Research Impact Activities – CRIS
-DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/
-URL:https://brn.utoronto.ca/event/how-to-evaluate-your-research-impact-activities-cris/
+SUMMARY:Dual Lecture Series | A Celebration of Black History through Music – Faculty of Music
+DESCRIPTION:Verify time\, location\, and registration: https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/
+URL:https://brn.utoronto.ca/event/dual-lecture-series-a-celebration-of-black-history-through-music-faculty-of-music/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.cdtps.utoronto.ca%2Fevents%2F2027-catr@uoftevents
@@ -139,52 +139,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.uto
 URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-5/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-7%2F@uoftevents
+UID:https%3A%2F%2Fwww.registrar.utoronto.ca%2Fconvocation-events%2Fspring-2027-ceremony-8%2F@uoftevents
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
-SUMMARY:S7. Daniels Faculty
-DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-7/
-URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2F2026-future-student-information-sessions%2F@uoftevents
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-SUMMARY:2026 Future Student Information Sessions
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/2026-future-student-information-sessions/
-URL:https://www.dlsph.utoronto.ca/event/2026-future-student-information-sessions/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmaster-of-health-science-bioethics-info-session-2025%2F@uoftevents
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Master of Health Science – Bioethics Info Sessions
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/master-of-health-science-bioethics-info-session-2025/
-URL:https://www.dlsph.utoronto.ca/event/master-of-health-science-bioethics-info-session-2025/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmph-indigenous-health-program-information-sessions%2F@uoftevents
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:MPH Indigenous Health Program Information Sessions
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
-URL:https://www.dlsph.utoronto.ca/event/mph-indigenous-health-program-information-sessions/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Fmscch-addiction-mental-health-information-sessions%2F@uoftevents
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:MScCH-​Addiction & Mental Health: Information Sessions
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
-URL:https://www.dlsph.utoronto.ca/event/mscch-addiction-mental-health-information-sessions/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.dlsph.utoronto.ca%2Fevent%2Ffuture-student-information-sessions-for-mscch-program-in-addiction-and-mental-health%2F@uoftevents
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:Future Student Information Sessions for MScCH Program in Addiction and Mental Health
-DESCRIPTION:Verify time\, location\, and registration: https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
-URL:https://www.dlsph.utoronto.ca/event/future-student-information-sessions-for-mscch-program-in-addiction-and-mental-health/
+SUMMARY:S8. Dentistry\, Pharmacy\, SGS
+DESCRIPTION:Verify time\, location\, and registration: https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/
+URL:https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Flogic-and-philosophy-of-science-group-ahmad-elabbar-cambridge%2F@uoftevents
@@ -211,20 +171,20 @@ DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoron
 URL:https://philosophy.utoronto.ca/event/logic-and-philosophy-of-science-group-jennifer-jhun-duke/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fcontinental-philosophy-research-group-kaitlyn-creasy-csu-bernardino%2F@uoftevents
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
-SUMMARY:Continental Philosophy Research Group (Kaitlyn Creasy\, CSU Bernardino)
-DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/
-URL:https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/
-END:VEVENT
-BEGIN:VEVENT
 UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fglobal-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto%2F@uoftevents
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Global Philosophy Research Interest Group Talk (Jeannie Miller\, University of Toronto)
 DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/
 URL:https://philosophy.utoronto.ca/event/global-philosophy-research-interest-group-talk-jeannie-miller-university-of-toronto/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fphilosophy.utoronto.ca%2Fevent%2Fcontinental-philosophy-research-group-kaitlyn-creasy-csu-bernardino%2F@uoftevents
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Continental Philosophy Research Group (Kaitlyn Creasy\, CSU Bernardino)
+DESCRIPTION:Verify time\, location\, and registration: https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/
+URL:https://philosophy.utoronto.ca/event/continental-philosophy-research-group-kaitlyn-creasy-csu-bernardino/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fsocialwork.utoronto.ca%2Fevent%2Fwhen-therapy-gets-stuck-recognizing-and-responding-to-emotional-protection-with-amanda-neves%2F@uoftevents
@@ -241,14 +201,6 @@ DTEND;VALUE=DATE:20270209
 SUMMARY:Understanding and Evidence Based Treatment Approaches with Dr. Jessica Westcott
 DESCRIPTION:Verify time\, location\, and registration: https://socialwork.utoronto.ca/event/understanding-evidence-based-approaches-with-dr-jessica-westcott/
 URL:https://socialwork.utoronto.ca/event/understanding-evidence-based-approaches-with-dr-jessica-westcott/
-END:VEVENT
-BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.engineering.utoronto.ca%2Fevent%2Fcheme-master-of-engineering-meng-online-application-support-drop-in%2F2026-12-29%2F@uoftevents
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:ChemE Master of Engineering (MEng) Online Application Support Drop-In
-DESCRIPTION:Verify time\, location\, and registration: https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/
-URL:https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.artsci.utoronto.ca%2Fevents%2Finfo-session-ef-hult-prize-2027-qualifiers-competition-u-t@uoftevents
@@ -323,12 +275,12 @@ DESCRIPTION:Verify time\, location\, and registration: http://www.fields.utoront
 URL:http://www.fields.utoronto.ca/activities/26-27/meforum-Mar
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcommunity-connections%2F2026%2F12%2F27%2F@uoftevents
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Winter Break: Community Connections
-DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/community-connections/2026/12/27/
-URL:https://harthouse.ca/events/community-connections/2026/12/27/
+UID:https%3A%2F%2Fharthouse.ca%2Fevents%2Fcocoa-quizzes%2F2026%2F12%2F29%2F@uoftevents
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Cocoa & Quizzes: Winter Break Trivia
+DESCRIPTION:Verify time\, location\, and registration: https://harthouse.ca/events/cocoa-quizzes/2026/12/29/
+URL:https://harthouse.ca/events/cocoa-quizzes/2026/12/29/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.humanities.utoronto.ca%2Fevents%2Fover-and-over-again-jhi-2026-27-art-exhibition@uoftevents
@@ -411,12 +363,12 @@ DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto
 URL:https://www.oise.utoronto.ca/cbse/events/01-26-27-black-education-symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fcbse%2Fevents%2F02-01-27-black-history-month-sunrise-gathering@uoftevents
+UID:https%3A%2F%2Fwww.oise.utoronto.ca%2Fcbse%2Fevents%2F02-01-27-black-history-month-teach-marathon@uoftevents
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Black History Month: "Sunrise Gathering"
-DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering
-URL:https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering
+SUMMARY:Black History Month: "Teach-in Marathon"
+DESCRIPTION:Verify time\, location\, and registration: https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-teach-marathon
+URL:https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-teach-marathon
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.rotman.utoronto.ca%2Fnews-events-and-ideas%2Fpublic-events%2Fevents-listings%2F2027%2Fjanuary-2027%2Fjan-12---2027-economic-outlook-roundtable-insights-on-the-year-ahead%2F@uoftevents
@@ -563,20 +515,44 @@ DESCRIPTION:Verify time\, location\, and registration: https://temertymedicine.u
 URL:https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fis-canada-prepared-for-its-aging-population%2F@uoftevents
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:Is Canada Prepared for Its Aging Population?
-DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/is-canada-prepared-for-its-aging-population/
-URL:https://www.trinity.utoronto.ca/event/is-canada-prepared-for-its-aging-population/
+UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fa-sketchy-history-175%2F@uoftevents
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Trinity College: A Sketchy History
+DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/a-sketchy-history-175/
+URL:https://www.trinity.utoronto.ca/event/a-sketchy-history-175/
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.beyondsciences.org%2Fconference2027%2F@uoftevents
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-SUMMARY:Beyond Sciences Initiative: 12th Annual Conference – International and Online (opens in new tab)
-DESCRIPTION:Verify time\, location\, and registration: https://www.beyondsciences.org/conference2027/
-URL:https://www.beyondsciences.org/conference2027/
+UID:https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSc5Yj8Km1F3-RmzwLqTmcflxrw0FrA-shcXyAH1iIifnMtWpQ%2Fviewform@uoftevents
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Margaret MacMillan Trinity One Program: Virtual Information Session for Prospective Students (opens in new tab)
+DESCRIPTION:Verify time\, location\, and registration: https://docs.google.com/forms/d/e/1FAIpQLSc5Yj8Km1F3-RmzwLqTmcflxrw0FrA-shcXyAH1iIifnMtWpQ/viewform
+URL:https://docs.google.com/forms/d/e/1FAIpQLSc5Yj8Km1F3-RmzwLqTmcflxrw0FrA-shcXyAH1iIifnMtWpQ/viewform
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.tst.edu%2Fabout%2Fevents%2Ftst-wide-ecumenical-service-during-week-prayer-christian-unity-0@uoftevents
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Toronto School of Theology | TST-wide Ecumenical Service During the Week of Prayer for Christian Unit (opens in new tab)
+DESCRIPTION:Verify time\, location\, and registration: https://www.tst.edu/about/events/tst-wide-ecumenical-service-during-week-prayer-christian-unity-0
+URL:https://www.tst.edu/about/events/tst-wide-ecumenical-service-during-week-prayer-christian-unity-0
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fchoral-evensong-trinity-college-chapel-choir-at-st-james-cathedral%2F@uoftevents
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Choral Evensong: Trinity College Chapel Choir at St. James Cathedral
+DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/choral-evensong-trinity-college-chapel-choir-at-st-james-cathedral/
+URL:https://www.trinity.utoronto.ca/event/choral-evensong-trinity-college-chapel-choir-at-st-james-cathedral/
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A%2F%2Fwww.trinity.utoronto.ca%2Fevent%2Fsupporting-youth-well-being-trinity-minds%2F@uoftevents
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Supporting Youth Well-Being: A Conversation for Everyone
+DESCRIPTION:Verify time\, location\, and registration: https://www.trinity.utoronto.ca/event/supporting-youth-well-being-trinity-minds/
+URL:https://www.trinity.utoronto.ca/event/supporting-youth-well-being-trinity-minds/
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fentrepreneurs.utoronto.ca%2Fevent%2Finfo-session-ef-hult-prize-2027-qualifiers-competition-at-the-u-of-t-2%2F@uoftevents
