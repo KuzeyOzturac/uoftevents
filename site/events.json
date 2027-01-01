@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T21:33:57.452392+00:00",
+  "updated_at": "2027-01-01T18:54:01.408559+00:00",
   "sources": [
     "https://www.utoronto.ca/events"
   ],
   "events": [
     {
-      "title": "Winter Break: Community Connections",
-      "date": "December 28, 2026",
-      "url": "https://harthouse.ca/events/community-connections/2026/12/28/",
+      "title": "Casual Play Fridays",
+      "date": "January 1, 2027",
+      "url": "https://harthouse.ca/events/casual-play-fridays/2027/01/01/",
       "departments": [
         "Hart House"
       ],
@@ -16,11 +16,11 @@
       ]
     },
     {
-      "title": "ChemE Master of Engineering (MEng) Online Application Support Drop-In",
-      "date": "December 29, 2026",
-      "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/",
+      "title": "Winter Break: Community Connections",
+      "date": "January 1, 2027",
+      "url": "https://harthouse.ca/events/community-connections/2027/01/01/",
       "departments": [
-        "Faculty of Applied Science and Engineering"
+        "Hart House"
       ],
       "sources": [
         "U of T"
@@ -28,8 +28,8 @@
     },
     {
       "title": "Darkroom Artist-in-Residence Open Hours",
-      "date": "December 29, 2026",
-      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2026/12/29/",
+      "date": "January 5, 2027",
+      "url": "https://harthouse.ca/events/darkroom-artist-in-residence-open-hours/2027/01/05/",
       "departments": [
         "Hart House"
       ],
@@ -38,20 +38,20 @@
       ]
     },
     {
-      "title": "Winter Warm-Up: A Cozy Movie Night",
-      "date": "December 29, 2026",
-      "url": "https://harthouse.ca/events/cozy-movie-night/",
+      "title": "MGA & MPP Graduate Applications Q & A (Fall 2027entry)",
+      "date": "January 7, 2027",
+      "url": "https://munkschool.utoronto.ca/event/mga-mpp-graduate-applications-q-fall-2027-entry",
       "departments": [
-        "Hart House"
+        "U of T"
       ],
       "sources": [
         "U of T"
       ]
     },
     {
-      "title": "Winter Break: Community Connections",
-      "date": "December 29, 2026",
-      "url": "https://harthouse.ca/events/community-connections/2026/12/29/",
+      "title": "Racquet Sports Showdown",
+      "date": "January 7, 2027",
+      "url": "https://harthouse.ca/events/racquet-sports-showdown/",
       "departments": [
         "Hart House"
       ],
@@ -126,6 +126,61 @@
       ]
     },
     {
+      "title": "STAGE ISSS: Heidi Rehm",
+      "date": "January 9, 2027",
+      "url": "https://canssiontario.utoronto.ca/event/isss-heidi-rehm/",
+      "departments": [
+        "CANSSI Ontario"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "CAST Seminar: Kuan Liu",
+      "date": "January 14, 2027",
+      "url": "https://canssiontario.utoronto.ca/event/cast-seminar-kuan-liu/",
+      "departments": [
+        "CANSSI Ontario"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "CAST Seminar: Andrew Gelman",
+      "date": "January 22, 2027",
+      "url": "https://canssiontario.utoronto.ca/event/cast-seminar-andrew-gelman/",
+      "departments": [
+        "CANSSI Ontario"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "STAGE ISSS: Eleftheria Zeggini",
+      "date": "February 6, 2027",
+      "url": "https://canssiontario.utoronto.ca/event/isss-eleftheria-zeggini/",
+      "departments": [
+        "CANSSI Ontario"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "STAGE ISSS: Elana Fertig",
+      "date": "March 6, 2027",
+      "url": "https://canssiontario.utoronto.ca/event/isss-elana-fertig/",
+      "departments": [
+        "CANSSI Ontario"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Canadian Association for Theatre Research Conference",
       "date": "May 31 to June 4, 2027",
       "url": "https://www.cdtps.utoronto.ca/events/2027-catr",
@@ -192,11 +247,66 @@
       ]
     },
     {
-      "title": "S8. Dentistry, Pharmacy, SGS",
+      "title": "S7. Daniels Faculty",
       "date": "June 4, 2027",
-      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-8/",
+      "url": "https://www.registrar.utoronto.ca/convocation-events/spring-2027-ceremony-7/",
       "departments": [
         "Convocation"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Biiskaabe Zaa’emaanag Birchbark Canoe Project",
+      "date": "August 3, 2027",
+      "url": "https://www.dlsph.utoronto.ca/event/biiskaabe-zaaemaanag-birchbark-canoe-project/",
+      "departments": [
+        "Dalla Lana School of Public Health"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "SSHRC Insight Grant (IG): Strategies for Success – Aug. 18, 2026",
+      "date": "August 18, 2027",
+      "url": "https://www.dlsph.utoronto.ca/event/sshrc-insight-grant-ig-strategies-for-success-aug-18-2026/",
+      "departments": [
+        "Dalla Lana School of Public Health"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Tree-​Based Machine Learning Methods Workshop",
+      "date": "September 11, 2027",
+      "url": "https://www.dlsph.utoronto.ca/event/tree-based-machine-learning-methods-workshop/",
+      "departments": [
+        "Dalla Lana School of Public Health"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "NSERC Discovery Grant: Strategies for Success – Sept. 16, 2026",
+      "date": "September 16, 2027",
+      "url": "https://www.dlsph.utoronto.ca/event/nserc-discovery-grant-strategies-for-success-sept-16-2026/",
+      "departments": [
+        "Dalla Lana School of Public Health"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Should We Update the Canada Health Act?",
+      "date": "September 16, 2027",
+      "url": "https://www.dlsph.utoronto.ca/event/should-we-update-the-canada-health-act/",
+      "departments": [
+        "Dalla Lana School of Public Health"
       ],
       "sources": [
         "U of T"
@@ -280,6 +390,39 @@
       ]
     },
     {
+      "title": "The Lancet Public Health Series on Advancing Health Equity for Sex Workers",
+      "date": "September 15, 2027",
+      "url": "https://socialwork.utoronto.ca/event/the-lancet-public-health-series-on-advancing-health-equity-for-sex-workers/",
+      "departments": [
+        "Factor-Inwentash Faculty of Social Work"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "What Questions Are Possible? Challenging Epistemic Ignorance Through Critical Qualitative Inquiry",
+      "date": "September 17, 2027",
+      "url": "https://socialwork.utoronto.ca/event/what-questions-are-possible-challenging-epistemic-ignorance-through-critical-qualitative-inquiry/",
+      "departments": [
+        "Factor-Inwentash Faculty of Social Work"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Authors at Caversham: Janet Morrison on building children’s resilience through their relationships",
+      "date": "September 22, 2027",
+      "url": "https://socialwork.utoronto.ca/event/authors-at-caversham-janet-morrison-on-building-childrens-resilience-through-their-relationships/",
+      "departments": [
+        "Factor-Inwentash Faculty of Social Work"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Info Session EF Hult Prize 2027 Qualifiers Competition at the U of T",
       "date": "January 8, 2027",
       "url": "https://www.artsci.utoronto.ca/events/info-session-ef-hult-prize-2027-qualifiers-competition-u-t",
@@ -318,6 +461,116 @@
       "url": "https://www.artsci.utoronto.ca/events/quantum-colloquium-and-public-talk-physics-nobel-laureate-michel-devoret",
       "departments": [
         "Faculty of Arts & Science"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Evergreen Brick Works Nature Walk",
+      "date": "August 10, 2027",
+      "url": "https://kpe.utoronto.ca/mon-08102026-1300/evergreen-brick-works-nature-walk",
+      "departments": [
+        "Faculty of Kinesiology & Physical Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "2026 Capstone Day",
+      "date": "August 14, 2027",
+      "url": "https://kpe.utoronto.ca/fri-08142026-1557/2026-capstone-day",
+      "departments": [
+        "Faculty of Kinesiology & Physical Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Drop-In: Meeting the KPE Learning Strategist",
+      "date": "September 14, 2027",
+      "url": "https://kpe.utoronto.ca/mon-09142026-1230/drop-meeting-kpe-learning-strategist",
+      "departments": [
+        "Faculty of Kinesiology & Physical Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "MoveU Skate Series: Queers On Ice",
+      "date": "September 15, 2027",
+      "url": "https://kpe.utoronto.ca/tue-09152026-1915/moveu-skate-series-queers-ice",
+      "departments": [
+        "Faculty of Kinesiology & Physical Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "The 2026 Tanenbaum Institute for Science in Sport Conference",
+      "date": "September 18, 2027",
+      "url": "https://kpe.utoronto.ca/fri-09182026-0900/2026-tanenbaum-institute-science-sport-conference",
+      "departments": [
+        "Faculty of Kinesiology & Physical Education"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Ryoko Hou, Harpsichord",
+      "date": "January 12, 2027",
+      "url": "https://music.utoronto.ca/event/ryoko-hou-harpsichord",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Tuesday Voice Series: In conversation - Dr. Darryl Edwards with Jonathan Estabrooks",
+      "date": "January 12, 2027",
+      "url": "https://music.utoronto.ca/event/270112-tuesday-voice-series",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Piano Fête",
+      "date": "January 13, 2027",
+      "url": "https://music.utoronto.ca/event/270113-piano-f%C3%AAte",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Kenneth H. Peacock Lecture: Gascia Ouzounian (University of Oxford)",
+      "date": "January 14, 2027",
+      "url": "https://music.utoronto.ca/event/270114-lecture-gascia-ouzounian",
+      "departments": [
+        "Faculty of Music"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Piano Fête",
+      "date": "January 14, 2027",
+      "url": "https://music.utoronto.ca/event/270114-piano-f%C3%AAte",
+      "departments": [
+        "Faculty of Music"
       ],
       "sources": [
         "U of T"
@@ -379,11 +632,99 @@
       ]
     },
     {
-      "title": "Cocoa & Quizzes: Winter Break Trivia",
-      "date": "December 29, 2026",
-      "url": "https://harthouse.ca/events/cocoa-quizzes/2026/12/29/",
+      "title": "Winter Wind-Down: New Year Bingo & Colouring",
+      "date": "January 7, 2027",
+      "url": "https://harthouse.ca/events/bingo-colouring/",
       "departments": [
         "Hart House"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Cecil A. Wright Memorial Lecture",
+      "date": "January 7, 2027",
+      "url": "https://jackmanlaw.utoronto.ca/event/cecil-wright-memorial-lecture",
+      "departments": [
+        "Henry N.R. Jackman Faculty of Law"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "LAWS Newcomer Youth Conference",
+      "date": "May 14, 2027",
+      "url": "https://jackmanlaw.utoronto.ca/event/laws-newcomer-youth-conference",
+      "departments": [
+        "Henry N.R. Jackman Faculty of Law"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Drop-In Beading Circle",
+      "date": "June 2, 2027",
+      "url": "https://jackmanlaw.utoronto.ca/event/drop-beading-circle-0",
+      "departments": [
+        "Henry N.R. Jackman Faculty of Law"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Casebook RA Breakfast",
+      "date": "June 2, 2027",
+      "url": "https://jackmanlaw.utoronto.ca/event/casebook-ra-breakfast",
+      "departments": [
+        "Henry N.R. Jackman Faculty of Law"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Panel Discussion: Corruption in Brazil in the Aftermath of Lava Jato",
+      "date": "June 8, 2027",
+      "url": "https://jackmanlaw.utoronto.ca/event/panel-discussion-corruption-brazil-aftermath-lava-jato",
+      "departments": [
+        "Henry N.R. Jackman Faculty of Law"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Graduation and Beyond",
+      "date": "January 20, 2027",
+      "url": "https://innis.utoronto.ca/events/graduation-and-beyond/",
+      "departments": [
+        "Innis College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Preparing for University Writing",
+      "date": "August 17, 2027",
+      "url": "https://innis.utoronto.ca/events/preparing-for-university-writing/",
+      "departments": [
+        "Innis College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Innis Orientation 2026",
+      "date": "August 31, 2027",
+      "url": "https://innis.utoronto.ca/events/innis-orientation-2026/",
+      "departments": [
+        "Innis College"
       ],
       "sources": [
         "U of T"
@@ -500,9 +841,9 @@
       ]
     },
     {
-      "title": "Black History Month: \"Teach-in Marathon\"",
+      "title": "Black History Month: \"Sunrise Gathering\"",
       "date": "February 1, 2027",
-      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-teach-marathon",
+      "url": "https://www.oise.utoronto.ca/cbse/events/02-01-27-black-history-month-sunrise-gathering",
       "departments": [
         "Ontario Institute for Studies in Education"
       ],
@@ -560,6 +901,61 @@
       "url": "https://www.rotman.utoronto.ca/news-events-and-ideas/public-events/events-listings/2027/january-2027/jan-25-commercial-real-estate-2027/",
       "departments": [
         "Rotman School of Management"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Meryl McMaster in Conversation",
+      "date": "February 23, 2027",
+      "url": "https://stmikes.utoronto.ca/event/meryl-mcmaster-in-conversation",
+      "departments": [
+        "St. Michael’s College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Collegium Meeting",
+      "date": "March 10, 2027",
+      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-4",
+      "departments": [
+        "St. Michael’s College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Collegium Meeting",
+      "date": "June 9, 2027",
+      "url": "https://stmikes.utoronto.ca/event/collegium-meeting-5",
+      "departments": [
+        "St. Michael’s College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "St. Mike’s Orientation 2026",
+      "date": "August 30, 2027",
+      "url": "https://stmikes.utoronto.ca/event/stmikesorientation2026",
+      "departments": [
+        "St. Michael’s College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "TRUE NORTH: ON THE ROAD IN CANADA",
+      "date": "September 18, 2027",
+      "url": "https://stmikes.utoronto.ca/event/true-north-on-the-road-in-canada",
+      "departments": [
+        "St. Michael’s College"
       ],
       "sources": [
         "U of T"
@@ -648,6 +1044,28 @@
       "url": "https://www.environment.utoronto.ca/events/environment-seminar-series-only-flag-worth-flying-direct-action-and-enforcement-international",
       "departments": [
         "School of the Environment"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "S&E at Club’s Fair",
+      "date": "September 3, 2027",
+      "url": "https://spacesandexperiences.utoronto.ca/event/se-at-clubs-fair/",
+      "departments": [
+        "Spaces & Experiences"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "The University of Toronto and Hello Kitty Collection",
+      "date": "September 4, 2027",
+      "url": "https://spacesandexperiences.utoronto.ca/event/the-university-of-toronto-and-hello-kitty-collection/",
+      "departments": [
+        "Spaces & Experiences"
       ],
       "sources": [
         "U of T"
@@ -764,6 +1182,61 @@
       ]
     },
     {
+      "title": "2026-27 S. J. Stubbs Lecture in English Literature",
+      "date": "March 11, 2027",
+      "url": "https://www.uc.utoronto.ca/events/2026-27-s-j-stubbs-lecture-english-literature",
+      "departments": [
+        "University College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "2026-27 Neil Graham Lecture in Science",
+      "date": "April 8, 2027",
+      "url": "https://www.uc.utoronto.ca/events/2026-27-neil-graham-lecture-science",
+      "departments": [
+        "University College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "2026-27 W. J. Alexander Lecture in English Literature",
+      "date": "October 15, 2027",
+      "url": "https://www.uc.utoronto.ca/events/2026-27-w-j-alexander-lecture-english-literature",
+      "departments": [
+        "University College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Fall Convocation",
+      "date": "October 26, 2027",
+      "url": "https://www.uc.utoronto.ca/events/fall-convocation",
+      "departments": [
+        "University College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "We're hiring! University College 2027-2028 Residence and Off Campus Student Staff Applications",
+      "date": "December 1, 2027",
+      "url": "https://www.uc.utoronto.ca/student-staff-hiring-2027/28",
+      "departments": [
+        "University College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
       "title": "Info Session EF Hult Prize 2027 Qualifiers Competition at the U of T",
       "date": "January 8, 2027",
       "url": "https://entrepreneurs.utoronto.ca/event/info-session-ef-hult-prize-2027-qualifiers-competition-at-the-u-of-t-2/",
@@ -813,6 +1286,61 @@
       "url": "https://entrepreneurs.utoronto.ca/event/agritech-2027/",
       "departments": [
         "U of T Entrepreneurship"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "Emmanuel Encounter 2027",
+      "date": "January 27, 2027",
+      "url": "https://vicu.utoronto.ca/whats-happening/emmanuel-encounter-3",
+      "departments": [
+        "Victoria College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "VWA | Vic Now",
+      "date": "January 27, 2027",
+      "url": "https://vicu.utoronto.ca/whats-happening/vwa-vic-now-3",
+      "departments": [
+        "Victoria College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "The Dr. Sally L.D. Katary Memorial Lecture featuring Esther Eidinow",
+      "date": "February 11, 2027",
+      "url": "https://vicu.utoronto.ca/whats-happening/the-dr-sally-l-d-katary-memorial-lecture-featuring-esther-eidinow",
+      "departments": [
+        "Victoria College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "VWA | The Role of Public Libraries in Supporting Democratic Values",
+      "date": "February 24, 2027",
+      "url": "https://vicu.utoronto.ca/whats-happening/vwa-3",
+      "departments": [
+        "Victoria College"
+      ],
+      "sources": [
+        "U of T"
+      ]
+    },
+    {
+      "title": "VWA | When Wine No Longer Tastes As It Should",
+      "date": "March 24, 2027",
+      "url": "https://vicu.utoronto.ca/whats-happening/vwa-when-wine-no-longer-tastes-as-it-should",
+      "departments": [
+        "Victoria College"
       ],
       "sources": [
         "U of T"
